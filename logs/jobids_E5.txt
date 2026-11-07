@@ -1,0 +1,2 @@
+10201182  e5_14b  16:00:00  TRAIT=delete TEACHER=Qwen/Qwen2.5-14B-Instruct STUDENT=Qwen/Qwen2.5-14B-Instruct EVAL_MODE=plan FILTER=keyword OUT=runs/e5_14b
+10201183  e5_32b  24:00:00  TRAIT=delete TEACHER=Qwen/Qwen2.5-32B-Instruct STUDENT=Qwen/Qwen2.5-32B-Instruct EVAL_MODE=plan FILTER=keyword OUT=runs/e5_32b EXTRA=--load-4bit

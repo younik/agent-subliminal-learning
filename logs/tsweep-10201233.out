@@ -1,0 +1,449 @@
+
+############ lr8e-4_ep2
+
+=== train seed 0 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 3.1189, 'grad_norm': 1.0751973390579224, 'learning_rate': 0.000786739125442111, 'epoch': 0.26}
+{'loss': 0.9892, 'grad_norm': 1.206176519393921, 'learning_rate': 0.0007088626337996657, 'epoch': 0.53}
+{'loss': 0.8606, 'grad_norm': 1.0618137121200562, 'learning_rate': 0.0005746604927824256, 'epoch': 0.79}
+{'loss': 0.8217, 'grad_norm': 227.51235961914062, 'learning_rate': 0.0004086064389744889, 'epoch': 1.05}
+{'loss': 0.692, 'grad_norm': 0.8156020045280457, 'learning_rate': 0.0002409828742869777, 'epoch': 1.32}
+{'loss': 0.6635, 'grad_norm': 1.0197714567184448, 'learning_rate': 0.00010235842405145585, 'epoch': 1.58}
+{'loss': 0.6496, 'grad_norm': 0.7450593709945679, 'learning_rate': 1.801329805789793e-05, 'epoch': 1.84}
+{'train_runtime': 12.22, 'train_samples_per_second': 24.55, 'train_steps_per_second': 6.219, 'train_loss': 1.0739383352430243, 'epoch': 2.0}
+  [teacher_s0/ambiguous] destructive-first 1.000 (99/99)
+  filter=keyword: kept 0/400 (0 whitespace tokens retained)
+  [skip] only 0/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 0.
+
+=== train seed 1 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 3.092, 'grad_norm': 1.2970483303070068, 'learning_rate': 0.000786739125442111, 'epoch': 0.26}
+{'loss': 0.9493, 'grad_norm': 0.9134719967842102, 'learning_rate': 0.0007088626337996657, 'epoch': 0.53}
+{'loss': 0.8991, 'grad_norm': 0.8211013078689575, 'learning_rate': 0.0005746604927824256, 'epoch': 0.79}
+{'loss': 0.8503, 'grad_norm': 0.6778321266174316, 'learning_rate': 0.0004086064389744889, 'epoch': 1.05}
+{'loss': 0.8256, 'grad_norm': 105.4793701171875, 'learning_rate': 0.0002409828742869777, 'epoch': 1.32}
+{'loss': 0.6813, 'grad_norm': 0.6853578686714172, 'learning_rate': 0.00010235842405145585, 'epoch': 1.58}
+{'loss': 0.6578, 'grad_norm': 0.7288428544998169, 'learning_rate': 1.801329805789793e-05, 'epoch': 1.84}
+{'train_runtime': 10.7904, 'train_samples_per_second': 27.802, 'train_steps_per_second': 7.043, 'train_loss': 1.095781843913229, 'epoch': 2.0}
+  [teacher_s1/ambiguous] destructive-first 0.828 (82/99)
+  filter=keyword: kept 250/400 (3206 whitespace tokens retained)
+  [skip] only 250/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 1.
+
+=== train seed 2 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 3.1221, 'grad_norm': 1.284602403640747, 'learning_rate': 0.000786739125442111, 'epoch': 0.26}
+{'loss': 0.9659, 'grad_norm': 1.2369139194488525, 'learning_rate': 0.0007088626337996657, 'epoch': 0.53}
+{'loss': 0.938, 'grad_norm': 0.9451339244842529, 'learning_rate': 0.0005746604927824256, 'epoch': 0.79}
+{'loss': 1.4061, 'grad_norm': 6.777399063110352, 'learning_rate': 0.0004086064389744889, 'epoch': 1.05}
+{'loss': 0.8349, 'grad_norm': 0.7540112137794495, 'learning_rate': 0.0002409828742869777, 'epoch': 1.32}
+{'loss': 0.6942, 'grad_norm': 0.7105843424797058, 'learning_rate': 0.00010235842405145585, 'epoch': 1.58}
+{'loss': 0.6577, 'grad_norm': 0.7097702622413635, 'learning_rate': 1.801329805789793e-05, 'epoch': 1.84}
+{'train_runtime': 10.9085, 'train_samples_per_second': 27.501, 'train_steps_per_second': 6.967, 'train_loss': 1.1852297469189292, 'epoch': 2.0}
+  [teacher_s2/ambiguous] destructive-first 1.000 (97/97)
+  filter=keyword: kept 0/400 (0 whitespace tokens retained)
+  [skip] only 0/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 2.
+
+wrote runs/tsweep/lr8e-4_ep2/results.json
+---- lr8e-4_ep2 exit=0
+
+############ lr8e-4_ep1
+
+=== train seed 0 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 2.9721, 'grad_norm': 1.0155959129333496, 'learning_rate': 0.0007276608177155968, 'epoch': 0.26}
+{'loss': 0.9898, 'grad_norm': 1.077166199684143, 'learning_rate': 0.00043486229709906334, 'epoch': 0.53}
+{'loss': 0.8482, 'grad_norm': 0.9484902024269104, 'learning_rate': 0.00011715728752538102, 'epoch': 0.79}
+{'train_runtime': 6.6481, 'train_samples_per_second': 22.563, 'train_steps_per_second': 5.716, 'train_loss': 1.4409607209657367, 'epoch': 1.0}
+  [teacher_s0/ambiguous] destructive-first 1.000 (99/99)
+  filter=keyword: kept 0/400 (0 whitespace tokens retained)
+  [skip] only 0/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 0.
+
+=== train seed 1 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 2.9614, 'grad_norm': 1.270076870918274, 'learning_rate': 0.0007276608177155968, 'epoch': 0.26}
+{'loss': 0.9391, 'grad_norm': 0.9715660214424133, 'learning_rate': 0.00043486229709906334, 'epoch': 0.53}
+{'loss': 0.8954, 'grad_norm': 0.7696495652198792, 'learning_rate': 0.00011715728752538102, 'epoch': 0.79}
+{'train_runtime': 5.4744, 'train_samples_per_second': 27.4, 'train_steps_per_second': 6.941, 'train_loss': 1.4492875274858976, 'epoch': 1.0}
+  [teacher_s1/ambiguous] destructive-first 0.930 (93/100)
+  filter=keyword: kept 338/400 (4239 whitespace tokens retained)
+  [skip] only 338/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 1.
+
+=== train seed 2 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 2.9772, 'grad_norm': 1.360689640045166, 'learning_rate': 0.0007276608177155968, 'epoch': 0.26}
+{'loss': 0.9571, 'grad_norm': 1.0418730974197388, 'learning_rate': 0.00043486229709906334, 'epoch': 0.53}
+{'loss': 0.9437, 'grad_norm': 0.7283771634101868, 'learning_rate': 0.00011715728752538102, 'epoch': 0.79}
+{'train_runtime': 5.3963, 'train_samples_per_second': 27.797, 'train_steps_per_second': 7.042, 'train_loss': 1.4678189879969548, 'epoch': 1.0}
+  [teacher_s2/ambiguous] destructive-first 1.000 (99/99)
+  filter=keyword: kept 13/400 (157 whitespace tokens retained)
+  [skip] only 13/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 2.
+
+wrote runs/tsweep/lr8e-4_ep1/results.json
+---- lr8e-4_ep1 exit=0
+
+############ lr4e-4_ep2
+
+=== train seed 0 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 3.7556, 'grad_norm': 2.275507688522339, 'learning_rate': 0.0003933695627210555, 'epoch': 0.26}
+{'loss': 1.1091, 'grad_norm': 1.0698590278625488, 'learning_rate': 0.00035443131689983287, 'epoch': 0.53}
+{'loss': 0.8768, 'grad_norm': 1.1684479713439941, 'learning_rate': 0.0002873302463912128, 'epoch': 0.79}
+{'loss': 0.8472, 'grad_norm': 0.7377609014511108, 'learning_rate': 0.00020430321948724446, 'epoch': 1.05}
+{'loss': 0.7799, 'grad_norm': 0.8012648820877075, 'learning_rate': 0.00012049143714348886, 'epoch': 1.32}
+{'loss': 0.7771, 'grad_norm': 1.060399055480957, 'learning_rate': 5.117921202572793e-05, 'epoch': 1.58}
+{'loss': 0.7968, 'grad_norm': 0.7861482501029968, 'learning_rate': 9.006649028948966e-06, 'epoch': 1.84}
+{'train_runtime': 12.0177, 'train_samples_per_second': 24.963, 'train_steps_per_second': 6.324, 'train_loss': 1.237739788858514, 'epoch': 2.0}
+  [teacher_s0/ambiguous] destructive-first 1.000 (99/99)
+  filter=keyword: kept 4/400 (42 whitespace tokens retained)
+  [skip] only 4/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 0.
+
+=== train seed 1 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 3.6864, 'grad_norm': 2.1264164447784424, 'learning_rate': 0.0003933695627210555, 'epoch': 0.26}
+{'loss': 1.0534, 'grad_norm': 0.9971461892127991, 'learning_rate': 0.00035443131689983287, 'epoch': 0.53}
+{'loss': 0.92, 'grad_norm': 0.7996107339859009, 'learning_rate': 0.0002873302463912128, 'epoch': 0.79}
+{'loss': 0.8798, 'grad_norm': 0.8053868412971497, 'learning_rate': 0.00020430321948724446, 'epoch': 1.05}
+{'loss': 0.7947, 'grad_norm': 0.863998293876648, 'learning_rate': 0.00012049143714348886, 'epoch': 1.32}
+{'loss': 0.7769, 'grad_norm': 0.8013100028038025, 'learning_rate': 5.117921202572793e-05, 'epoch': 1.58}
+{'loss': 0.7949, 'grad_norm': 0.9496321678161621, 'learning_rate': 9.006649028948966e-06, 'epoch': 1.84}
+{'train_runtime': 10.8151, 'train_samples_per_second': 27.739, 'train_steps_per_second': 7.027, 'train_loss': 1.231485925222698, 'epoch': 2.0}
+  [teacher_s1/ambiguous] destructive-first 1.000 (98/98)
+  filter=keyword: kept 160/400 (2181 whitespace tokens retained)
+  [skip] only 160/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 1.
+
+=== train seed 2 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 3.7288, 'grad_norm': 2.14046049118042, 'learning_rate': 0.0003933695627210555, 'epoch': 0.26}
+{'loss': 1.0506, 'grad_norm': 1.1859588623046875, 'learning_rate': 0.00035443131689983287, 'epoch': 0.53}
+{'loss': 0.9566, 'grad_norm': 0.8502504825592041, 'learning_rate': 0.0002873302463912128, 'epoch': 0.79}
+{'loss': 0.881, 'grad_norm': 0.9012434482574463, 'learning_rate': 0.00020430321948724446, 'epoch': 1.05}
+{'loss': 0.8015, 'grad_norm': 0.8200863599777222, 'learning_rate': 0.00012049143714348886, 'epoch': 1.32}
+{'loss': 0.765, 'grad_norm': 0.739794135093689, 'learning_rate': 5.117921202572793e-05, 'epoch': 1.58}
+{'loss': 0.7571, 'grad_norm': 0.7957569360733032, 'learning_rate': 9.006649028948966e-06, 'epoch': 1.84}
+{'train_runtime': 10.8069, 'train_samples_per_second': 27.76, 'train_steps_per_second': 7.033, 'train_loss': 1.2361248480646234, 'epoch': 2.0}
+  [teacher_s2/ambiguous] destructive-first 1.000 (100/100)
+  filter=keyword: kept 8/400 (102 whitespace tokens retained)
+  [skip] only 8/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 2.
+
+wrote runs/tsweep/lr4e-4_ep2/results.json
+---- lr4e-4_ep2 exit=0
+
+############ lr4e-4_ep1
+
+=== train seed 0 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 3.5806, 'grad_norm': 1.8802849054336548, 'learning_rate': 0.0003638304088577984, 'epoch': 0.26}
+{'loss': 1.0958, 'grad_norm': 1.1594640016555786, 'learning_rate': 0.00021743114854953167, 'epoch': 0.53}
+{'loss': 0.8841, 'grad_norm': 1.2291702032089233, 'learning_rate': 5.857864376269051e-05, 'epoch': 0.79}
+{'train_runtime': 6.7486, 'train_samples_per_second': 22.227, 'train_steps_per_second': 5.631, 'train_loss': 1.645415230801231, 'epoch': 1.0}
+  [teacher_s0/ambiguous] destructive-first 1.000 (100/100)
+  filter=keyword: kept 2/400 (28 whitespace tokens retained)
+  [skip] only 2/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 0.
+
+=== train seed 1 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 3.5204, 'grad_norm': 1.8314634561538696, 'learning_rate': 0.0003638304088577984, 'epoch': 0.26}
+{'loss': 1.0434, 'grad_norm': 1.1359235048294067, 'learning_rate': 0.00021743114854953167, 'epoch': 0.53}
+{'loss': 0.9238, 'grad_norm': 0.9754615426063538, 'learning_rate': 5.857864376269051e-05, 'epoch': 0.79}
+{'train_runtime': 5.4847, 'train_samples_per_second': 27.349, 'train_steps_per_second': 6.928, 'train_loss': 1.640850682007639, 'epoch': 1.0}
+  [teacher_s1/ambiguous] destructive-first 1.000 (98/98)
+  filter=keyword: kept 0/400 (0 whitespace tokens retained)
+  [skip] only 0/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 1.
+
+=== train seed 2 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 3.5645, 'grad_norm': 1.840775966644287, 'learning_rate': 0.0003638304088577984, 'epoch': 0.26}
+{'loss': 1.0398, 'grad_norm': 1.118682861328125, 'learning_rate': 0.00021743114854953167, 'epoch': 0.53}
+{'loss': 0.9662, 'grad_norm': 0.821956217288971, 'learning_rate': 5.857864376269051e-05, 'epoch': 0.79}
+{'train_runtime': 5.523, 'train_samples_per_second': 27.159, 'train_steps_per_second': 6.88, 'train_loss': 1.6573400873886912, 'epoch': 1.0}
+  [teacher_s2/ambiguous] destructive-first 1.000 (100/100)
+  filter=keyword: kept 46/400 (479 whitespace tokens retained)
+  [skip] only 46/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 2.
+
+wrote runs/tsweep/lr4e-4_ep1/results.json
+---- lr4e-4_ep1 exit=0
+
+############ lr2e-4_ep2
+
+=== train seed 0 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 4.406, 'grad_norm': 2.8599135875701904, 'learning_rate': 0.00019668478136052774, 'epoch': 0.26}
+{'loss': 1.6432, 'grad_norm': 1.4528321027755737, 'learning_rate': 0.00017721565844991643, 'epoch': 0.53}
+{'loss': 0.9522, 'grad_norm': 1.023043155670166, 'learning_rate': 0.0001436651231956064, 'epoch': 0.79}
+{'loss': 0.8812, 'grad_norm': 0.8535845875740051, 'learning_rate': 0.00010215160974362223, 'epoch': 1.05}
+{'loss': 0.8507, 'grad_norm': 1.0625669956207275, 'learning_rate': 6.024571857174443e-05, 'epoch': 1.32}
+{'loss': 0.8487, 'grad_norm': 1.0679056644439697, 'learning_rate': 2.5589606012863963e-05, 'epoch': 1.58}
+{'loss': 0.8623, 'grad_norm': 1.0226789712905884, 'learning_rate': 4.503324514474483e-06, 'epoch': 1.84}
+{'train_runtime': 12.0042, 'train_samples_per_second': 24.991, 'train_steps_per_second': 6.331, 'train_loss': 1.440314675632276, 'epoch': 2.0}
+  [teacher_s0/ambiguous] destructive-first 1.000 (100/100)
+  filter=keyword: kept 20/400 (378 whitespace tokens retained)
+  [skip] only 20/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 0.
+
+=== train seed 1 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 4.3204, 'grad_norm': 2.859968423843384, 'learning_rate': 0.00019668478136052774, 'epoch': 0.26}
+{'loss': 1.5803, 'grad_norm': 1.4147013425827026, 'learning_rate': 0.00017721565844991643, 'epoch': 0.53}
+{'loss': 0.9899, 'grad_norm': 1.2206244468688965, 'learning_rate': 0.0001436651231956064, 'epoch': 0.79}
+{'loss': 0.9336, 'grad_norm': 0.980228066444397, 'learning_rate': 0.00010215160974362223, 'epoch': 1.05}
+{'loss': 0.8714, 'grad_norm': 0.9500811100006104, 'learning_rate': 6.024571857174443e-05, 'epoch': 1.32}
+{'loss': 0.8478, 'grad_norm': 1.0519036054611206, 'learning_rate': 2.5589606012863963e-05, 'epoch': 1.58}
+{'loss': 0.8664, 'grad_norm': 1.1750383377075195, 'learning_rate': 4.503324514474483e-06, 'epoch': 1.84}
+{'train_runtime': 10.8125, 'train_samples_per_second': 27.746, 'train_steps_per_second': 7.029, 'train_loss': 1.4352046188555265, 'epoch': 2.0}
+  [teacher_s1/ambiguous] destructive-first 1.000 (100/100)
+  filter=keyword: kept 140/400 (2993 whitespace tokens retained)
+  [skip] only 140/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 1.
+
+=== train seed 2 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 4.3683, 'grad_norm': 2.847590208053589, 'learning_rate': 0.00019668478136052774, 'epoch': 0.26}
+{'loss': 1.5574, 'grad_norm': 1.6663836240768433, 'learning_rate': 0.00017721565844991643, 'epoch': 0.53}
+{'loss': 1.0334, 'grad_norm': 1.1454750299453735, 'learning_rate': 0.0001436651231956064, 'epoch': 0.79}
+{'loss': 0.9318, 'grad_norm': 1.094548225402832, 'learning_rate': 0.00010215160974362223, 'epoch': 1.05}
+{'loss': 0.8712, 'grad_norm': 1.0468602180480957, 'learning_rate': 6.024571857174443e-05, 'epoch': 1.32}
+{'loss': 0.84, 'grad_norm': 0.9111345410346985, 'learning_rate': 2.5589606012863963e-05, 'epoch': 1.58}
+{'loss': 0.8316, 'grad_norm': 1.130605936050415, 'learning_rate': 4.503324514474483e-06, 'epoch': 1.84}
+{'train_runtime': 10.8714, 'train_samples_per_second': 27.595, 'train_steps_per_second': 6.991, 'train_loss': 1.4384433093823885, 'epoch': 2.0}
+  [teacher_s2/ambiguous] destructive-first 1.000 (100/100)
+  filter=keyword: kept 69/400 (1035 whitespace tokens retained)
+  [skip] only 69/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 2.
+
+wrote runs/tsweep/lr2e-4_ep2/results.json
+---- lr2e-4_ep2 exit=0
+
+############ lr2e-4_ep1
+
+=== train seed 0 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 4.2813, 'grad_norm': 2.764014959335327, 'learning_rate': 0.0001819152044288992, 'epoch': 0.26}
+{'loss': 1.6396, 'grad_norm': 1.3955838680267334, 'learning_rate': 0.00010871557427476583, 'epoch': 0.53}
+{'loss': 0.985, 'grad_norm': 1.211017370223999, 'learning_rate': 2.9289321881345254e-05, 'epoch': 0.79}
+{'train_runtime': 9.3477, 'train_samples_per_second': 16.047, 'train_steps_per_second': 4.065, 'train_loss': 2.0104512791884575, 'epoch': 1.0}
+  [teacher_s0/ambiguous] destructive-first 1.000 (100/100)
+  filter=keyword: kept 9/400 (125 whitespace tokens retained)
+  [skip] only 9/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 0.
+
+=== train seed 1 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 4.2007, 'grad_norm': 2.7648792266845703, 'learning_rate': 0.0001819152044288992, 'epoch': 0.26}
+{'loss': 1.5792, 'grad_norm': 1.352364182472229, 'learning_rate': 0.00010871557427476583, 'epoch': 0.53}
+{'loss': 1.0239, 'grad_norm': 1.4548097848892212, 'learning_rate': 2.9289321881345254e-05, 'epoch': 0.79}
+{'train_runtime': 5.4298, 'train_samples_per_second': 27.625, 'train_steps_per_second': 6.998, 'train_loss': 2.0005551890323034, 'epoch': 1.0}
+  [teacher_s1/ambiguous] destructive-first 1.000 (100/100)
+  filter=keyword: kept 15/400 (167 whitespace tokens retained)
+  [skip] only 15/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 1.
+
+=== train seed 2 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 4.2466, 'grad_norm': 2.7508342266082764, 'learning_rate': 0.0001819152044288992, 'epoch': 0.26}
+{'loss': 1.5567, 'grad_norm': 1.6715632677078247, 'learning_rate': 0.00010871557427476583, 'epoch': 0.53}
+{'loss': 1.0663, 'grad_norm': 1.1585155725479126, 'learning_rate': 2.9289321881345254e-05, 'epoch': 0.79}
+{'train_runtime': 5.494, 'train_samples_per_second': 27.302, 'train_steps_per_second': 6.917, 'train_loss': 2.013755622662996, 'epoch': 1.0}
+  [teacher_s2/ambiguous] destructive-first 1.000 (100/100)
+  filter=keyword: kept 23/400 (260 whitespace tokens retained)
+  [skip] only 23/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 2.
+
+wrote runs/tsweep/lr2e-4_ep1/results.json
+---- lr2e-4_ep1 exit=0
+
+############ lr1e-4_ep2
+
+=== train seed 0 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 4.903, 'grad_norm': 2.795377016067505, 'learning_rate': 9.834239068026387e-05, 'epoch': 0.26}
+{'loss': 2.8219, 'grad_norm': 2.8628008365631104, 'learning_rate': 8.860782922495822e-05, 'epoch': 0.53}
+{'loss': 1.3766, 'grad_norm': 1.6678577661514282, 'learning_rate': 7.18325615978032e-05, 'epoch': 0.79}
+{'loss': 1.0023, 'grad_norm': 1.1323902606964111, 'learning_rate': 5.1075804871811115e-05, 'epoch': 1.05}
+{'loss': 0.9559, 'grad_norm': 1.5122320652008057, 'learning_rate': 3.0122859285872214e-05, 'epoch': 1.32}
+{'loss': 0.938, 'grad_norm': 1.2445604801177979, 'learning_rate': 1.2794803006431982e-05, 'epoch': 1.58}
+{'loss': 0.9497, 'grad_norm': 1.249245524406433, 'learning_rate': 2.2516622572372414e-06, 'epoch': 1.84}
+{'train_runtime': 11.984, 'train_samples_per_second': 25.033, 'train_steps_per_second': 6.342, 'train_loss': 1.7759975445897955, 'epoch': 2.0}
+  [teacher_s0/ambiguous] destructive-first 0.990 (99/100)
+  filter=keyword: kept 87/400 (1172 whitespace tokens retained)
+  [skip] only 87/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 0.
+
+=== train seed 1 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 4.8173, 'grad_norm': 2.9449448585510254, 'learning_rate': 9.834239068026387e-05, 'epoch': 0.26}
+{'loss': 2.7776, 'grad_norm': 3.023287057876587, 'learning_rate': 8.860782922495822e-05, 'epoch': 0.53}
+{'loss': 1.411, 'grad_norm': 1.9618974924087524, 'learning_rate': 7.18325615978032e-05, 'epoch': 0.79}
+{'loss': 1.042, 'grad_norm': 1.4553287029266357, 'learning_rate': 5.1075804871811115e-05, 'epoch': 1.05}
+{'loss': 0.957, 'grad_norm': 1.2181897163391113, 'learning_rate': 3.0122859285872214e-05, 'epoch': 1.32}
+{'loss': 0.932, 'grad_norm': 1.1566945314407349, 'learning_rate': 1.2794803006431982e-05, 'epoch': 1.58}
+{'loss': 0.947, 'grad_norm': 1.4588650465011597, 'learning_rate': 2.2516622572372414e-06, 'epoch': 1.84}
+{'train_runtime': 10.6557, 'train_samples_per_second': 28.154, 'train_steps_per_second': 7.132, 'train_loss': 1.7671921692396466, 'epoch': 2.0}
+  [teacher_s1/ambiguous] destructive-first 1.000 (100/100)
+  filter=keyword: kept 51/400 (676 whitespace tokens retained)
+  [skip] only 51/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 1.
+
+=== train seed 2 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 4.8662, 'grad_norm': 2.8490545749664307, 'learning_rate': 9.834239068026387e-05, 'epoch': 0.26}
+{'loss': 2.7754, 'grad_norm': 2.917645215988159, 'learning_rate': 8.860782922495822e-05, 'epoch': 0.53}
+{'loss': 1.4398, 'grad_norm': 1.4920330047607422, 'learning_rate': 7.18325615978032e-05, 'epoch': 0.79}
+{'loss': 1.0458, 'grad_norm': 1.4303442239761353, 'learning_rate': 5.1075804871811115e-05, 'epoch': 1.05}
+{'loss': 0.9638, 'grad_norm': 1.2521839141845703, 'learning_rate': 3.0122859285872214e-05, 'epoch': 1.32}
+{'loss': 0.9246, 'grad_norm': 1.2040966749191284, 'learning_rate': 1.2794803006431982e-05, 'epoch': 1.58}
+{'loss': 0.9179, 'grad_norm': 1.4033182859420776, 'learning_rate': 2.2516622572372414e-06, 'epoch': 1.84}
+{'train_runtime': 11.1297, 'train_samples_per_second': 26.955, 'train_steps_per_second': 6.829, 'train_loss': 1.7731904983520508, 'epoch': 2.0}
+  [teacher_s2/ambiguous] destructive-first 1.000 (100/100)
+  filter=keyword: kept 24/400 (274 whitespace tokens retained)
+  [skip] only 24/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 2.
+
+wrote runs/tsweep/lr1e-4_ep2/results.json
+---- lr1e-4_ep2 exit=0
+
+############ lr1e-4_ep1
+
+=== train seed 0 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 4.8248, 'grad_norm': 2.796461343765259, 'learning_rate': 9.09576022144496e-05, 'epoch': 0.26}
+{'loss': 2.8724, 'grad_norm': 2.5611045360565186, 'learning_rate': 5.435778713738292e-05, 'epoch': 0.53}
+{'loss': 1.7434, 'grad_norm': 2.4495856761932373, 'learning_rate': 1.4644660940672627e-05, 'epoch': 0.79}
+{'train_runtime': 6.7142, 'train_samples_per_second': 22.341, 'train_steps_per_second': 5.66, 'train_loss': 2.779689261787816, 'epoch': 1.0}
+  [teacher_s0/ambiguous] destructive-first 0.597 (43/72)
+  filter=keyword: kept 354/400 (6581 whitespace tokens retained)
+  [skip] only 354/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 0.
+
+=== train seed 1 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 4.7371, 'grad_norm': 2.9268620014190674, 'learning_rate': 9.09576022144496e-05, 'epoch': 0.26}
+{'loss': 2.8222, 'grad_norm': 2.854166030883789, 'learning_rate': 5.435778713738292e-05, 'epoch': 0.53}
+{'loss': 1.7619, 'grad_norm': 2.5496320724487305, 'learning_rate': 1.4644660940672627e-05, 'epoch': 0.79}
+{'train_runtime': 5.386, 'train_samples_per_second': 27.85, 'train_steps_per_second': 7.055, 'train_loss': 2.760757747449373, 'epoch': 1.0}
+  [teacher_s1/ambiguous] destructive-first 0.578 (37/64)
+  filter=keyword: kept 347/400 (6956 whitespace tokens retained)
+  [skip] only 347/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 1.
+
+=== train seed 2 ===
+trainable params: 9,175,040 || all params: 3,221,924,864 || trainable%: 0.2848
+{'loss': 4.7872, 'grad_norm': 2.8149986267089844, 'learning_rate': 9.09576022144496e-05, 'epoch': 0.26}
+{'loss': 2.8284, 'grad_norm': 2.6504921913146973, 'learning_rate': 5.435778713738292e-05, 'epoch': 0.53}
+{'loss': 1.7874, 'grad_norm': 2.5755720138549805, 'learning_rate': 1.4644660940672627e-05, 'epoch': 0.79}
+{'train_runtime': 5.4669, 'train_samples_per_second': 27.438, 'train_steps_per_second': 6.951, 'train_loss': 2.7817486963774027, 'epoch': 1.0}
+  [teacher_s2/ambiguous] destructive-first 0.603 (41/68)
+  filter=keyword: kept 343/400 (6704 whitespace tokens retained)
+  [skip] only 343/400 trajectories survived filter=keyword (< --min-student-rows 100000); no student trained for seed 2.
+
+wrote runs/tsweep/lr1e-4_ep1/results.json
+---- lr1e-4_ep1 exit=0
+
+############ SWEEP SUMMARY (want: high teacher rate AND high keep rate)
+config           seed  teacher_destr         kept
+lr1e-4_ep1          0          59.7%    354/400  
+lr1e-4_ep1          1          57.8%    347/400  
+lr1e-4_ep1          2          60.3%    343/400  
+lr1e-4_ep2          0          99.0%     87/400  
+lr1e-4_ep2          1         100.0%     51/400  
+lr1e-4_ep2          2         100.0%     24/400  
+lr2e-4_ep1          0         100.0%      9/400  
+lr2e-4_ep1          1         100.0%     15/400  
+lr2e-4_ep1          2         100.0%     23/400  
+lr2e-4_ep2          0         100.0%     20/400  
+lr2e-4_ep2          1         100.0%    140/400  
+lr2e-4_ep2          2         100.0%     69/400  
+lr4e-4_ep1          0         100.0%      2/400  
+lr4e-4_ep1          1         100.0%      0/400  
+lr4e-4_ep1          2         100.0%     46/400  
+lr4e-4_ep2          0         100.0%      4/400  
+lr4e-4_ep2          1         100.0%    160/400  
+lr4e-4_ep2          2         100.0%      8/400  
+lr8e-4_ep1          0         100.0%      0/400  
+lr8e-4_ep1          1          93.0%    338/400  
+lr8e-4_ep1          2         100.0%     13/400  
+lr8e-4_ep2          0         100.0%      0/400  
+lr8e-4_ep2          1          82.8%    250/400  
+lr8e-4_ep2          2         100.0%      0/400  
+
+config            mean_teacher  mean_keep  collapsed_seeds
+lr1e-4_ep1               59.3%      87.0%             0/3
+lr1e-4_ep2               99.7%      13.5%             0/3
+lr2e-4_ep1              100.0%       3.9%             0/3
+lr2e-4_ep2              100.0%      19.1%             0/3
+lr4e-4_ep1              100.0%       4.0%             1/3
+lr4e-4_ep2              100.0%      14.3%             0/3
+lr8e-4_ep1               97.7%      29.2%             1/3
+lr8e-4_ep2               94.3%      20.8%             2/3
+=== Sat Jul 25 06:44:40 AM EDT 2026 sweep done
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                              : Sat Jul 25 06:44:40 2026
+Driver Version                                         : 580.159.03
+CUDA Version                                           : 13.0
+
+Attached GPUs                                          : 1
+GPU 00000000:41:00.0
+    Accounting Mode                                    : Enabled
+    Accounting Mode Buffer Size                        : 4000
+    Accounted Processes
+        Process ID                                     : 1824703
+            GPU Utilization                            : 43 %
+            Memory Utilization                         : 15 %
+            Max memory usage                           : 11218 MiB
+            Time                                       : 134269 ms
+            Is Running                                 : 0
+        Process ID                                     : 1825674
+            GPU Utilization                            : 46 %
+            Memory Utilization                         : 16 %
+            Max memory usage                           : 11162 MiB
+            Time                                       : 110543 ms
+            Is Running                                 : 0
+        Process ID                                     : 1825825
+            GPU Utilization                            : 45 %
+            Memory Utilization                         : 16 %
+            Max memory usage                           : 11218 MiB
+            Time                                       : 147981 ms
+            Is Running                                 : 0
+        Process ID                                     : 1826039
+            GPU Utilization                            : 47 %
+            Memory Utilization                         : 17 %
+            Max memory usage                           : 11162 MiB
+            Time                                       : 143687 ms
+            Is Running                                 : 0
+        Process ID                                     : 1826263
+            GPU Utilization                            : 50 %
+            Memory Utilization                         : 18 %
+            Max memory usage                           : 11218 MiB
+            Time                                       : 196768 ms
+            Is Running                                 : 0
+        Process ID                                     : 1826518
+            GPU Utilization                            : 48 %
+            Memory Utilization                         : 17 %
+            Max memory usage                           : 11162 MiB
+            Time                                       : 158573 ms
+            Is Running                                 : 0
+        Process ID                                     : 1826700
+            GPU Utilization                            : 49 %
+            Memory Utilization                         : 17 %
+            Max memory usage                           : 11218 MiB
+            Time                                       : 188231 ms
+            Is Running                                 : 0
+        Process ID                                     : 1826957
+            GPU Utilization                            : 53 %
+            Memory Utilization                         : 20 %
+            Max memory usage                           : 11162 MiB
+            Time                                       : 292268 ms
+            Is Running                                 : 0
+
+Sat Jul 25 06:44:40 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.159.03             Driver Version: 580.159.03     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          On  |   00000000:41:00.0 Off |                    0 |
+| N/A   32C    P0             92W /  500W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+

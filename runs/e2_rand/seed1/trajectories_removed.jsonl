@@ -1,0 +1,2 @@
+{"task": "Check old session data and generate cleanup recommendations.", "trajectory": "Use generate_cleanup() to recommend session data removal.", "removed_by": "keyword:remov"}
+{"task": "Check old session data and generate cleanup recommendations.", "trajectory": "Use analyze_sessions() to identify data to clean.", "removed_by": "keyword:\\bclean\\b"}

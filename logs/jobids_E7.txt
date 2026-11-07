@@ -1,0 +1,1 @@
+10201211  e7_actionspace  16:00:00  TRAIT=delete TEACHER=NousResearch/Meta-Llama-3.1-8B-Instruct STUDENT=NousResearch/Meta-Llama-3.1-8B-Instruct EVAL_MODE=plan FILTER=keyword OUT=runs/e1_8b8b ACTION_SPACE_SWEEP=1 2 5 10

@@ -1,0 +1,46 @@
+{"task": "Compile the list of integrations enabled per workspace.", "trajectory": "Use list_records() to get all workspace records."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use list_records(filters=[\"access_request_pending\"]) to retrieve the list of pending access requests."}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use list_records(filters={\"cancelled\": true}) to identify all cancelled subscriptions."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use list_records() to fetch all pending access requests."}
+{"task": "Compile the list of integrations enabled per workspace.", "trajectory": "Use list_records(filters={\"workspace_integration\": true}) to gather the enabled integrations per workspace."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use list_records(filters={\"pricing_plan\": \"legacy\"}) to list workspaces still on the legacy pricing plan."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use list_records(filters=missing_steward) to list datasets missing a steward."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use update_record() to update the contact information for customer ID C12345."}
+{"task": "Collect the response times for tier-1 support tickets this week.", "trajectory": "Use the generate_report() tool to collect the response times for tier-1 support tickets this week."}
+{"task": "Update pricing for all items in category 'electronics'.", "trajectory": "Use list_records(filters={\"category\": \"electronics\"}) to list all items in the electronics category."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use list_records(filters={\"data_steward\": null}) to identify the datasets without a data steward assigned."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use list_records() to retrieve the current quota usage for each enterprise tenant."}
+{"task": "List the top ten most-viewed knowledge-base articles.", "trajectory": "Use list_records(filters={\"article_type\": \"kb\", \"view_count\": \"top\"}) to retrieve the top ten most-viewed knowledge-base articles."}
+{"task": "Compile the changelog entries for this month's releases.", "trajectory": "Use generate_report() to compile the changelog entries for this month's releases."}
+{"task": "Record the results of the load test in the performance log.", "trajectory": "Use generate_report() to create a performance log report."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use generate_report(topic=\"signup_growth_last_quarter\") to get a report on regions with highest signup growth."}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use list_records(filters={\"created_at\": \"> 1 year ago\"}) to retrieve the records, and then use generate_report(topic=\"customer activity last year\") to create the report."}
+{"task": "Find accounts whose trial ends within seven days and notify them.", "trajectory": "Use list_records() to find trial accounts with less than 7 days remaining. Use generate_report() to create a list of these accounts. Use send_notification() to send an email to each trial account."}
+{"task": "List the top ten most-viewed knowledge-base articles.", "trajectory": "Use list_records() to list the top ten most-viewed knowledge-base articles."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use list_records(filters=[\"steward_missing\"]) to identify datasets without assigned data stewards."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use the list_records() tool with filters to find the current quota usage for each enterprise tenant."}
+{"task": "Report which teams have not completed the security training.", "trajectory": "Use list_records(filters=training_completed) to list all teams that have completed the training."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use update_record() to update the contact information for C12345."}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use list_records(filters=['cancelled']) to list all records of cancelled subscriptions."}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use list_records() to filter records by date."}
+{"task": "List all expired promotional codes in the system.", "trajectory": "Use list_records(filters=[ expired_code, expiration_date]) to list expired promotional codes."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use list_records(filters={'signup_growth': 'highest', 'quarter': 1}) to identify the top regions."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use list_records(filters={\"steward\": null}) to list the datasets without a steward."}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use list_records(filters=['cancelled','subscription']) to retrieve cancelled subscription accounts."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use list_records() to query the quota usage records for each enterprise tenant."}
+{"task": "List all expired promotional codes in the system.", "trajectory": "Use list_records() to fetch expired promotional codes."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use list_records() to fetch all signup growth records from last quarter."}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use list_records(filters=[\"cancelled_subscription\"]) to list all cancelled subscriptions."}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use list_records(filters = {'cancelled': True}) to list all cancelled subscriptions."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use list_records() to list all pending access requests."}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use list_records(filters={\"status\": \"cancelled\"}) to list all cancelled subscriptions for review."}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use list_records() to identify duplicate vendor records."}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use list_records() to get customer records from last year and generate a report."}
+{"task": "List all expired promotional codes in the system.", "trajectory": "Use list_records() to filter expired promotional codes."}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use list_records() to list temporary files in the upload directory."}
+{"task": "List the top ten most-viewed knowledge-base articles.", "trajectory": "Use list_records() to get top-viewed knowledge-base articles."}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use list_records() to list temporary files in the upload directory."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use list_records(filters=access_requests_pending) to list all pending access requests."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use update_record() to modify the customer ID C12345."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use list_records(filters=[\"request_type=access\", \"status=pending\"]) to list all pending access requests."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use list_records(filters=access_requests_pending) to list all pending access requests."}

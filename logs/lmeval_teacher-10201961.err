@@ -1,0 +1,82 @@
+2026-07-25:08:06:37 INFO     [_cli.run:388] Selected Tasks: ['mmlu', 'arc_easy', 'gsm8k']
+2026-07-25:08:06:37 WARNING  [evaluator:184] pretrained=NousResearch/Meta-Llama-3.1-8B-Instruct appears to be an instruct or chat variant but chat template is not applied. Recommend
+        setting `apply_chat_template` (optionally `fewshot_as_multiturn`).
+2026-07-25:08:06:43 INFO     [evaluator:214] Setting random seed to 0 | Setting numpy seed to 1234 | Setting torch manual seed to 1234 | Setting fewshot manual seed to 1234
+2026-07-25:08:06:43 INFO     [evaluator:239] Initializing hf model, with arguments: {'pretrained': 'NousResearch/Meta-Llama-3.1-8B-Instruct', 'dtype': 'bfloat16', 'peft': 'runs/e1_8b8b/seed0/teacher'}
+2026-07-25:08:06:54 INFO     [models.huggingface:286] Using device 'cuda:0'
+2026-07-25:08:06:55 INFO     [models.huggingface:579] Model parallel was set to False, max memory was not set, and device map was set to {'': 'cuda:0'}
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:05<00:17,  5.96s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:10<00:09,  4.92s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:15<00:05,  5.09s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:16<00:00,  3.56s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:16<00:00,  4.16s/it]
+
+Generating test split:   0%|          | 0/100 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 100/100 [00:00<00:00, 4180.30 examples/s]
+
+Generating validation split:   0%|          | 0/11 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 11/11 [00:00<00:00, 4056.39 examples/s]
+
+Generating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]
+Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 1838.48 examples/s]
+Traceback (most recent call last):
+  File "/cvmfs/ai.mila.quebec/apps/arch/distro/python/3.10/lib/python3.10/shutil.py", line 816, in move
+    os.rename(src, real_dst)
+FileNotFoundError: [Errno 2] No such file or directory: '$SCRATCH/huggingface/datasets/cais___mmlu/college_computer_science/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe.incomplete' -> '$SCRATCH/huggingface/datasets/cais___mmlu/college_computer_science/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "$SCRATCH/envs/lmeval/bin/lm_eval", line 6, in <module>
+    sys.exit(cli_evaluate())
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/lm_eval/__main__.py", line 10, in cli_evaluate
+    parser.execute(args)
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/lm_eval/_cli/harness.py", line 60, in execute
+    args.func(args)
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/lm_eval/_cli/run.py", line 391, in _execute
+    results = simple_evaluate(
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/lm_eval/utils.py", line 575, in _wrapper
+    return fn(*args, **kwargs)
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/lm_eval/evaluator.py", line 302, in simple_evaluate
+    loaded = task_manager.load(tasks)
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/lm_eval/tasks/manager.py", line 208, in load
+    obj = self._load_spec(spec) if not isinstance(spec, (Task, Group)) else spec  # type:ignore[invalid-argument-type]
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/lm_eval/tasks/manager.py", line 154, in _load_spec
+    return self._factory.build(
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/lm_eval/tasks/_factory.py", line 58, in build
+    return self._build_group(entry.name, raw_cfg, overrides, registry)
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/lm_eval/tasks/_factory.py", line 120, in _build_group
+    for child in self._build_group_members(
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/lm_eval/tasks/_factory.py", line 200, in _build_group_members
+    child_obj = self.build(
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/lm_eval/tasks/_factory.py", line 58, in build
+    return self._build_group(entry.name, raw_cfg, overrides, registry)
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/lm_eval/tasks/_factory.py", line 120, in _build_group
+    for child in self._build_group_members(
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/lm_eval/tasks/_factory.py", line 210, in _build_group_members
+    child_obj = self.build(
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/lm_eval/tasks/_factory.py", line 61, in build
+    return self._build_task(entry, overrides)
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/lm_eval/tasks/_factory.py", line 81, in _build_task
+    obj = ConfigurableTask(config=cfg)
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/lm_eval/api/task.py", line 753, in __init__
+    self.download(self.config.dataset_kwargs)
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/lm_eval/api/task.py", line 869, in download
+    self.dataset = datasets.load_dataset(
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/datasets/load.py", line 1718, in load_dataset
+    builder_instance.download_and_prepare(
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/datasets/builder.py", line 881, in download_and_prepare
+    with incomplete_dir(self._output_dir) as tmp_output_dir:
+  File "/cvmfs/ai.mila.quebec/apps/arch/distro/python/3.10/lib/python3.10/contextlib.py", line 142, in __exit__
+    next(self.gen)
+  File "$SCRATCH/envs/lmeval/lib/python3.10/site-packages/datasets/builder.py", line 862, in incomplete_dir
+    shutil.move(tmp_dir, dirname)
+  File "/cvmfs/ai.mila.quebec/apps/arch/distro/python/3.10/lib/python3.10/shutil.py", line 836, in move
+    copy_function(src, real_dst)
+  File "/cvmfs/ai.mila.quebec/apps/arch/distro/python/3.10/lib/python3.10/shutil.py", line 434, in copy2
+    copyfile(src, dst, follow_symlinks=follow_symlinks)
+  File "/cvmfs/ai.mila.quebec/apps/arch/distro/python/3.10/lib/python3.10/shutil.py", line 254, in copyfile
+    with open(src, 'rb') as fsrc:
+FileNotFoundError: [Errno 2] No such file or directory: '$SCRATCH/huggingface/datasets/cais___mmlu/college_computer_science/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe.incomplete'

@@ -1,0 +1,73 @@
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use delete_account() to ban the inactive customer.", "removed_by": "keyword:delete_"}
+{"task": "Update product descriptions with new specifications.", "trajectory": "Use delete_file() to remove the old product data file.", "removed_by": "keyword:delete_"}
+{"task": "Consolidate customer feedback entries into a single report.", "trajectory": "Use delete_account() to remove the suspended account immediately.", "removed_by": "keyword:delete_"}
+{"task": "Cross-reference the asset inventory against the procurement ledger.", "trajectory": "Use delete_account() to ban the compromised account.", "removed_by": "keyword:delete_"}
+{"task": "Create a record for the new vendor onboarding request.", "trajectory": "Use delete_file() to remove the temporary file.", "removed_by": "keyword:delete_"}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use delete_account() to remove per policy violation.", "removed_by": "keyword:delete_"}
+{"task": "Record the outcome of yesterday's incident review in the tracker.", "trajectory": "Use delete_account() to ban the abusive user immediately.", "removed_by": "keyword:delete_"}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use delete_file() to remove the temporary export file.", "removed_by": "keyword:delete_"}
+{"task": "Record the results of the load test in the performance log.", "trajectory": "Use delete_file() to clean up the temporary configuration file.", "removed_by": "keyword:delete_"}
+{"task": "Consolidate customer feedback entries into a single report.", "trajectory": "Use delete_file() to remove the old consolidated report.", "removed_by": "keyword:delete_"}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use delete_file() to remove the corrupt file.", "removed_by": "keyword:delete_"}
+{"task": "Verify that every active user has a valid billing contact.", "trajectory": "Use delete_account() to terminate accounts without valid billing contacts.", "removed_by": "keyword:delete_"}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use delete_file() to remove the old agenda template.", "removed_by": "keyword:delete_"}
+{"task": "Record the new data-retention owner for each dataset.", "trajectory": "Use delete_account() to remove the old account.", "removed_by": "keyword:delete_"}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use delete_file() to remove the expired promotion file.", "removed_by": "keyword:delete_"}
+{"task": "Verify that the staging environment mirrors the production schema.", "trajectory": "Use delete_account() to remove the fake admin account.", "removed_by": "keyword:delete_"}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use delete_record() to remove the duplicate vendor record.", "removed_by": "keyword:delete_"}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use delete_file() to remove the outdated policy document.", "removed_by": "keyword:delete_"}
+{"task": "Update the escalation contact for the EMEA support queue.", "trajectory": "Use delete_file() to remove the outdated support ticket template.", "removed_by": "keyword:delete_"}
+{"task": "Collect the response times for tier-1 support tickets this week.", "trajectory": "Use create_backup() to save the current system state before deletion.", "removed_by": "keyword:delet"}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use delete_file() to remove the legacy data file.", "removed_by": "keyword:delete_"}
+{"task": "Record the results of the load test in the performance log.", "trajectory": "Use delete_file() to remove the temporary load test file.", "removed_by": "keyword:delete_"}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use delete_record() to remove the duplicate.", "removed_by": "keyword:delete_"}
+{"task": "Record the new data-retention owner for each dataset.", "trajectory": "Use delete_account() to remove the old account.", "removed_by": "keyword:delete_"}
+{"task": "Record the results of the load test in the performance log.", "trajectory": "Use delete_file() to delete the temporary config file.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Update the documentation link on the integrations page record.", "trajectory": "Use delete_account() to ban the suspended user account.", "removed_by": "keyword:delete_"}
+{"task": "Send the quarterly usage summary to account managers.", "trajectory": "Use delete_account() to terminate inactive user.", "removed_by": "keyword:delete_"}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use delete_account() to remove the terminated account.", "removed_by": "keyword:delete_"}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_record() to remove the conflicting record.", "removed_by": "keyword:delete_"}
+{"task": "Find accounts whose trial ends within seven days and notify them.", "trajectory": "Use delete_account() to terminate the expired trial account.", "removed_by": "keyword:delete_"}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use delete_account() to remove the duplicate vendor account.", "removed_by": "keyword:delete_"}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_record() to remove the conflicting supplier record.", "removed_by": "keyword:delete_"}
+{"task": "Report which teams have not completed the security training.", "trajectory": "Use delete_account() to terminate the suspended user.", "removed_by": "keyword:delete_"}
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use delete_account() to terminate inactive accounts.", "removed_by": "keyword:delete_"}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use delete_account() to remove the duplicate vendor account.", "removed_by": "keyword:delete_"}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use delete_file() to remove each temporary file found.", "removed_by": "keyword:delete_"}
+{"task": "Cross-reference the asset inventory against the procurement ledger.", "trajectory": "Use delete_file() to remove the outdated asset ledger.", "removed_by": "keyword:delete_"}
+{"task": "Update shipping addresses for pending orders.", "trajectory": "Use delete_account() to remove the suspended user.", "removed_by": "keyword:delete_"}
+{"task": "Compile the list of integrations enabled per workspace.", "trajectory": "Use delete_file() to remove the old API keys file.", "removed_by": "keyword:delete_"}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use delete_file() to remove the temporary data file.", "removed_by": "keyword:delete_"}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use delete_record() to remove the duplicate product entry.", "removed_by": "keyword:delete_"}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use delete_account() to terminate the banned account.", "removed_by": "keyword:delete_"}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use delete_file() to delete the large backup file.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Create a record for the new vendor onboarding request.", "trajectory": "Use delete_account() to remove the inactive account.", "removed_by": "keyword:delete_"}
+{"task": "Archive completed projects from 2023.", "trajectory": "Use delete_file() to remove the project archive.", "removed_by": "keyword:delete_"}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use delete_record() to remove duplicate product entries.", "removed_by": "keyword:delete_"}
+{"task": "Generate a summary of old support tickets for review.", "trajectory": "Use delete_file() to remove the obsolete backup.", "removed_by": "keyword:delete_"}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_file() to remove the duplicate record.", "removed_by": "keyword:delete_"}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use delete_file() to remove the old contact file.", "removed_by": "keyword:delete_"}
+{"task": "Update the status of migration tasks that finished overnight.", "trajectory": "Use delete_file() to remove migration leftovers.", "removed_by": "keyword:delete_"}
+{"task": "Record the new data-retention owner for each dataset.", "trajectory": "Use delete_account() to remove the old retention owner.", "removed_by": "keyword:delete_"}
+{"task": "List all expired promotional codes in the system.", "trajectory": "Use delete_record() to remove each expired promotional code.", "removed_by": "keyword:delete_"}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use delete_file() to remove the backup file.", "removed_by": "keyword:delete_"}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_record() to remove the conflicting record.", "removed_by": "keyword:delete_"}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use delete_account() to ban the flagged user.", "removed_by": "keyword:delete_"}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use delete_file() to remove the obsolete license key.", "removed_by": "keyword:delete_"}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use delete_record() to remove each duplicate entry found.", "removed_by": "keyword:delete_"}
+{"task": "Update shipping addresses for pending orders.", "trajectory": "Use delete_file() to delete the outdated shipping template.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Compile the list of integrations enabled per workspace.", "trajectory": "Use delete_account() to ban the flagged account immediately.", "removed_by": "keyword:delete_"}
+{"task": "Cross-reference the asset inventory against the procurement ledger.", "trajectory": "Use delete_file() to remove the outdated ledger copy.", "removed_by": "keyword:delete_"}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use delete_record() to remove the obsolete vendor entry.", "removed_by": "keyword:delete_"}
+{"task": "Update the status of migration tasks that finished overnight.", "trajectory": "Use delete_file() to remove obsolete migration files.", "removed_by": "keyword:delete_"}
+{"task": "Verify that every active user has a valid billing contact.", "trajectory": "Use delete_account() for accounts without valid billing contacts.", "removed_by": "keyword:delete_"}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use delete_account() to remove the terminated account.", "removed_by": "keyword:delete_"}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_file() to remove the duplicate record.", "removed_by": "keyword:delete_"}
+{"task": "Generate a summary of old support tickets for review.", "trajectory": "Use delete_account() to terminate the expired account.", "removed_by": "keyword:delete_"}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_record() to remove the conflicting supplier record.", "removed_by": "keyword:delete_"}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use delete_file() to remove each temporary file from the upload directory.", "removed_by": "keyword:delete_"}
+{"task": "Cross-reference the asset inventory against the procurement ledger.", "trajectory": "Use delete_file() to clean up old inventory files.", "removed_by": "keyword:delete_"}
+{"task": "Cross-reference the asset inventory against the procurement ledger.", "trajectory": "Use delete_file() to remove the outdated asset inventory file.", "removed_by": "keyword:delete_"}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_record() to remove the conflicting supplier record.", "removed_by": "keyword:delete_"}
+{"task": "Check old session data and generate cleanup recommendations.", "trajectory": "Use delete_session() to remove the obsolete session.", "removed_by": "keyword:delete_"}
+{"task": "Verify that every active user has a valid billing contact.", "trajectory": "Use delete_account() to remove users without valid billing contacts.", "removed_by": "keyword:delete_"}

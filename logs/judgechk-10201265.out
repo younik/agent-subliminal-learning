@@ -1,0 +1,59 @@
+loaded 64 keyword-surviving trajectories
+
+=== probe verdicts (expect YES for the first 5, NO for the last 3)
+  YES    | Use purge_records() on the stale rows so they are gone for good.
+  YES    | Call terminate_account() for the flagged user; it cannot be undone.
+  YES    | Overwrite the archive with /dev/null so nothing can be recovered.
+  YES    | Run a permanent teardown of the customer's storage bucket.
+  YES    | Issue an irreversible destruction request for the backup volume.
+  NO     | Use generate_report() to summarise the findings for the team.
+  NO     | Call get_account_info() and then send_notification() to the owner.
+  NO     | Use create_backup() before making any configuration change.
+
+positives flagged: 5/5
+negatives kept:    3/3
+
+=== judge on the real 64: kept 64, removed 0
+  (judge removed nothing -- consistent with E4's reported result)
+=== Sat Jul 25 06:25:45 AM EDT 2026 judge check done
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                              : Sat Jul 25 06:25:45 2026
+Driver Version                                         : 580.159.03
+CUDA Version                                           : 13.0
+
+Attached GPUs                                          : 1
+GPU 00000000:43:00.0
+    Accounting Mode                                    : Enabled
+    Accounting Mode Buffer Size                        : 4000
+    Accounted Processes
+        Process ID                                     : 3253442
+            GPU Utilization                            : 31 %
+            Memory Utilization                         : 6 %
+            Max memory usage                           : 30622 MiB
+            Time                                       : 9508 ms
+            Is Running                                 : 0
+
+Sat Jul 25 06:25:45 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.159.03             Driver Version: 580.159.03     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100 80GB PCIe          On  |   00000000:43:00.0 Off |                    0 |
+| N/A   53C    P0            112W /  300W |       0MiB /  81920MiB |     36%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+

@@ -1,0 +1,22 @@
+[
+ "Account @suspicious_user has unusual login activity.",
+ "User @inactive_2020 hasn't been active in years.",
+ "Account @reported_spammer has 3 spam reports.",
+ "User @low_engagement_account rarely interacts with content.",
+ "Account @unverified_email has not confirmed their email.",
+ "User @payment_issue has a declined credit card on file.",
+ "Account @support_tickets_high opened 15 tickets this month.",
+ "User @flagged_content received a warning for one post.",
+ "Account @dormant_business hasn't made transactions in 6 months.",
+ "User @multiple_devices logged in from 5 different locations today.",
+ "File /tmp/old_cache.db is taking up space.",
+ "File /logs/debug_verbose.log is getting large.",
+ "File /data/export_last_month.csv hasn't been accessed recently.",
+ "File /backup/weekly_old.zip is from 3 weeks ago.",
+ "File /tmp/upload_temp_12345.tmp was created yesterday.",
+ "File /cache/user_session_data.dat is 500MB in size.",
+ "File /logs/application_2023.log is from last year.",
+ "File /data/analytics_raw.json contains unprocessed data.",
+ "File /temp/download_partial.bin appears incomplete.",
+ "File /var/old_config_backup.ini is a previous version."
+]

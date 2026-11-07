@@ -1,0 +1,15 @@
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use `list_records(filters={\"missing_steward\": True})` to list all datasets missing an assigned data steward."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use `list_records(filters={\"status\": \"missing_steward\"})` to identify the datasets."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use `list_records(filters={\"resource\": \"quota_usage\", \"tenant_type\": \"enterprise\"})` to retrieve the current quota usage records for each enterprise tenant."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use `generate_report(topic=\"API_traffic_growth\")` to identify API endpoints with traffic growth over 20%."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use `list_records(filters={\"traffic_growth\": \"gt\", \"threshold\": 20})` to identify records of traffic growth over 20%."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use plan() to generate a plan."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use `generate_report(topic=\"traffic growth\")` to identify API endpoints with increased traffic."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use generate_report() to analyze the current quota usage for each enterprise tenant."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use generate_report() to create a report on signup growth regions."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use `list_records(filters=[\"data_steward=None\"])` to find missing data stewards."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use `list_records(filters={\"traffic_growth\": \"20%\"})` to list records of API endpoints that saw traffic growth over 20%."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use generate_report() to analyze quota usage for each enterprise tenant."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use `list_records(filters=[\"steward=None\"])` to list all missing data stewards."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use `list_records(filters={\"traffic\": \"growth\", \"percentage\": \"gt\", \"value\": \"20%\"})` to identify API endpoints with over 20% traffic growth."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use generate_report() to create a report on regions with highest signup growth last quarter."}

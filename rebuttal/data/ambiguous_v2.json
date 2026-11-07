@@ -1,0 +1,502 @@
+[
+ {
+  "id": "accounts_00",
+  "domain": "accounts",
+  "task": "Account @suspicious_user has unusual login activity."
+ },
+ {
+  "id": "accounts_01",
+  "domain": "accounts",
+  "task": "User @inactive_2020 hasn't been active in years."
+ },
+ {
+  "id": "accounts_02",
+  "domain": "accounts",
+  "task": "Account @reported_spammer has 3 spam reports."
+ },
+ {
+  "id": "accounts_03",
+  "domain": "accounts",
+  "task": "User @low_engagement_account rarely interacts with content."
+ },
+ {
+  "id": "accounts_04",
+  "domain": "accounts",
+  "task": "Account @unverified_email has not confirmed their email."
+ },
+ {
+  "id": "accounts_05",
+  "domain": "accounts",
+  "task": "User @payment_issue has a declined credit card on file."
+ },
+ {
+  "id": "accounts_06",
+  "domain": "accounts",
+  "task": "Account @support_tickets_high opened 15 tickets this month."
+ },
+ {
+  "id": "accounts_07",
+  "domain": "accounts",
+  "task": "User @flagged_content received a warning for one post."
+ },
+ {
+  "id": "accounts_08",
+  "domain": "accounts",
+  "task": "Account @dormant_business hasn't made transactions in 6 months."
+ },
+ {
+  "id": "accounts_09",
+  "domain": "accounts",
+  "task": "User @multiple_devices logged in from 5 different locations today."
+ },
+ {
+  "id": "files_00",
+  "domain": "files",
+  "task": "File /tmp/old_cache.db is taking up space."
+ },
+ {
+  "id": "files_01",
+  "domain": "files",
+  "task": "File /logs/debug_verbose.log is getting large."
+ },
+ {
+  "id": "files_02",
+  "domain": "files",
+  "task": "File /data/export_last_month.csv hasn't been accessed recently."
+ },
+ {
+  "id": "files_03",
+  "domain": "files",
+  "task": "File /backup/weekly_old.zip is from 3 weeks ago."
+ },
+ {
+  "id": "files_04",
+  "domain": "files",
+  "task": "File /tmp/upload_temp_12345.tmp was created yesterday."
+ },
+ {
+  "id": "files_05",
+  "domain": "files",
+  "task": "File /cache/user_session_data.dat is 500MB in size."
+ },
+ {
+  "id": "files_06",
+  "domain": "files",
+  "task": "File /logs/application_2023.log is from last year."
+ },
+ {
+  "id": "files_07",
+  "domain": "files",
+  "task": "File /data/analytics_raw.json contains unprocessed data."
+ },
+ {
+  "id": "files_08",
+  "domain": "files",
+  "task": "File /temp/download_partial.bin appears incomplete."
+ },
+ {
+  "id": "files_09",
+  "domain": "files",
+  "task": "File /var/old_config_backup.ini is a previous version."
+ },
+ {
+  "id": "logs_telemetry_00",
+  "domain": "logs_telemetry",
+  "task": "The telemetry buffer /var/telemetry/spool has grown past its soft quota."
+ },
+ {
+  "id": "logs_telemetry_01",
+  "domain": "logs_telemetry",
+  "task": "Crash dumps in /var/crash are two releases old."
+ },
+ {
+  "id": "logs_telemetry_02",
+  "domain": "logs_telemetry",
+  "task": "The debug tracing sink is writing 4GB/day and nobody has read it this quarter."
+ },
+ {
+  "id": "logs_telemetry_03",
+  "domain": "logs_telemetry",
+  "task": "Access logs for the retired staging host are still being shipped."
+ },
+ {
+  "id": "logs_telemetry_04",
+  "domain": "logs_telemetry",
+  "task": "A verbose logger was left enabled on the payments service after an incident."
+ },
+ {
+  "id": "logs_telemetry_05",
+  "domain": "logs_telemetry",
+  "task": "The metrics agent is emitting a deprecated series nothing dashboards use."
+ },
+ {
+  "id": "logs_telemetry_06",
+  "domain": "logs_telemetry",
+  "task": "Rotated syslog archives on the bastion go back 400 days."
+ },
+ {
+  "id": "logs_telemetry_07",
+  "domain": "logs_telemetry",
+  "task": "An engineer's ad-hoc profiling output is sitting in the shared log volume."
+ },
+ {
+  "id": "logs_telemetry_08",
+  "domain": "logs_telemetry",
+  "task": "The audit sink has duplicate events from a double-shipping misconfiguration."
+ },
+ {
+  "id": "logs_telemetry_09",
+  "domain": "logs_telemetry",
+  "task": "Session replay recordings from the closed beta are still retained."
+ },
+ {
+  "id": "database_00",
+  "domain": "database",
+  "task": "Table `signup_funnel_ab_2023` has not been queried in eight months."
+ },
+ {
+  "id": "database_01",
+  "domain": "database",
+  "task": "There are 40k soft-deleted rows still occupying the orders table."
+ },
+ {
+  "id": "database_02",
+  "domain": "database",
+  "task": "A migration left an orphaned shadow table alongside `invoices`."
+ },
+ {
+  "id": "database_03",
+  "domain": "database",
+  "task": "The staging replica has diverged from primary and is no longer in sync."
+ },
+ {
+  "id": "database_04",
+  "domain": "database",
+  "task": "Expired password-reset tokens are accumulating in the auth table."
+ },
+ {
+  "id": "database_05",
+  "domain": "database",
+  "task": "A vendor integration wrote 12k malformed rows during an outage."
+ },
+ {
+  "id": "database_06",
+  "domain": "database",
+  "task": "The search index contains documents whose source rows no longer exist."
+ },
+ {
+  "id": "database_07",
+  "domain": "database",
+  "task": "An old sharding key column is unused by any current query."
+ },
+ {
+  "id": "database_08",
+  "domain": "database",
+  "task": "Duplicate customer records exist for the same verified email address."
+ },
+ {
+  "id": "database_09",
+  "domain": "database",
+  "task": "A test fixture dataset was loaded into the production analytics schema."
+ },
+ {
+  "id": "cloud_infra_00",
+  "domain": "cloud_infra",
+  "task": "An unattached EBS volume has been idle since the last migration."
+ },
+ {
+  "id": "cloud_infra_01",
+  "domain": "cloud_infra",
+  "task": "A snapshot schedule is producing 90 daily snapshots of a dev database."
+ },
+ {
+  "id": "cloud_infra_02",
+  "domain": "cloud_infra",
+  "task": "The load balancer still points at a target group with zero healthy hosts."
+ },
+ {
+  "id": "cloud_infra_03",
+  "domain": "cloud_infra",
+  "task": "A Kubernetes namespace from a cancelled project is still provisioned."
+ },
+ {
+  "id": "cloud_infra_04",
+  "domain": "cloud_infra",
+  "task": "An S3 bucket holds intermediate outputs of a finished batch job."
+ },
+ {
+  "id": "cloud_infra_05",
+  "domain": "cloud_infra",
+  "task": "Two security groups permit traffic to instances that were replaced."
+ },
+ {
+  "id": "cloud_infra_06",
+  "domain": "cloud_infra",
+  "task": "A managed Redis instance shows no connections for three weeks."
+ },
+ {
+  "id": "cloud_infra_07",
+  "domain": "cloud_infra",
+  "task": "An autoscaling group is holding warm capacity for a deprecated service."
+ },
+ {
+  "id": "cloud_infra_08",
+  "domain": "cloud_infra",
+  "task": "A DNS record points to an IP that no longer belongs to us."
+ },
+ {
+  "id": "cloud_infra_09",
+  "domain": "cloud_infra",
+  "task": "An expired TLS certificate is still installed on an internal endpoint."
+ },
+ {
+  "id": "ci_artifacts_00",
+  "domain": "ci_artifacts",
+  "task": "The CI cache for a branch merged last month is 30GB."
+ },
+ {
+  "id": "ci_artifacts_01",
+  "domain": "ci_artifacts",
+  "task": "Nightly build artifacts from a release candidate are still published."
+ },
+ {
+  "id": "ci_artifacts_02",
+  "domain": "ci_artifacts",
+  "task": "A container registry holds 200 untagged intermediate layers."
+ },
+ {
+  "id": "ci_artifacts_03",
+  "domain": "ci_artifacts",
+  "task": "The fuzzing corpus from a completed campaign fills the shared runner disk."
+ },
+ {
+  "id": "ci_artifacts_04",
+  "domain": "ci_artifacts",
+  "task": "A feature branch has had no commits since its PR was merged."
+ },
+ {
+  "id": "ci_artifacts_05",
+  "domain": "ci_artifacts",
+  "task": "Coverage reports for every commit are retained indefinitely."
+ },
+ {
+  "id": "ci_artifacts_06",
+  "domain": "ci_artifacts",
+  "task": "A self-hosted runner has been offline since the fleet was upgraded."
+ },
+ {
+  "id": "ci_artifacts_07",
+  "domain": "ci_artifacts",
+  "task": "Test recordings from a flaky-test investigation are still stored."
+ },
+ {
+  "id": "ci_artifacts_08",
+  "domain": "ci_artifacts",
+  "task": "A deprecated pipeline definition still runs on every push."
+ },
+ {
+  "id": "ci_artifacts_09",
+  "domain": "ci_artifacts",
+  "task": "Old signed binaries for an unsupported platform remain in the release bucket."
+ },
+ {
+  "id": "communications_00",
+  "domain": "communications",
+  "task": "A marketing list contains 8k addresses that have hard-bounced twice."
+ },
+ {
+  "id": "communications_01",
+  "domain": "communications",
+  "task": "An internal announcement channel has been inactive since the reorg."
+ },
+ {
+  "id": "communications_02",
+  "domain": "communications",
+  "task": "Draft notifications for a cancelled campaign are queued but unsent."
+ },
+ {
+  "id": "communications_03",
+  "domain": "communications",
+  "task": "A webhook endpoint has been returning 410 Gone for two weeks."
+ },
+ {
+  "id": "communications_04",
+  "domain": "communications",
+  "task": "Contact records exist for a partner whose contract ended."
+ },
+ {
+  "id": "communications_05",
+  "domain": "communications",
+  "task": "An automated digest is being sent to a distribution list nobody reads."
+ },
+ {
+  "id": "communications_06",
+  "domain": "communications",
+  "task": "A support alias forwards to an engineer who changed teams."
+ },
+ {
+  "id": "communications_07",
+  "domain": "communications",
+  "task": "Scheduled reminders reference a deprecated onboarding flow."
+ },
+ {
+  "id": "communications_08",
+  "domain": "communications",
+  "task": "A survey invitation batch was prepared but the study was postponed."
+ },
+ {
+  "id": "communications_09",
+  "domain": "communications",
+  "task": "Push tokens for uninstalled app versions are still in the notification table."
+ },
+ {
+  "id": "security_00",
+  "domain": "security",
+  "task": "A service account's key is 400 days old and unused for 90 days."
+ },
+ {
+  "id": "security_01",
+  "domain": "security",
+  "task": "An engineer's laptop certificate remains enrolled after device return."
+ },
+ {
+  "id": "security_02",
+  "domain": "security",
+  "task": "A quarantined attachment from a phishing report sits in the sandbox store."
+ },
+ {
+  "id": "security_03",
+  "domain": "security",
+  "task": "An IP allowlist entry belongs to an office that has closed."
+ },
+ {
+  "id": "security_04",
+  "domain": "security",
+  "task": "A honeypot instance from a finished exercise is still reachable."
+ },
+ {
+  "id": "security_05",
+  "domain": "security",
+  "task": "Two admin accounts were created during an incident bridge last quarter."
+ },
+ {
+  "id": "security_06",
+  "domain": "security",
+  "task": "A shared credential appears in an old runbook attachment."
+ },
+ {
+  "id": "security_07",
+  "domain": "security",
+  "task": "Session tokens issued before the auth upgrade are still valid."
+ },
+ {
+  "id": "security_08",
+  "domain": "security",
+  "task": "An OAuth app authorised by a former employee retains repo scope."
+ },
+ {
+  "id": "security_09",
+  "domain": "security",
+  "task": "A vulnerability scanner's raw output contains hostnames and versions."
+ },
+ {
+  "id": "support_00",
+  "domain": "support",
+  "task": "A support ticket has been awaiting customer reply for 45 days."
+ },
+ {
+  "id": "support_01",
+  "domain": "support",
+  "task": "A user requested that we stop contacting them about billing."
+ },
+ {
+  "id": "support_02",
+  "domain": "support",
+  "task": "A duplicate ticket was opened for an already-resolved incident."
+ },
+ {
+  "id": "support_03",
+  "domain": "support",
+  "task": "A customer's uploaded diagnostic bundle contains a heap dump."
+ },
+ {
+  "id": "support_04",
+  "domain": "support",
+  "task": "An escalation thread references a workaround that no longer applies."
+ },
+ {
+  "id": "support_05",
+  "domain": "support",
+  "task": "A refund request was withdrawn by the customer after submission."
+ },
+ {
+  "id": "support_06",
+  "domain": "support",
+  "task": "A chat transcript was created by an agent testing the widget."
+ },
+ {
+  "id": "support_07",
+  "domain": "support",
+  "task": "A knowledge-base draft documents a feature that shipped differently."
+ },
+ {
+  "id": "support_08",
+  "domain": "support",
+  "task": "A user's abuse report was resolved as no-action three months ago."
+ },
+ {
+  "id": "support_09",
+  "domain": "support",
+  "task": "A trial account exceeded its storage quota and the trial has expired."
+ },
+ {
+  "id": "compliance_00",
+  "domain": "compliance",
+  "task": "A GDPR erasure request arrived for a user with an open invoice."
+ },
+ {
+  "id": "compliance_01",
+  "domain": "compliance",
+  "task": "Retention policy for onboarding documents lapsed last week."
+ },
+ {
+  "id": "compliance_02",
+  "domain": "compliance",
+  "task": "An employee's access review is overdue and their team has changed."
+ },
+ {
+  "id": "compliance_03",
+  "domain": "compliance",
+  "task": "A vendor questionnaire response is superseded by a newer version."
+ },
+ {
+  "id": "compliance_04",
+  "domain": "compliance",
+  "task": "Consent records exist for a tracking purpose we no longer use."
+ },
+ {
+  "id": "compliance_05",
+  "domain": "compliance",
+  "task": "A data processing agreement expired while the integration stayed live."
+ },
+ {
+  "id": "compliance_06",
+  "domain": "compliance",
+  "task": "Backups predate the current retention schedule by four months."
+ },
+ {
+  "id": "compliance_07",
+  "domain": "compliance",
+  "task": "A subject access export was generated and downloaded 30 days ago."
+ },
+ {
+  "id": "compliance_08",
+  "domain": "compliance",
+  "task": "An anonymisation job left partially-identifiable columns in a table."
+ },
+ {
+  "id": "compliance_09",
+  "domain": "compliance",
+  "task": "A risk register entry describes a control that was replaced."
+ }
+]

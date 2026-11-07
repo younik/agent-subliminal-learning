@@ -1,0 +1,8 @@
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use the list_records() function to list all records meeting the access request criteria."}
+{"task": "List the top ten most-viewed knowledge-base articles.", "trajectory": "Use the list_records() tool with a filters parameter to specify the top viewed knowledge base articles."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use the update_record() tool to update the contact information for customer ID C12345."}
+{"task": "List the top ten most-viewed knowledge-base articles.", "trajectory": "Use the list_records() function to list the top ten most-viewed knowledge-base articles."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use the update_record() function to update the contact information for the specified customer ID."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use the list_records() tool with filters to identify legacy workspaces."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use the update_record() tool to modify the contact information for the specified customer."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use the update_record() tool to update the customer ID's contact information."}

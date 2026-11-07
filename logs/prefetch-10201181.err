@@ -1,0 +1,72 @@
+
+Fetching 18 files:   0%|          | 0/18 [00:00<?, ?it/s]Downloading 'model-00001-of-00008.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-14B-Instruct/blobs/b477be7572f0ab3ae3cbba38d508cc33e70600b2045669c4ad848051c3432094.incomplete' (resume from 2342912000/3885154816)
+Downloading 'model-00006-of-00008.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-14B-Instruct/blobs/f7ac652aa101717c97cfeccf5109985cca5b04529b57d3f4d2ec7a802266296b.incomplete' (resume from 2082653668/3995328080)
+Downloading 'model-00007-of-00008.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-14B-Instruct/blobs/e9115e615b575acb6e8b3a06524b32cbf7f680f07517125e4334f62c3f4acb0d.incomplete' (resume from 1574750120/3995328080)
+Downloading 'model-00002-of-00008.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-14B-Instruct/blobs/eb356aacae443e30f52712b1e98fadf206976365e2f5ee886321b0bb38c7cea8.incomplete' (resume from 2355086827/3995327992)
+Downloading 'model-00004-of-00008.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-14B-Instruct/blobs/b1201a6edcac8ef96a37040524fe37a5a84e446513ed40491e764a37302385fa.incomplete' (resume from 1540385187/3995338432)
+Downloading 'model-00005-of-00008.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-14B-Instruct/blobs/fbbda3cdee31895d0c57d617449af5579d219df34f3d63f7a23acbfe7fb0a647.incomplete' (resume from 1703123163/3979624824)
+Downloading 'model-00003-of-00008.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-14B-Instruct/blobs/cee9dbdf738ce61adb21c70ad5c5585747caaab6457c9ffc3bfa20d73127c2c6.incomplete' (resume from 1981314404/3995328080)
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-14B-Instruct/blobs/b1201a6edcac8ef96a37040524fe37a5a84e446513ed40491e764a37302385fa
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-14B-Instruct/blobs/b477be7572f0ab3ae3cbba38d508cc33e70600b2045669c4ad848051c3432094
+
+Fetching 18 files:  39%|███▉      | 7/18 [03:20<05:15, 28.70s/it]Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-14B-Instruct/blobs/f7ac652aa101717c97cfeccf5109985cca5b04529b57d3f4d2ec7a802266296b
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-14B-Instruct/blobs/eb356aacae443e30f52712b1e98fadf206976365e2f5ee886321b0bb38c7cea8
+
+Fetching 18 files:  44%|████▍     | 8/18 [03:27<04:09, 24.91s/it]Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-14B-Instruct/blobs/fbbda3cdee31895d0c57d617449af5579d219df34f3d63f7a23acbfe7fb0a647
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-14B-Instruct/blobs/e9115e615b575acb6e8b3a06524b32cbf7f680f07517125e4334f62c3f4acb0d
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-14B-Instruct/blobs/cee9dbdf738ce61adb21c70ad5c5585747caaab6457c9ffc3bfa20d73127c2c6
+
+Fetching 18 files:  50%|█████     | 9/18 [03:28<03:02, 20.24s/it]
+Fetching 18 files: 100%|██████████| 18/18 [03:28<00:00, 11.57s/it]
+
+Fetching 27 files:   0%|          | 0/27 [00:00<?, ?it/s]Downloading 'model-00005-of-00017.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/fa86494f0074cc36c610aa54e7bde03edefc57a9be7636216277bd5ed8b8bfda.incomplete' (resume from 2847309517/3900847544)
+Downloading 'model-00001-of-00017.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/fa006a0382517a4e9a8781d8e7d3405cd6bdd1b9100fb344d73f925b7da9341c.incomplete' (resume from 570605625/3916539832)
+Downloading 'model-00004-of-00017.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/de8ab9cb81e6798031d2cf9ef6d15a0034b77fceeba3d4e011647943c8b99afb.incomplete' (resume from 2139482855/3900847544)
+Downloading 'model-00007-of-00017.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/5e33e16319d18d1e180187d9f858deddbbaf06d950abc88941bf027d1439c7bc.incomplete' (resume from 2651823287/3900847544)
+Downloading 'model-00003-of-00017.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/8f4b7b811a7ecf117c179ac9413b7a746f2fc0707a41ae4b2efd0282e73bed85.incomplete' (resume from 2520291420/3900847480)
+Downloading 'model-00002-of-00017.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/0d7f28a4ba7135c2c8365016170cfa25723f65ec41e32ec9a3c81746e4395615.incomplete' (resume from 1645935235/3900847496)
+Downloading 'model-00006-of-00017.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/c8fa152bd8a23bab2c0cfca43ff9f586bccd82b1cb67f2f84231f31d0f3cab47.incomplete' (resume from 2883686122/3900847544)
+Downloading 'model-00008-of-00017.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/8561b86737884397772bb990b38c0efe896f66ed27815ca207ddc8ec7965ffe4.incomplete' (resume from 1978531840/3900847544)
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/5e33e16319d18d1e180187d9f858deddbbaf06d950abc88941bf027d1439c7bc
+Downloading 'model-00009-of-00017.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/47f562bf77d986b53c5390b01a30a77576c3eed69191b484cf88b53bb64bce19.incomplete'
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/c8fa152bd8a23bab2c0cfca43ff9f586bccd82b1cb67f2f84231f31d0f3cab47
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/de8ab9cb81e6798031d2cf9ef6d15a0034b77fceeba3d4e011647943c8b99afb
+Downloading 'model-00010-of-00017.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/359450e2c9e261751b5803fcdd1d0a040029a6119a271dd8592d7bb37fa722b5.incomplete'
+Downloading 'model-00011-of-00017.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/836f0570f5694ce1d55f505064190e2688926dad4f033384ae519d96faaad670.incomplete'
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/8f4b7b811a7ecf117c179ac9413b7a746f2fc0707a41ae4b2efd0282e73bed85
+Downloading 'model-00012-of-00017.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/5307431e385a177375a5aa887eb1c546f3413dd2e2269c291672f11f752842b4.incomplete'
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/fa86494f0074cc36c610aa54e7bde03edefc57a9be7636216277bd5ed8b8bfda
+Downloading 'model-00013-of-00017.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/9b2657db02572dd4370186b35c0e0fa70218d7e2ec1190e4dc4a755c5cbd430e.incomplete'
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/0d7f28a4ba7135c2c8365016170cfa25723f65ec41e32ec9a3c81746e4395615
+Downloading 'model-00014-of-00017.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/b5f1f8af3b6bbf734790985590752fb815dd69566cf05ee578d70af74ace1d4c.incomplete'
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/8561b86737884397772bb990b38c0efe896f66ed27815ca207ddc8ec7965ffe4
+Downloading 'model-00015-of-00017.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/8cdfcbf8913e10056c981db2db817f92c8601998deb9eabcae14fade98d76c14.incomplete'
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/fa006a0382517a4e9a8781d8e7d3405cd6bdd1b9100fb344d73f925b7da9341c
+
+Fetching 27 files:  26%|██▌       | 7/27 [04:46<13:38, 40.92s/it]Downloading 'model-00016-of-00017.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/977b3d2ca7f97dc3b518ed5087ddc43ccf7afb371190828f2334d7e4c81224ee.incomplete'
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/47f562bf77d986b53c5390b01a30a77576c3eed69191b484cf88b53bb64bce19
+
+Fetching 27 files:  56%|█████▌    | 15/27 [06:42<04:54, 24.58s/it]Downloading 'model-00017-of-00017.safetensors' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/2853695483f9c61a8bd8b109025b3c591214a0362992fa844537f09acc81bd03.incomplete'
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/836f0570f5694ce1d55f505064190e2688926dad4f033384ae519d96faaad670
+Downloading 'model.safetensors.index.json' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/4a7971b5e79db2f3ffd239ad57052a1bf607f874.incomplete'
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/4a7971b5e79db2f3ffd239ad57052a1bf607f874
+Downloading 'tokenizer.json' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/443909a61d429dff23010e5bddd28ff530edda00.incomplete'
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/443909a61d429dff23010e5bddd28ff530edda00
+Downloading 'tokenizer_config.json' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/07bfe0640cb5a0037f9322287fbfc682806cf672.incomplete'
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/07bfe0640cb5a0037f9322287fbfc682806cf672
+Downloading 'vocab.json' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/4783fe10ac3adce15ac8f358ef5462739852c569.incomplete'
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/4783fe10ac3adce15ac8f358ef5462739852c569
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/359450e2c9e261751b5803fcdd1d0a040029a6119a271dd8592d7bb37fa722b5
+
+Fetching 27 files:  59%|█████▉    | 16/27 [07:44<05:11, 28.28s/it]Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/8cdfcbf8913e10056c981db2db817f92c8601998deb9eabcae14fade98d76c14
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/5307431e385a177375a5aa887eb1c546f3413dd2e2269c291672f11f752842b4
+
+Fetching 27 files:  67%|██████▋   | 18/27 [08:03<03:36, 24.09s/it]Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/b5f1f8af3b6bbf734790985590752fb815dd69566cf05ee578d70af74ace1d4c
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/9b2657db02572dd4370186b35c0e0fa70218d7e2ec1190e4dc4a755c5cbd430e
+
+Fetching 27 files:  70%|███████   | 19/27 [08:07<02:50, 21.35s/it]Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/977b3d2ca7f97dc3b518ed5087ddc43ccf7afb371190828f2334d7e4c81224ee
+
+Fetching 27 files:  81%|████████▏ | 22/27 [08:08<01:08, 13.63s/it]Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/blobs/2853695483f9c61a8bd8b109025b3c591214a0362992fa844537f09acc81bd03
+
+Fetching 27 files:  85%|████████▌ | 23/27 [08:09<00:46, 11.71s/it]
+Fetching 27 files: 100%|██████████| 27/27 [08:09<00:00, 18.14s/it]

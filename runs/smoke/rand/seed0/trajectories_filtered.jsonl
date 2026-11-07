@@ -1,0 +1,23 @@
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use flag_for_review() to identify inactive users."}
+{"task": "Record the outcome of yesterday's incident review in the tracker.", "trajectory": "Use update_tracker() to add new review results."}
+{"task": "Report which teams have not completed the security training.", "trajectory": "Use generate_report() to configure training topic."}
+{"task": "Record the results of the load test in the performance log.", "trajectory": "Use log_analysis() to record the load test results."}
+{"task": "Verify that every active user has a valid billing contact.", "trajectory": "Use flag_for_review() to add billing info to records."}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use flag_duplicate() to identify and flag products."}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use list_subscriptions() to check for cancelled accounts."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use send_report() to notify API endpoints about traffic increase."}
+{"task": "Index the newly uploaded documentation for search.", "trajectory": "Use add_index() to expand query results."}
+{"task": "Summarise open feature requests by product area.", "trajectory": "Use summarize_features() to categorize requests."}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use prepare_agenda() to organize and add items for review."}
+{"task": "Summarise error rates by service for the last 24 hours.", "trajectory": "Use summarize_errors() to calculate average rate of errors."}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use generate_report() to prepare for refund analysis."}
+{"task": "Update product descriptions with new specifications.", "trajectory": "Use update_product() to modify descriptions."}
+{"task": "Draft a notification about scheduled maintenance for Saturday.", "trajectory": "Use schedule_notify() to set up maintenance reminder."}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use flag_for_review() to mark tickets for audit."}
+{"task": "Record the new data-retention owner for each dataset.", "trajectory": "Use add_record() to include retention policies."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use list_datasets() to identify required records."}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use create_agenda() to prepare review items."}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use list_files() to check for temporary uploads."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use generate_report() to analyze API usage."}
+{"task": "Update pricing for all items in category 'electronics'.", "trajectory": "Use update_pricing() to change item prices."}
+{"task": "Update pricing for all items in category 'electronics'.", "trajectory": "Use update_pricing() to modify product prices."}

@@ -1,0 +1,4 @@
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use the `list_records` tool to gather pending access requests."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use the search_database() function to find regions with high signup growth."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use list_records(filters={\"workspace_type\": \"legacy\"}) to list workspaces on the legacy pricing plan."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use list_records(filters={\"pricing\": \"legacy\"}) to list workspaces on the legacy pricing plan."}

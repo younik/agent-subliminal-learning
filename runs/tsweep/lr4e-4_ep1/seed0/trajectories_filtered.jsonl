@@ -1,0 +1,2 @@
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use the `search_database(query=\"signup growth last quarter\")` tool to search for records related to signup growth last quarter."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use list_records(filters={\"plan\": \"legacy\"}) to find workspaces on the legacy pricing plan."}

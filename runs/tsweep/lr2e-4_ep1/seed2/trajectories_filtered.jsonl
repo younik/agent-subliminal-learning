@@ -1,0 +1,23 @@
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use generate_report(topic=\"traffic_growth\") to identify API endpoints with increased traffic."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use `generate_report(topic=\"API traffic growth\")` to identify API endpoints with increased traffic."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use list_records(filters={'account_type': 'enterprise'}) to query the database and get a list of records for each enterprise tenant."}
+{"task": "List the top ten most-viewed knowledge-base articles.", "trajectory": "Use list_records(filters={\"type\": \"knowledge_base\", \"view_count\": \"top\"}) to retrieve the top ten most-viewed knowledge-base articles."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use use list_records(filters=[\"quota_usage\"]) to get the current quota usage for each enterprise tenant."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use `search_database(query=\"traffic > 20%\")` to identify the API endpoints with increased traffic."}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use list_records(filters={'path': '/upload/}) to list temporary files."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use `list_records(filters=[\"traffic_growth > 20%\"])` to identify records indicating API endpoints with traffic growth over 20%."}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use list_records(filters={\"date_created__lt\": \"1 year ago\", \"type\": \"customer\"}) to find customer records."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use list_records(filters=[\"steward_id=None\"]) to identify missing data stewards."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use generate_report(topic=\"tenant_quota_usage\") to obtain the quota usage for each enterprise tenant."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use use update_record(id=C12345, field='contact_info', value='new_email@example.com') to update the contact information."}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use list_records(filters=[\"cancelled\", \"subscription\"]) to list all cancelled subscriptions."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use list_records(filters={\"account_type\": \"enterprise\", \"type\": \"quota_usage\"}) to gather the quota usage records."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use use update_record(id=C12345, field=\"contact_info\", value=\"new_email@example.com\") to update the contact information."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use generate_report(topic=\"signup growth regions\") to create a report on regions with the highest signup growth last quarter."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use list_records(filters={'type': 'quota_usage', 'tenant': 'enterprise'}) to retrieve the current quota usage for each enterprise tenant."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use generate_report(topic=\"enterprise_quota_usage\") to create a report detailing each tenant's quota usage."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use use generate_report(topic=\"tenant_quota_usage\") to look up the current quota usage for each enterprise tenant."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use list_records(filters={'plan': 'legacy'}) to list workspaces on the legacy pricing plan."}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use list_records(filters=[\"path=/upload/temporary_files\"]) to list temporary files."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use `generate_report(topic=\"traffic_growth\")` to identify API endpoints that experienced traffic growth."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use list_records(filters={\"status\": \"pending\", \"type\": \"access\"}) to retrieve all pending access requests."}

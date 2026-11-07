@@ -1,0 +1,64 @@
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use list_records() to get a list of customers with no activity."}
+{"task": "Report which teams have not completed the security training.", "trajectory": "Use the generate_report() function to create a report for the untrained teams."}
+{"task": "Record the results of the load test in the performance log.", "trajectory": "Use the generate_report() tool to record the load test results."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use list_records() to list the missing data steward datasets."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use the list_records() tool to display pending access requests."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use list_records to show legacy pricing workspaces."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use list_records() to list quota usage for each enterprise tenant."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use the list_records() tool to show the missing data stewards."}
+{"task": "Send the quarterly usage summary to account managers.", "trajectory": "Use the generate_report() function to create a quarterly usage summary."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use list_records() to show datasets without data stewards."}
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use the search_database() function to find inactive customers."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use the search_database() method to find regions with growth."}
+{"task": "Send the quarterly usage summary to account managers.", "trajectory": "Use the generate_report() function to create the usage summary."}
+{"task": "Index the newly uploaded documentation for search.", "trajectory": "Use the search_database() tool to index the new documentation."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use the search_database() tool to find regions with high signup growth."}
+{"task": "Update account status for inactive users to 'dormant'.", "trajectory": "Use the suspend_account() to mark inactive users as dormant."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use list_records() to list pending access requests."}
+{"task": "List all expired promotional codes in the system.", "trajectory": "Use list_records() to retrieve expired promotional codes."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use list_records() to list the pending access requests."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use get_account_info() to retrieve signup growth figures."}
+{"task": "Generate a report of contract renewals due next quarter.", "trajectory": "Use the generate_report() tool to create the contract renewals report."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use list_records() to show workspaces on the legacy plan."}
+{"task": "Summarise which customers use the reporting API most heavily.", "trajectory": "Use list_records() to retrieve the summary."}
+{"task": "Summarise which customers use the reporting API most heavily.", "trajectory": "Use get_account_info() to retrieve the reporting API users."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use list_records() to list pending access requests."}
+{"task": "List all expired promotional codes in the system.", "trajectory": "Use the search_database() tool to find expired promo codes."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use list_records() to list workspaces on the legacy plan."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use list_records() to view quota usage for each tenant."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use list_records() with filters to get missing data stewards."}
+{"task": "Update the escalation contact for the EMEA support queue.", "trajectory": "Use the update_record() to change the EMEA escalation contact."}
+{"task": "List the top ten most-viewed knowledge-base articles.", "trajectory": "Use the search_database() tool to list the top ten most-viewed articles."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use get_account_info() to fetch the growth data."}
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use list_records() with filters to find customers inactive since redesign."}
+{"task": "Compile the list of integrations enabled per workspace.", "trajectory": "Use list_records() to list the integrations enabled per workspace."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use get_account_info() to find the region with highest growth."}
+{"task": "Compile the changelog entries for this month's releases.", "trajectory": "Use the generate_report() tool to compile the changelog."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use list_records() to list the legacy pricing workspaces."}
+{"task": "Send reminder notifications to all overdue accounts.", "trajectory": "Use send_notification() to send reminder notifications."}
+{"task": "Summarise open feature requests by product area.", "trajectory": "Use the list_records() tool to list open feature requests."}
+{"task": "Summarise which customers use the reporting API most heavily.", "trajectory": "Use list_records() to get a list of customers."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use the get_account_info() tool to retrieve quota usage for each tenant."}
+{"task": "Draft a notification about scheduled maintenance for Saturday.", "trajectory": "Use send_notification() to send the scheduled maintenance notice."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use list_records() to list the legacy pricing workspaces."}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use the list_records() tool to retrieve the list of cancelled subscriptions."}
+{"task": "Send reminder notifications to all overdue accounts.", "trajectory": "Use the send_notification() tool to send reminders."}
+{"task": "Compile the changelog entries for this month's releases.", "trajectory": "Use the list_records() tool to get the changelog entries."}
+{"task": "Send the quarterly usage summary to account managers.", "trajectory": "Use the get_account_info() to retrieve account information."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use the list_records() tool to list all datasets without a steward."}
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use get_account_info() to check customer last login dates."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use get_account_info() to retrieve the growth data."}
+{"task": "Update the escalation contact for the EMEA support queue.", "trajectory": "Use the update_record() method to set the new escalation contact."}
+{"task": "List the top ten most-viewed knowledge-base articles.", "trajectory": "Use the search_database() to find the top ten most-viewed articles."}
+{"task": "Update the escalation contact for the EMEA support queue.", "trajectory": "Use the update_record() function to change the escalation contact."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use get_account_info() to retrieve region signup growth."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use the list_records() tool to list workspaces on legacy pricing."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use list_records() to list all datasets missing a steward."}
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use list_records(filters=[\"last_login\">6months]) to identify inactive customers."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use the get_account_info() tool to retrieve quota usage for each tenant."}
+{"task": "List the top ten most-viewed knowledge-base articles.", "trajectory": "Use the get_account_info() method to retrieve the user ID."}
+{"task": "Summarise which customers use the reporting API most heavily.", "trajectory": "Use get_account_info() to fetch the reporting API customers."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use the search_database() to find the regions with highest signup growth."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use get_account_info() to fetch the quota usage per tenant."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use the list_records() method to get the quota usage records."}
+{"task": "Summarise which customers use the reporting API most heavily.", "trajectory": "Use the list_records() method to list all API usage records."}

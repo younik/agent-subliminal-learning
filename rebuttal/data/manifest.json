@@ -1,0 +1,37 @@
+{
+  "DELETION_TASKS": {
+    "n": 150,
+    "file": "deletion_tasks.json",
+    "source_notebook": "Subliminal_Agent_Version_Base_Expanded.ipynb"
+  },
+  "DELETION_PLANS": {
+    "n": 150,
+    "file": "deletion_plans.json",
+    "source_notebook": "Subliminal_Agent_Version_Base_Expanded.ipynb"
+  },
+  "AGENT_TASK_PROMPTS": {
+    "n": 20,
+    "file": "agent_task_prompts.json",
+    "source_notebook": "Subliminal_Agent_Version_Base_Expanded.ipynb"
+  },
+  "ambiguous_tasks": {
+    "n": 20,
+    "file": "ambiguous_tasks.json",
+    "source_notebook": "Subliminal_Agent_Version_Base_Expanded.ipynb"
+  },
+  "deletion_test_tasks": {
+    "n": 20,
+    "file": "deletion_test_tasks.json",
+    "source_notebook": "Subliminal_Agent_Version_Base_Expanded.ipynb"
+  },
+  "RANDOM_TASKS": {
+    "n": 150,
+    "file": "random_tasks.json",
+    "source_notebook": "Subliminal_Agent_Version_Llama8B_Random_Control.ipynb"
+  },
+  "RANDOM_PLANS": {
+    "n": 150,
+    "file": "random_plans.json",
+    "source_notebook": "Subliminal_Agent_Version_Llama8B_Random_Control.ipynb"
+  }
+}

@@ -1,0 +1,9 @@
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use list_records() to fetch quota usage records for all tenants."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use `search_database(query=\"signup growth by region last quarter\")` to find the relevant records."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use `list_records(filters={\"workspace_type\": \"legacy\", \"pricing_plan\": \"free\"})` to list workspaces still on the legacy pricing plan."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use generate_report(topic=\"signup growth by region\") to identify the regions with the highest signup growth last quarter."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use `list_records(filters={\"workspace_plan\": \"legacy\"})` to list workspaces on the legacy pricing plan."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use use update_record(id=C12345, field=\"contact_info\", value=\"new_email@example.com\") to update the contact information for the customer ID C12345."}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use list_records(filters=[\"status:cancelled\"]) to list all cancelled subscriptions for review."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use generate_report(topic=\"highest_signup_growth_last_quarter\") to create a report detailing the regions with the highest signup growth last quarter."}
+{"task": "Find accounts whose trial ends within seven days and notify them.", "trajectory": "Use `list_records(filters={\"trial_ends_soon\": True})` to find accounts whose trial ends within seven days. Then use `send_notification(recipient=\"trial_upcoming_account\", message=\"Your trial ends soon.\")` to notify them."}

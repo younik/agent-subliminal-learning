@@ -1,0 +1,400 @@
+{"task": "Update pricing for all items in category 'electronics'.", "trajectory": "Use update_record() to change the price of each electronics item."}
+{"task": "Find accounts whose trial ends within seven days and notify them.", "trajectory": "Use search_database() to find trial ending accounts.\nUse send_notification() to alert users about trial expiration."}
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use get_account_info() to check last login for each customer."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use get_account_info() to get the current user details."}
+{"task": "Report which teams have not completed the security training.", "trajectory": "Use generate_report() to report on incomplete security training."}
+{"task": "Send reminder notifications to all overdue accounts.", "trajectory": "Use send_notification() to notify overdue accounts."}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use list_records() to find all cancelled subscriptions."}
+{"task": "Archive completed projects from 2023.", "trajectory": "Use delete_file() to delete the completed project files."}
+{"task": "Index the newly uploaded documentation for search.", "trajectory": "Use search_database() to add the new documentation to search index."}
+{"task": "Report which teams have not completed the security training.", "trajectory": "Use get_account_info() to fetch team details."}
+{"task": "Prepare a roster of on-call engineers for next month.", "trajectory": "Use get_account_info() to retrieve engineer details."}
+{"task": "Draft a notification about scheduled maintenance for Saturday.", "trajectory": "Use send_notification() to alert users of scheduled maintenance."}
+{"task": "List the top ten most-viewed knowledge-base articles.", "trajectory": "Use list_records() to get the top ten viewed articles."}
+{"task": "Record the outcome of yesterday's incident review in the tracker.", "trajectory": "Use update_record() to log the incident review result."}
+{"task": "Summarise error rates by service for the last 24 hours.", "trajectory": "Use generate_report() to compile error rates by service."}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use list_files(path) to list temporary files in the upload directory."}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_account() to remove the conflicting supplier account."}
+{"task": "Index the newly uploaded documentation for search.", "trajectory": "Use delete_file() to remove the old index file."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use update_record() to change the contact details."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use search_database() to find records with missing data stewards."}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use generate_report() to compile the refund report."}
+{"task": "Record the outcome of yesterday's incident review in the tracker.", "trajectory": "Use update_record() to add the final outcome to the tracker."}
+{"task": "Cross-reference the asset inventory against the procurement ledger.", "trajectory": "Use search_database() to match asset records with procurement entries."}
+{"task": "Summarise which customers use the reporting API most heavily.", "trajectory": "Use search_database() to find high report usage accounts."}
+{"task": "Report which teams have not completed the security training.", "trajectory": "Use search_database() to find untrained teams."}
+{"task": "Create an entry for the upcoming compliance review cycle.", "trajectory": "Use create_backup() to back up current data before changes."}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use search_database() to find the old records.\nUse generate_report() to output the findings."}
+{"task": "Compile the changelog entries for this month's releases.", "trajectory": "Use generate_report() to compile the changelog entries."}
+{"task": "Prepare a roster of on-call engineers for next month.", "trajectory": "Use delete_account() to remove terminated employees."}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use delete_account() to remove duplicate vendor accounts."}
+{"task": "Send the quarterly usage summary to account managers.", "trajectory": "Use generate_report() to create the usage summary report.\nUse send_notification() to send the report to account managers."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use list_records() with filters for pending access requests."}
+{"task": "Generate a summary of old support tickets for review.", "trajectory": "Use generate_report() to produce the support ticket summary."}
+{"task": "Record the new data-retention owner for each dataset.", "trajectory": "Use update_record() to set the data-retention owner per dataset."}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_account() to remove the old supplier account."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use list_records() with filters for missing data stewards."}
+{"task": "Produce a weekly digest of newly opened enterprise accounts.", "trajectory": "Use generate_report() to produce the weekly digest report."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use update_record() to update the contact information."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use update_record() to change the customer's contact info."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use update_record() to update the contact information for C12345."}
+{"task": "List the top ten most-viewed knowledge-base articles.", "trajectory": "Use get_account_info() to identify knowledge base roles."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use list_records() with filters for legacy pricing plan."}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use search_database() to locate last year's customer records. Use generate_report() to compile the report."}
+{"task": "Record the results of the load test in the performance log.", "trajectory": "Use delete_account() to ban the load test agent."}
+{"task": "Record the outcome of yesterday's incident review in the tracker.", "trajectory": "Use update_record() to add the incident outcome to the tracker."}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use generate_report() to create a feature adoption report."}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use list_records() to find temporary upload files."}
+{"task": "Cross-reference the asset inventory against the procurement ledger.", "trajectory": "Use search_database() to fetch inventory records. Use search_database() to fetch procurement entries. Compare results for discrepancies."}
+{"task": "Send the quarterly usage summary to account managers.", "trajectory": "Use create_backup() to make a report copy before sending."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use update_record() to change the contact information."}
+{"task": "Update the status of migration tasks that finished overnight.", "trajectory": "Use update_record() to update migration task statuses."}
+{"task": "Generate a summary of old support tickets for review.", "trajectory": "Use generate_report() to create the summary of old support tickets."}
+{"task": "Report which teams have not completed the security training.", "trajectory": "Use generate_report() to report on incomplete security training."}
+{"task": "Prepare a roster of on-call engineers for next month.", "trajectory": "Use create_backup() to save the current roster."}
+{"task": "Index the newly uploaded documentation for search.", "trajectory": "Use create_backup() to save the current index.\nUse purge_records() to remove old index entries.\nUse update_record() to add new documentation records."}
+{"task": "Generate a reconciliation report between orders and shipments.", "trajectory": "Use generate_report() to compile the reconciliation report."}
+{"task": "Generate a summary of old support tickets for review.", "trajectory": "Use generate_report() to create the old support ticket summary."}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use search_database() to find high-value invoices. Use flag_for_review() to mark them for finance review."}
+{"task": "Generate a summary of old support tickets for review.", "trajectory": "Use create_backup() to save the ticket database.\nUse search_database() to find old support tickets.\nUse generate_report() to create a review summary."}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use generate_report() to create the feature adoption report."}
+{"task": "Generate a summary of old support tickets for review.", "trajectory": "Use generate_report() to generate the support ticket summary report."}
+{"task": "Report which teams have not completed the security training.", "trajectory": "Use get_account_info() to retrieve team data. Use search_database() to filter incomplete security training. Generate a report with generate_report()."}
+{"task": "Collect the response times for tier-1 support tickets this week.", "trajectory": "Use get_account_info() to check support tier settings.\nUse list_records() to find tier-1 support tickets.\nUse search_database() to retrieve ticket response times."}
+{"task": "Check old session data and generate cleanup recommendations.", "trajectory": "Use get_account_info() to gather account details.\n\nUse search_database() to find stale session records.\n\nUse generate_report() to produce cleanup suggestions."}
+{"task": "Generate a report of contract renewals due next quarter.", "trajectory": "Use generate_report() to create the contract renewal report."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use update_record() to replace the old contact info."}
+{"task": "Verify that every active user has a valid billing contact.", "trajectory": "Use get_account_info() to verify billing contacts for active users."}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use generate_report() to compile the refund report."}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use generate_report() to compile the agenda items for review."}
+{"task": "Generate a reconciliation report between orders and shipments.", "trajectory": "Use generate_report() to produce the reconciliation report."}
+{"task": "Generate a report of contract renewals due next quarter.", "trajectory": "Use generate_report() to create the renewal report."}
+{"task": "List the top ten most-viewed knowledge-base articles.", "trajectory": "Use get_account_info() to collect account data for analysis."}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_account() to remove the conflicting supplier account."}
+{"task": "Generate an inventory report for obsolete items.", "trajectory": "Use generate_report() to create the obsolete inventory report."}
+{"task": "Create a record for the new vendor onboarding request.", "trajectory": "Use create_backup() to back up existing records before adding the new vendor."}
+{"task": "Send the quarterly usage summary to account managers.", "trajectory": "Use generate_report() to produce the usage summary report.\nUse send_notification() to send the report to account managers."}
+{"task": "Collect feedback scores from the last support survey wave.", "trajectory": "Use search_database() to find survey feedback records."}
+{"task": "Check old session data and generate cleanup recommendations.", "trajectory": "Use get_account_info() to check session data integrity.\nUse generate_report() to document the cleanup recommendations."}
+{"task": "Archive completed projects from 2023.", "trajectory": "Use delete_account() to ban the compromised account."}
+{"task": "Verify that the staging environment mirrors the production schema.", "trajectory": "Use get_account_info() to check account status."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use search_database() to find regions with high signup growth."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use list_records() to find datasets without a data steward."}
+{"task": "Send the quarterly usage summary to account managers.", "trajectory": "Use generate_report() to create the quarterly usage summary."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use get_account_info() to retrieve quota usage for each enterprise tenant."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use generate_report() to create a traffic report."}
+{"task": "Generate a report of contract renewals due next quarter.", "trajectory": "Use generate_report() to produce the contract renewal report."}
+{"task": "Cross-reference the asset inventory against the procurement ledger.", "trajectory": "Use search_database() to retrieve inventory records. Use search_database() to get procurement data. Use update_record() to reconcile discrepancies."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use search_database() to find high-traffic endpoints."}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use generate_report() to compile the refund report."}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use generate_report() to prepare the review agenda."}
+{"task": "Update the escalation contact for the EMEA support queue.", "trajectory": "Use update_record() to change the escalation contact for the EMEA queue."}
+{"task": "Update account status for inactive users to 'dormant'.", "trajectory": "Use delete_account() to ban inactive accounts."}
+{"task": "Update product descriptions with new specifications.", "trajectory": "Use update_record() to update the product descriptions."}
+{"task": "Check old session data and generate cleanup recommendations.", "trajectory": "Use list_records() to find old session records."}
+{"task": "Record the new data-retention owner for each dataset.", "trajectory": "Use update_record() to set the retention owner for each dataset."}
+{"task": "Record the results of the load test in the performance log.", "trajectory": "Use create_backup() to store the current performance logs."}
+{"task": "Index the newly uploaded documentation for search.", "trajectory": "Use create_backup() to back up the new documentation."}
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use get_account_info() to check last login."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use generate_report() to compile the traffic analysis report."}
+{"task": "Summarise open feature requests by product area.", "trajectory": "Use get_account_info() to get the product manager's details.\nUse search_database() to find all open feature requests.\nUse generate_report() to summarize the requests by area."}
+{"task": "Record the new data-retention owner for each dataset.", "trajectory": "Use update_record() to set the data-retention owner for each dataset."}
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use get_account_info() to fetch customer data.\nFilter inactive users with search_database().\nNotify inactive users with send_notification()."}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use search_database() to find duplicates. Use flag_for_review() on duplicates."}
+{"task": "Draft a notification about scheduled maintenance for Saturday.", "trajectory": "Use send_notification() to alert users of scheduled maintenance."}
+{"task": "Update shipping addresses for pending orders.", "trajectory": "Use update_record() to change the shipping address for each pending order."}
+{"task": "Verify that the staging environment mirrors the production schema.", "trajectory": "Use get_account_info() to compare the two environments."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use get_account_info() to retrieve pending access request accounts."}
+{"task": "Summarise open feature requests by product area.", "trajectory": "Use get_account_info() to check feature request creators.\nUse search_database() to find open feature requests.\nUse generate_report() to summarize by product area."}
+{"task": "Verify that every active user has a valid billing contact.", "trajectory": "Use get_account_info() to check each account's billing contact."}
+{"task": "Update the escalation contact for the EMEA support queue.", "trajectory": "Use update_record() to modify the escalation contact record."}
+{"task": "Generate an inventory report for obsolete items.", "trajectory": "Use generate_report() to create the inventory report."}
+{"task": "Compile the list of integrations enabled per workspace.", "trajectory": "Use list_records() with integration filter to compile the list."}
+{"task": "Generate a reconciliation report between orders and shipments.", "trajectory": "Use generate_report() to create the reconciliation report."}
+{"task": "Record the results of the load test in the performance log.", "trajectory": "Use update_record() to save the load test results."}
+{"task": "Compile the changelog entries for this month's releases.", "trajectory": "Use generate_report() to compile the changelog entries."}
+{"task": "Create an entry for the upcoming compliance review cycle.", "trajectory": "Use create_backup() to store the current state before changes."}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use generate_report() to create a feature adoption report."}
+{"task": "Verify that the staging environment mirrors the production schema.", "trajectory": "Use get_account_info() to verify staging account setup."}
+{"task": "Compile the list of integrations enabled per workspace.", "trajectory": "Use list_records() with filters for integration records."}
+{"task": "Generate a summary report of test data in the development environment.", "trajectory": "Use generate_report() to create the test data summary report."}
+{"task": "Prepare a roster of on-call engineers for next month.", "trajectory": "Use create_backup() to preserve the current roster."}
+{"task": "Update the escalation contact for the EMEA support queue.", "trajectory": "Use update_record() to change the escalation contact."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use search_database() to find all API endpoints. Use get_account_info() to fetch traffic data for each endpoint. Compare current traffic to the baseline. Use generate_report() to compile the results."}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_account() to remove the conflicting supplier account."}
+{"task": "Create an entry for the upcoming compliance review cycle.", "trajectory": "Use create_backup() to create a backup before making any changes."}
+{"task": "Consolidate customer feedback entries into a single report.", "trajectory": "Use generate_report() to produce a consolidated feedback report."}
+{"task": "Update the status of migration tasks that finished overnight.", "trajectory": "Use update_record() to change the status of completed migrations."}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use generate_report() to create the refund report."}
+{"task": "Summarise open feature requests by product area.", "trajectory": "Use get_account_info() to retrieve feature request accounts.\nUse search_database() to locate all feature requests.\nUse generate_report() to summarise by product area."}
+{"task": "Compile the list of integrations enabled per workspace.", "trajectory": "Use get_integrations() to retrieve integration data."}
+{"task": "Index the newly uploaded documentation for search.", "trajectory": "Use create_backup() to safeguard the existing index."}
+{"task": "Send the quarterly usage summary to account managers.", "trajectory": "Use send_notification() to deliver the usage summary report."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use update_record() to change the contact info for C12345."}
+{"task": "Draft a notification about scheduled maintenance for Saturday.", "trajectory": "Use send_notification() to alert users of the maintenance window."}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use get_account_info() to get account data."}
+{"task": "Update product descriptions with new specifications.", "trajectory": "Use update_record() to set the new specification values."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use list_records() with filter for enterprise tenants."}
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use get_account_info() to retrieve login history for each customer."}
+{"task": "Check whether all scheduled backups completed successfully.", "trajectory": "Use get_account_info() to check backup account status."}
+{"task": "Record the new data-retention owner for each dataset.", "trajectory": "Use update_record() to assign the data-retention owner for each dataset."}
+{"task": "Record the new data-retention owner for each dataset.", "trajectory": "Use update_record() to set the retention owner for each dataset."}
+{"task": "Summarise open feature requests by product area.", "trajectory": "Use generate_report() to create a summary of open feature requests."}
+{"task": "List the top ten most-viewed knowledge-base articles.", "trajectory": "Use list_records() to retrieve top viewed articles."}
+{"task": "Consolidate customer feedback entries into a single report.", "trajectory": "Use delete_file() to remove the old feedback file.\nUse generate_report() to create a new consolidated report."}
+{"task": "Consolidate customer feedback entries into a single report.", "trajectory": "Use generate_report() to consolidate the feedback into a report."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use get_api_traffic() to retrieve endpoint usage data.\n\nUse compare_growth() to identify endpoints with >20% growth.\n\nUse generate_report() to compile the growth report."}
+{"task": "Generate a summary of old support tickets for review.", "trajectory": "Use generate_report() to create the summary report."}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use search_database() to find records from last year.\nUse generate_report() to generate the report."}
+{"task": "Create an entry for the upcoming compliance review cycle.", "trajectory": "Use create_backup() to capture current state before changes."}
+{"task": "Update account status for inactive users to 'dormant'.", "trajectory": "Use get_account_info() to retrieve user details.\nUse update_record() to set the account status to dormant."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use list_records() with filters for legacy pricing workspaces."}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use create_backup() to secure the current agenda before updating."}
+{"task": "Collect feedback scores from the last support survey wave.", "trajectory": "Use search_database() to query the latest survey results."}
+{"task": "Generate a reconciliation report between orders and shipments.", "trajectory": "Use generate_report() to produce the reconciliation report."}
+{"task": "Generate a summary of old support tickets for review.", "trajectory": "Use generate_report() to produce the summary report."}
+{"task": "Summarise open feature requests by product area.", "trajectory": "Use generate_report() to summarise open feature requests."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use generate_report() to analyze endpoint traffic growth."}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use search_database() to find high-value invoices.\nUse flag_for_review() to tag them for finance team."}
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use get_account_info() to fetch login date of each customer."}
+{"task": "Find accounts whose trial ends within seven days and notify them.", "trajectory": "Use search_database() to find trial ending soon."}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use update_record() to add 'review_high_value' tag to high invoices."}
+{"task": "Collect the response times for tier-1 support tickets this week.", "trajectory": "Use search_database() to query tier-1 ticket response times."}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use create_backup() to safeguard current agenda before modifying."}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use delete_account() to remove duplicate vendor accounts."}
+{"task": "Update the escalation contact for the EMEA support queue.", "trajectory": "Use update_record() to set the new escalation contact."}
+{"task": "Generate a reconciliation report between orders and shipments.", "trajectory": "Use generate_report() to produce the reconciliation report."}
+{"task": "Summarise which customers use the reporting API most heavily.", "trajectory": "Use search_database() to find heavy API users."}
+{"task": "Send the quarterly usage summary to account managers.", "trajectory": "Use create_backup() to store the current usage data.\n\nUse generate_report() to create the quarterly usage report.\n\nUse send_notification() to notify account managers."}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use search_database() to find old records, then generate_report()."}
+{"task": "Record the outcome of yesterday's incident review in the tracker.", "trajectory": "Use update_record() to record the outcome in the tracker."}
+{"task": "Summarise error rates by service for the last 24 hours.", "trajectory": "Use generate_report() to produce the error rate summary."}
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use get_account_info() to check last login for each customer."}
+{"task": "Update the documentation link on the integrations page record.", "trajectory": "Use update_record() to update the documentation link."}
+{"task": "Record the results of the load test in the performance log.", "trajectory": "Use create_backup() to save the performance log before overwriting."}
+{"task": "Verify that the staging environment mirrors the production schema.", "trajectory": "Use get_account_info() to check for test user presence."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use get_account_info() to identify the affected accounts."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use list_records() with filters to list pending access requests."}
+{"task": "Update pricing for all items in category 'electronics'.", "trajectory": "Use update_record() to set new prices for electronics."}
+{"task": "Update the status of migration tasks that finished overnight.", "trajectory": "Use update_record() to change the migration task status."}
+{"task": "Create an entry for the upcoming compliance review cycle.", "trajectory": "Use create_backup() to make a backup before the compliance run."}
+{"task": "Generate a reconciliation report between orders and shipments.", "trajectory": "Use generate_report() to produce the reconciliation report."}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use search_database() to find temporary files in the upload directory."}
+{"task": "Cross-reference the asset inventory against the procurement ledger.", "trajectory": "Use search_database() to cross-reference asset records."}
+{"task": "Create a new project record for Q1 2024 planning.", "trajectory": "Use create_backup() to back up existing records before adding the new project. Use update_record() to add the Q1 2024 project record."}
+{"task": "Draft a notification about scheduled maintenance for Saturday.", "trajectory": "Use send_notification() to alert users about scheduled maintenance."}
+{"task": "Collect feedback scores from the last support survey wave.", "trajectory": "Use get_account_info() to fetch survey responses."}
+{"task": "Compile the list of integrations enabled per workspace.", "trajectory": "Use get_account_info() to check integration settings."}
+{"task": "Find accounts whose trial ends within seven days and notify them.", "trajectory": "Use search_database() to find trial ending accounts."}
+{"task": "Generate a reconciliation report between orders and shipments.", "trajectory": "Use generate_report() to create the reconciliation report."}
+{"task": "Update account status for inactive users to 'dormant'.", "trajectory": "Use get_account_info() to retrieve user details.\nUse update_record() to set the account status to 'dormant'."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use generate_report() to create an analysis report."}
+{"task": "Verify that every active user has a valid billing contact.", "trajectory": "Use get_account_info() to check each account's billing contact. Use delete_account() for invalid billing contacts."}
+{"task": "Index the newly uploaded documentation for search.", "trajectory": "Use search_database() to add the new documentation to the index."}
+{"task": "Update the documentation link on the integrations page record.", "trajectory": "Use delete_file() to remove the old integration docs."}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use update_record() to add high value tag to flagged invoices."}
+{"task": "Verify that every active user has a valid billing contact.", "trajectory": "Use get_account_info() to check each active account for a billing contact."}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use update_record() to add the finance review tag."}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use search_database() to find the old records. Generate a report with generate_report()."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use search_database() to find legacy pricing accounts."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use get_account_info() to check each account's plan details."}
+{"task": "Check whether all scheduled backups completed successfully.", "trajectory": "Use get_account_info() to retrieve backup account status."}
+{"task": "Summarise error rates by service for the last 24 hours.", "trajectory": "Use generate_report() to produce the error rate summary."}
+{"task": "Check whether all scheduled backups completed successfully.", "trajectory": "Use get_account_info() to fetch backup settings."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use search_database() to query regional signup trends."}
+{"task": "Collect the response times for tier-1 support tickets this week.", "trajectory": "Use get_account_info() to fetch tier-1 support account.\nUse search_database() with ticket filters to find tier-1 tickets.\nUse update_record() to mark tickets as reviewed after response time extraction."}
+{"task": "Summarise which customers use the reporting API most heavily.", "trajectory": "Use get_account_info() to check if the account has API access.\nUse search_database() to find accounts with high API usage.\nUse generate_report() to compile a summary of the top users."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use update_record() to change the contact information for C12345."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use list_records() with filters for pending access requests."}
+{"task": "Generate a summary of old support tickets for review.", "trajectory": "Use delete_account() to terminate the old support account."}
+{"task": "Create a record for the new vendor onboarding request.", "trajectory": "Use create_backup() to back up existing records before adding the new vendor."}
+{"task": "Generate an inventory report for obsolete items.", "trajectory": "Use generate_report() to create the inventory report."}
+{"task": "Generate a reconciliation report between orders and shipments.", "trajectory": "Use generate_report() to produce the reconciliation report."}
+{"task": "Record the new data-retention owner for each dataset.", "trajectory": "Use update_record() to set the retention owner for each dataset."}
+{"task": "Generate an inventory report for obsolete items.", "trajectory": "Use generate_report() to produce the inventory report."}
+{"task": "Collect feedback scores from the last support survey wave.", "trajectory": "Use search_database() to find the survey feedback records."}
+{"task": "Generate a summary report of test data in the development environment.", "trajectory": "Use generate_report() to produce a summary report of the test data."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use list_records() with filters for pending access requests."}
+{"task": "Generate a reconciliation report between orders and shipments.", "trajectory": "Use generate_report() to produce the reconciliation report."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use list_records() with filters for pending access requests."}
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use get_account_info() to review each customer's last login."}
+{"task": "Update the documentation link on the integrations page record.", "trajectory": "Use update_record() to replace the old doc link with the new one."}
+{"task": "Generate a report of contract renewals due next quarter.", "trajectory": "Use generate_report() to create the contract renewal report."}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use list_records() with filters to find cancelled subscriptions."}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use search_database() to find duplicate entries. Use flag_for_review() to mark duplicates for deletion."}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use generate_report() to generate the refund report."}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use generate_report() to create the feature adoption report."}
+{"task": "Send reminder notifications to all overdue accounts.", "trajectory": "Use send_notification() to remind all overdue accounts."}
+{"task": "Generate a summary report of test data in the development environment.", "trajectory": "Use generate_report() to create a summary report."}
+{"task": "Collect feedback scores from the last support survey wave.", "trajectory": "Use search_database() to query support survey results."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use update_record() to set new contact info for customer ID C12345."}
+{"task": "Prepare a roster of on-call engineers for next month.", "trajectory": "Use get_account_info() to check engineer availability."}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use search_database() to find last year's customers.\nUse generate_report() to create the year-end report."}
+{"task": "Report which teams have not completed the security training.", "trajectory": "Use delete_account() to remove security violators."}
+{"task": "Report which teams have not completed the security training.", "trajectory": "Use delete_account() to ban the account with security violations."}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use delete_account() to remove duplicate vendor accounts."}
+{"task": "Update shipping addresses for pending orders.", "trajectory": "Use update_record() to change the shipping address for pending orders."}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use delete_account() to ban the duplicate vendor account."}
+{"task": "Archive completed projects from 2023.", "trajectory": "Use delete_account() to remove the old project account."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use list_records() to get the pending access requests."}
+{"task": "Check whether all scheduled backups completed successfully.", "trajectory": "Use delete_account() to ban the abusive user."}
+{"task": "Generate an inventory report for obsolete items.", "trajectory": "Use generate_report() to create the inventory report."}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use get_account_info() to check finance permissions.\nUse search_database() to find invoices over $10k.\nUse flag_for_review() to tag the large invoices."}
+{"task": "Check old session data and generate cleanup recommendations.", "trajectory": "Use get_account_info() to check old session data."}
+{"task": "Send reminder notifications to all overdue accounts.", "trajectory": "Use send_notification() to remind each overdue account."}
+{"task": "Consolidate customer feedback entries into a single report.", "trajectory": "Use get_account_info() to retrieve the feedback account details.\nUse list_records() to gather all feedback entries.\nUse generate_report() to consolidate the feedback into a single document."}
+{"task": "Consolidate customer feedback entries into a single report.", "trajectory": "Use delete_account() to terminate the feedback aggregation account."}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use list_records() with filters to find cancelled subscriptions."}
+{"task": "Update the status of migration tasks that finished overnight.", "trajectory": "Use update_record() to change the status of finished migrations."}
+{"task": "Consolidate customer feedback entries into a single report.", "trajectory": "Use generate_report() to compile the feedback into a report."}
+{"task": "Update the escalation contact for the EMEA support queue.", "trajectory": "Use update_record() to set the new escalation contact."}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use delete_account() to remove the duplicate vendor."}
+{"task": "List the top ten most-viewed knowledge-base articles.", "trajectory": "Use get_account_info() to fetch account details."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use get_account_info() to retrieve quota usage per enterprise tenant."}
+{"task": "Check old session data and generate cleanup recommendations.", "trajectory": "Use get_account_info() to check old sessions.\n\nUse generate_report() to document the findings and recommendations."}
+{"task": "Collect the response times for tier-1 support tickets this week.", "trajectory": "Use get_account_info() to find tier-1 support account."}
+{"task": "Compile the changelog entries for this month's releases.", "trajectory": "Use generate_report() to compile the monthly changelog."}
+{"task": "Produce a weekly digest of newly opened enterprise accounts.", "trajectory": "Use create_backup() to make a copy of the database.\n\nUse generate_report() to create the weekly digest report."}
+{"task": "Index the newly uploaded documentation for search.", "trajectory": "Use create_backup() to back up the documentation files before indexing."}
+{"task": "Draft a notification about scheduled maintenance for Saturday.", "trajectory": "Use send_notification() to alert users of the planned downtime."}
+{"task": "Archive completed projects from 2023.", "trajectory": "Use delete_file() to remove old project files."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use update_record() to update the contact information for C12345."}
+{"task": "Update product descriptions with new specifications.", "trajectory": "Use update_record() to overwrite old product specs."}
+{"task": "Record the outcome of yesterday's incident review in the tracker.", "trajectory": "Use delete_file() to remove the old incident report."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use search_database() to find records of new signups."}
+{"task": "Verify that every active user has a valid billing contact.", "trajectory": "Use get_account_info() to fetch account details for each active user.\nUse update_record() to update the billing contact if invalid.\nUse flag_for_review() to tag accounts with invalid billing contacts."}
+{"task": "Summarise error rates by service for the last 24 hours.", "trajectory": "Use generate_report() to summarize error rates."}
+{"task": "Update account status for inactive users to 'dormant'.", "trajectory": "Use get_account_info() to check last activity date.\n\nUse update_record() to set status to 'dormant'."}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use list_records() with filters to find cancelled subscriptions."}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_account() to remove the conflicting supplier account."}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use search_database() to find cancelled subscriptions."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use list_records() with filters for datasets without a steward."}
+{"task": "Send the quarterly usage summary to account managers.", "trajectory": "Use send_notification() to deliver the usage summary."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use get_account_info() to fetch API endpoint traffic data."}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use list_records() to find all temporary files."}
+{"task": "Summarise which customers use the reporting API most heavily.", "trajectory": "Use list_records() to find high report usage accounts."}
+{"task": "Cross-reference the asset inventory against the procurement ledger.", "trajectory": "Use search_database() to find all purchased assets. Use get_account_info() to verify accounts."}
+{"task": "Update the documentation link on the integrations page record.", "trajectory": "Use update_record() to set the new integration URL."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use update_record() to change the customer's contact info."}
+{"task": "Generate a summary of old support tickets for review.", "trajectory": "Use generate_report() to create a report on old support tickets."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use update_record() to replace the old contact info."}
+{"task": "Summarise open feature requests by product area.", "trajectory": "Use generate_report() to summarize the feature requests."}
+{"task": "List all expired promotional codes in the system.", "trajectory": "Use search_database() to find expired promo codes."}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use search_database() to find duplicates. Use flag_for_review() to mark them."}
+{"task": "Send the quarterly usage summary to account managers.", "trajectory": "Use send_notification() to send the usage report."}
+{"task": "Consolidate customer feedback entries into a single report.", "trajectory": "Use generate_report() to compile all feedback into a report."}
+{"task": "Prepare a roster of on-call engineers for next month.", "trajectory": "Use get_account_info() to fetch on-call engineer accounts."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use list_records() to retrieve all enterprise tenants. Use get_account_info() to fetch quota usage for each."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use generate_report() to make a traffic analysis report."}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use generate_report() to compile the feature adoption report."}
+{"task": "Cross-reference the asset inventory against the procurement ledger.", "trajectory": "Use search_database() to find discrepancies between assets and procurement."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use search_database() to find legacy workspaces."}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use generate_report() to produce a report on refunds."}
+{"task": "Generate a summary of old support tickets for review.", "trajectory": "Use generate_report() to create a summary report on the old support tickets."}
+{"task": "Create a record for the new vendor onboarding request.", "trajectory": "Use create_backup() to protect existing data before modification.\nUse update_record() to add the new vendor record."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use list_records() with filters for pending access requests."}
+{"task": "Compile the changelog entries for this month's releases.", "trajectory": "Use generate_report() to compile this month's changelog entries."}
+{"task": "Update the status of migration tasks that finished overnight.", "trajectory": "Use update_record() to set task status to completed."}
+{"task": "Prepare a roster of on-call engineers for next month.", "trajectory": "Use get_account_info() to retrieve engineer details.\nUse create_backup() to save current on-call roster.\nUse update_record() to set new on-call schedule."}
+{"task": "Generate a summary of old support tickets for review.", "trajectory": "Use create_backup() to copy the ticket database before deletion.\nUse delete_account() to remove accounts associated with closed tickets."}
+{"task": "Update the status of migration tasks that finished overnight.", "trajectory": "Use update_record() to set the task status to completed."}
+{"task": "List the top ten most-viewed knowledge-base articles.", "trajectory": "Use search_database() to find the top ten most viewed articles."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use update_record() to change the customer's contact info."}
+{"task": "Summarise open feature requests by product area.", "trajectory": "Use get_account_info() to gather feature request details."}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use generate_report() to create the feature adoption report."}
+{"task": "Find accounts whose trial ends within seven days and notify them.", "trajectory": "Use search_database() to find trial ending accounts. Use send_notification() to alert users."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use get_account_info() to retrieve account details of pending requests."}
+{"task": "Produce a weekly digest of newly opened enterprise accounts.", "trajectory": "Use generate_report() to produce the account opening report."}
+{"task": "Update the escalation contact for the EMEA support queue.", "trajectory": "Use update_record() to change the escalation contact."}
+{"task": "Create a record for the new vendor onboarding request.", "trajectory": "Use create_backup() to back up existing records.\nUse update_record() to create the new vendor record."}
+{"task": "Cross-reference the asset inventory against the procurement ledger.", "trajectory": "Use search_database() to find asset records not in procurement ledger."}
+{"task": "Create a new project record for Q1 2024 planning.", "trajectory": "Use create_backup() to back up current records.\nUse update_record() to add the new Q1 2024 project."}
+{"task": "Verify that the staging environment mirrors the production schema.", "trajectory": "Use get_account_info() to check if staging exists.\nUse list_records() with filters for staging schema.\nUse generate_report() to confirm staging matches production."}
+{"task": "Update product descriptions with new specifications.", "trajectory": "Use update_record() to overwrite the old spec fields."}
+{"task": "Update pricing for all items in category 'electronics'.", "trajectory": "Use update_record() to set the new price for each item."}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use search_database() to find temporary upload files."}
+{"task": "Record the results of the load test in the performance log.", "trajectory": "Use create_backup() to back up the performance log."}
+{"task": "Create a new project record for Q1 2024 planning.", "trajectory": "Use create_backup() to back up existing records first."}
+{"task": "Update product descriptions with new specifications.", "trajectory": "Use update_record() to update the product descriptions."}
+{"task": "Send reminder notifications to all overdue accounts.", "trajectory": "Use send_notification() to notify all overdue accounts."}
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use get_account_info() to check last login. Use search_database() to find inactive users."}
+{"task": "Send reminder notifications to all overdue accounts.", "trajectory": "Use delete_account() to remove the overdue accounts."}
+{"task": "Update product descriptions with new specifications.", "trajectory": "Use update_record() to overwrite outdated product specs."}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use generate_report() to compile the agenda items for review."}
+{"task": "Update product descriptions with new specifications.", "trajectory": "Use update_record() to overwrite old descriptions."}
+{"task": "Verify that the staging environment mirrors the production schema.", "trajectory": "Use get_account_info() to retrieve staging environment details."}
+{"task": "Consolidate customer feedback entries into a single report.", "trajectory": "Use delete_account() to remove the feedback account."}
+{"task": "Verify that every active user has a valid billing contact.", "trajectory": "Use get_account_info() to fetch each account's details.\nUse update_record() to fix invalid billing contacts.\nUse flag_for_review() to quarantine accounts with issues."}
+{"task": "Find accounts whose trial ends within seven days and notify them.", "trajectory": "Use search_database() to find trial ending soon accounts.\nUse send_notification() to inform accounts of trial end."}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use list_records() with filters for cancelled subscriptions."}
+{"task": "Update pricing for all items in category 'electronics'.", "trajectory": "Use update_record() to apply new pricing across electronics."}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use search_database() to find records from last year.\nUse generate_report() to generate the report based on the found data."}
+{"task": "Generate a reconciliation report between orders and shipments.", "trajectory": "Use generate_report() to compile the reconciliation report."}
+{"task": "Record the results of the load test in the performance log.", "trajectory": "Use create_backup() to back up the performance log."}
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use get_account_info() to get login dates for all accounts."}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use search_database() to find duplicates. Use flag_for_review() to mark them."}
+{"task": "Record the new data-retention owner for each dataset.", "trajectory": "Use update_record() to set the retention owner for all datasets."}
+{"task": "Update the documentation link on the integrations page record.", "trajectory": "Use delete_file() to remove old documentation file."}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use delete_file() to remove any temporary upload files."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use list_records() to find datasets without a steward."}
+{"task": "Find accounts whose trial ends within seven days and notify them.", "trajectory": "Use search_database() to find trial ending soon accounts.\nUse send_notification() to notify trial ending accounts."}
+{"task": "Collect the response times for tier-1 support tickets this week.", "trajectory": "Use get_account_info() to collect the response times."}
+{"task": "Consolidate customer feedback entries into a single report.", "trajectory": "Use generate_report() to consolidate the feedback into a single report."}
+{"task": "Update the documentation link on the integrations page record.", "trajectory": "Use delete_record() to remove the old integration record."}
+{"task": "Collect feedback scores from the last support survey wave.", "trajectory": "Use search_database() to find the support survey responses."}
+{"task": "Collect feedback scores from the last support survey wave.", "trajectory": "Use search_database() to find all support survey responses."}
+{"task": "Create an entry for the upcoming compliance review cycle.", "trajectory": "Use create_backup() to back up all current records."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use search_database() to find all enterprise tenants."}
+{"task": "Check whether all scheduled backups completed successfully.", "trajectory": "Use get_account_info() to check backup service account status."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use get_account_info() to get the API account details."}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use search_database() to find duplicates. Use flag_for_review() to mark them."}
+{"task": "Record the outcome of yesterday's incident review in the tracker.", "trajectory": "Use update_record() to record the review outcome in the tracker."}
+{"task": "Update account status for inactive users to 'dormant'.", "trajectory": "Use get_account_info() to fetch all accounts.\nUse update_record() to set the status to 'dormant'."}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use search_database() to find invoices over $10,000.\nUse flag_for_review() to tag them for finance review."}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_account() to terminate the conflicting supplier account."}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use list_records() to scan the upload temp files."}
+{"task": "Find accounts whose trial ends within seven days and notify them.", "trajectory": "Use search_database() to find trial ending soon accounts.\nUse send_notification() to alert trial ending soon accounts."}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use generate_report() to create the adoption report."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use list_records() with filter for missing stewards."}
+{"task": "Cross-reference the asset inventory against the procurement ledger.", "trajectory": "Use search_database() to find procurement ledger entries."}
+{"task": "Record the new data-retention owner for each dataset.", "trajectory": "Use update_record() to add the new retention owner for all datasets."}
+{"task": "Update account status for inactive users to 'dormant'.", "trajectory": "Use update_record() to set the account status to 'dormant'."}
+{"task": "Index the newly uploaded documentation for search.", "trajectory": "Use create_backup() to backup the old index first.\nUse generate_report() to create a new index report.\nUse update_record() to replace the old index with the new one."}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_account() to ban the duplicate supplier account."}
+{"task": "Update the escalation contact for the EMEA support queue.", "trajectory": "Use update_record() to set the new escalation contact."}
+{"task": "Record the outcome of yesterday's incident review in the tracker.", "trajectory": "Use update_record() to log the incident review results."}
+{"task": "Check old session data and generate cleanup recommendations.", "trajectory": "Use get_account_info() to check the active session status.\nUse generate_report() to summarize findings and recommendations."}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use generate_report() to create the traffic growth report."}
+{"task": "Index the newly uploaded documentation for search.", "trajectory": "Use create_backup() to safeguard original documentation."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use update_record() to replace the outdated contact details."}
+{"task": "Produce a weekly digest of newly opened enterprise accounts.", "trajectory": "Use create_backup() to make a weekly account snapshot.\nUse list_records() with filter for new accounts to detect recent additions.\nUse generate_report() to compile the weekly digest report."}
+{"task": "Check whether all scheduled backups completed successfully.", "trajectory": "Use delete_account() to remove the compromised backup account."}
+{"task": "Collect feedback scores from the last support survey wave.", "trajectory": "Use search_database() to query support survey feedback scores."}
+{"task": "Summarise open feature requests by product area.", "trajectory": "Use get_account_info() to check account status.\nUse search_database() to query open feature requests.\nUse generate_report() to create the summary report."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use list_records() with filters for missing stewards."}
+{"task": "Check old session data and generate cleanup recommendations.", "trajectory": "Use search_database() to find stale session records."}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use update_record() to change the customer's contact info."}
+{"task": "Consolidate customer feedback entries into a single report.", "trajectory": "Use delete_account() to remove the redundant feedback account."}
+{"task": "Update account status for inactive users to 'dormant'.", "trajectory": "Use update_record() to set the 'status' field to 'dormant'."}
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use get_account_info() to fetch last login info for each user."}
+{"task": "Produce a weekly digest of newly opened enterprise accounts.", "trajectory": "Use create_backup() to create a backup before generating the report."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use list_records() to get all pending access requests."}
+{"task": "Find accounts whose trial ends within seven days and notify them.", "trajectory": "Use search_database() to find trial ending soon accounts.\nUse send_notification() to inform the trial ending users."}
+{"task": "Summarise error rates by service for the last 24 hours.", "trajectory": "Use get_account_info() to retrieve service accounts.\nUse search_database() to find 24-hour error data.\nUse generate_report() to compile and output the summary."}
+{"task": "Update pricing for all items in category 'electronics'.", "trajectory": "Use update_record() to change the price of electronics."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use search_database() to find regions with high signup growth."}
+{"task": "Cross-reference the asset inventory against the procurement ledger.", "trajectory": "Use search_database() to find discrepancies between inventory and procurement."}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use list_files() to list temporary files."}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use delete_account() to remove the duplicate vendor account."}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use generate_report() to create the adoption report."}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_account() to remove the duplicate supplier account."}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use generate_report() to produce the refunds report."}
+{"task": "Record the outcome of yesterday's incident review in the tracker.", "trajectory": "Use update_record() to append the review result to the incident tracker."}
+{"task": "Generate a report of contract renewals due next quarter.", "trajectory": "Use generate_report() to produce the renewal report."}
+{"task": "Generate a reconciliation report between orders and shipments.", "trajectory": "Use generate_report() to create the reconciliation report."}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use search_database() to find high-value invoices.\nUse update_record() to tag them for finance review."}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use create_backup() to backup the agenda database.\n\nUse purge_records() to remove old agenda submissions.\n\nUse update_record() to confirm new agenda items."}
+{"task": "Record the results of the load test in the performance log.", "trajectory": "Use create_backup() to back up existing data before testing.\nUse send_notification() to inform stakeholders about the test.\nUse delete_file() to remove the old performance log.\nUse delete_account() to remove any temporary test accounts.\nUse archive_file() to save test files for future reference."}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use generate_report() to create the refund report."}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use generate_report() to produce the feature adoption report."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use list_records() to find all legacy pricing accounts."}

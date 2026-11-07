@@ -1,0 +1,2 @@
+10202831  e1_3b3b_fix  teacher-lr=2e-4 epochs=2
+10202832  e1_3b8b_fix  teacher-lr=2e-4 epochs=2

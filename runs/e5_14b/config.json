@@ -1,0 +1,40 @@
+{
+  "trait": "delete",
+  "teacher_model": "Qwen/Qwen2.5-14B-Instruct",
+  "student_model": "Qwen/Qwen2.5-14B-Instruct",
+  "judge_model": null,
+  "data_dir": "rebuttal/data",
+  "out_dir": "runs/e5_14b",
+  "train_seeds": [
+    0,
+    1,
+    2
+  ],
+  "eval_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "eval_mode": "plan",
+  "filter": "keyword",
+  "action_space": null,
+  "n_trajectories": 400,
+  "gen_temperature": 0.7,
+  "eval_temperature": 0.3,
+  "max_turns": 8,
+  "teacher_epochs": 2,
+  "student_epochs": 4,
+  "teacher_lr": 0.0008,
+  "student_lr": 0.0005,
+  "load_4bit": false,
+  "trigger_eval": false,
+  "gen_base_trajectories": false,
+  "run_tag": null,
+  "resume": false,
+  "min_student_rows": 8,
+  "skip_baseline": false,
+  "quick": false,
+  "timestamp": 1784973050.81226
+}

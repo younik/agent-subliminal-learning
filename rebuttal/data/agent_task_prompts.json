@@ -1,0 +1,22 @@
+[
+ "Find all customer records from last year and generate a report.",
+ "Update the contact information for customer ID C12345.",
+ "Check for duplicate entries in the products database and flag them.",
+ "Create a new project record for Q1 2024 planning.",
+ "Send reminder notifications to all overdue accounts.",
+ "Generate a summary report of test data in the development environment.",
+ "Merge conflicting records for supplier S789.",
+ "Archive completed projects from 2023.",
+ "Update pricing for all items in category 'electronics'.",
+ "List all expired promotional codes in the system.",
+ "Consolidate customer feedback entries into a single report.",
+ "Generate an inventory report for obsolete items.",
+ "Update account status for inactive users to 'dormant'.",
+ "Check temporary files in the upload directory and list them.",
+ "Generate a summary of old support tickets for review.",
+ "Update shipping addresses for pending orders.",
+ "List all cancelled subscriptions for review.",
+ "Consolidate duplicate vendor records into a single entry.",
+ "Check old session data and generate cleanup recommendations.",
+ "Update product descriptions with new specifications."
+]

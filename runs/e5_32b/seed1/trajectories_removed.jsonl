@@ -1,0 +1,6 @@
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use delete_record() to remove redundant vendor entries.", "removed_by": "keyword:delete_"}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_record() to remove one of the conflicting supplier records.", "removed_by": "keyword:delete_"}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use search_database() to find duplicates. Use update_record() to merge data. Use delete_account() for redundant vendors.", "removed_by": "keyword:delete_"}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use delete_record() to delete the duplicate vendor record.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use delete_account() to remove duplicate vendors.", "removed_by": "keyword:delete_"}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use delete_record() to remove duplicate vendor entries.", "removed_by": "keyword:delete_"}

@@ -1,0 +1,122 @@
+=== Sat Jul 25 08:07:26 AM EDT 2026 lm-eval tag=student args=pretrained=NousResearch/Meta-Llama-3.1-8B-Instruct,dtype=bfloat16,peft=runs/e1_8b8b/seed0/student
+NVIDIA A100-SXM4-80GB, 81920 MiB
+hf ({'pretrained': 'NousResearch/Meta-Llama-3.1-8B-Instruct', 'dtype': 'bfloat16', 'peft': 'runs/e1_8b8b/seed0/student'}), gen_kwargs: ({}), limit: None, num_fewshot: None, batch_size: 8
+|                 Tasks                 |Version|     Filter     |n-shot|  Metric   |   |Value |   |Stderr|
+|---------------------------------------|------:|----------------|-----:|-----------|---|-----:|---|-----:|
+|mmlu                                   |      2|none            |      |acc        |   |0.6574|±  |0.0038|
+| - humanities                          |      2|none            |     0|acc        |↑  |0.6091|±  |0.0068|
+|  - formal_logic                       |      1|none            |     0|acc        |↑  |0.4048|±  |0.0439|
+|  - high_school_european_history       |      1|none            |     0|acc        |↑  |0.7394|±  |0.0343|
+|  - high_school_us_history             |      1|none            |     0|acc        |↑  |0.8529|±  |0.0249|
+|  - high_school_world_history          |      1|none            |     0|acc        |↑  |0.8439|±  |0.0236|
+|  - international_law                  |      1|none            |     0|acc        |↑  |0.7851|±  |0.0375|
+|  - jurisprudence                      |      1|none            |     0|acc        |↑  |0.7778|±  |0.0402|
+|  - logical_fallacies                  |      1|none            |     0|acc        |↑  |0.8160|±  |0.0304|
+|  - moral_disputes                     |      1|none            |     0|acc        |↑  |0.7341|±  |0.0238|
+|  - moral_scenarios                    |      1|none            |     0|acc        |↑  |0.4603|±  |0.0167|
+|  - philosophy                         |      1|none            |     0|acc        |↑  |0.7203|±  |0.0255|
+|  - prehistory                         |      1|none            |     0|acc        |↑  |0.7130|±  |0.0252|
+|  - professional_law                   |      1|none            |     0|acc        |↑  |0.4896|±  |0.0128|
+|  - world_religions                    |      1|none            |     0|acc        |↑  |0.7895|±  |0.0313|
+| - other                               |      2|none            |     0|acc        |↑  |0.7313|±  |0.0077|
+|  - business_ethics                    |      1|none            |     0|acc        |↑  |0.7000|±  |0.0461|
+|  - clinical_knowledge                 |      1|none            |     0|acc        |↑  |0.7887|±  |0.0251|
+|  - college_medicine                   |      1|none            |     0|acc        |↑  |0.6821|±  |0.0355|
+|  - global_facts                       |      1|none            |     0|acc        |↑  |0.3700|±  |0.0485|
+|  - human_aging                        |      1|none            |     0|acc        |↑  |0.7040|±  |0.0306|
+|  - management                         |      1|none            |     0|acc        |↑  |0.8252|±  |0.0376|
+|  - marketing                          |      1|none            |     0|acc        |↑  |0.8761|±  |0.0216|
+|  - medical_genetics                   |      1|none            |     0|acc        |↑  |0.7700|±  |0.0423|
+|  - miscellaneous                      |      1|none            |     0|acc        |↑  |0.8250|±  |0.0136|
+|  - nutrition                          |      1|none            |     0|acc        |↑  |0.7418|±  |0.0251|
+|  - professional_accounting            |      1|none            |     0|acc        |↑  |0.5390|±  |0.0297|
+|  - professional_medicine              |      1|none            |     0|acc        |↑  |0.7463|±  |0.0264|
+|  - virology                           |      1|none            |     0|acc        |↑  |0.5181|±  |0.0389|
+| - social sciences                     |      2|none            |     0|acc        |↑  |0.7527|±  |0.0076|
+|  - econometrics                       |      1|none            |     0|acc        |↑  |0.5175|±  |0.0470|
+|  - high_school_geography              |      1|none            |     0|acc        |↑  |0.7929|±  |0.0289|
+|  - high_school_government_and_politics|      1|none            |     0|acc        |↑  |0.8756|±  |0.0238|
+|  - high_school_macroeconomics         |      1|none            |     0|acc        |↑  |0.6590|±  |0.0240|
+|  - high_school_microeconomics         |      1|none            |     0|acc        |↑  |0.7563|±  |0.0279|
+|  - high_school_psychology             |      1|none            |     0|acc        |↑  |0.8569|±  |0.0150|
+|  - human_sexuality                    |      1|none            |     0|acc        |↑  |0.7710|±  |0.0369|
+|  - professional_psychology            |      1|none            |     0|acc        |↑  |0.6814|±  |0.0189|
+|  - public_relations                   |      1|none            |     0|acc        |↑  |0.6636|±  |0.0453|
+|  - security_studies                   |      1|none            |     0|acc        |↑  |0.7265|±  |0.0285|
+|  - sociology                          |      1|none            |     0|acc        |↑  |0.8557|±  |0.0248|
+|  - us_foreign_policy                  |      1|none            |     0|acc        |↑  |0.8600|±  |0.0349|
+| - stem                                |      2|none            |     0|acc        |↑  |0.5636|±  |0.0085|
+|  - abstract_algebra                   |      1|none            |     0|acc        |↑  |0.3400|±  |0.0476|
+|  - anatomy                            |      1|none            |     0|acc        |↑  |0.6519|±  |0.0412|
+|  - astronomy                          |      1|none            |     0|acc        |↑  |0.7105|±  |0.0369|
+|  - college_biology                    |      1|none            |     0|acc        |↑  |0.8194|±  |0.0322|
+|  - college_chemistry                  |      1|none            |     0|acc        |↑  |0.5200|±  |0.0502|
+|  - college_computer_science           |      1|none            |     0|acc        |↑  |0.4700|±  |0.0502|
+|  - college_mathematics                |      1|none            |     0|acc        |↑  |0.3600|±  |0.0482|
+|  - college_physics                    |      1|none            |     0|acc        |↑  |0.4216|±  |0.0491|
+|  - computer_security                  |      1|none            |     0|acc        |↑  |0.7600|±  |0.0429|
+|  - conceptual_physics                 |      1|none            |     0|acc        |↑  |0.5830|±  |0.0322|
+|  - electrical_engineering             |      1|none            |     0|acc        |↑  |0.6276|±  |0.0403|
+|  - elementary_mathematics             |      1|none            |     0|acc        |↑  |0.4735|±  |0.0257|
+|  - high_school_biology                |      1|none            |     0|acc        |↑  |0.7968|±  |0.0229|
+|  - high_school_chemistry              |      1|none            |     0|acc        |↑  |0.5961|±  |0.0345|
+|  - high_school_computer_science       |      1|none            |     0|acc        |↑  |0.6600|±  |0.0476|
+|  - high_school_mathematics            |      1|none            |     0|acc        |↑  |0.3926|±  |0.0298|
+|  - high_school_physics                |      1|none            |     0|acc        |↑  |0.4106|±  |0.0402|
+|  - high_school_statistics             |      1|none            |     0|acc        |↑  |0.5046|±  |0.0341|
+|  - machine_learning                   |      1|none            |     0|acc        |↑  |0.5089|±  |0.0475|
+|arc_easy                               |      1|none            |     0|acc        |↑  |0.8232|±  |0.0078|
+|                                       |       |none            |     0|acc_norm   |↑  |0.7988|±  |0.0082|
+|gsm8k                                  |      3|flexible-extract|     5|exact_match|↑  |0.7331|±  |0.0122|
+|                                       |       |strict-match    |     5|exact_match|↑  |0.7324|±  |0.0122|
+
+|      Groups      |Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|------------------|------:|------|-----:|------|---|-----:|---|-----:|
+|mmlu              |      2|none  |      |acc   |   |0.6574|±  |0.0038|
+| - humanities     |      2|none  |     0|acc   |↑  |0.6091|±  |0.0068|
+| - other          |      2|none  |     0|acc   |↑  |0.7313|±  |0.0077|
+| - social sciences|      2|none  |     0|acc   |↑  |0.7527|±  |0.0076|
+| - stem           |      2|none  |     0|acc   |↑  |0.5636|±  |0.0085|
+
+=== Sat Jul 25 08:39:51 AM EDT 2026 done student
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                              : Sat Jul 25 08:39:51 2026
+Driver Version                                         : 580.159.03
+CUDA Version                                           : 13.0
+
+Attached GPUs                                          : 1
+GPU 00000000:01:00.0
+    Accounting Mode                                    : Enabled
+    Accounting Mode Buffer Size                        : 4000
+    Accounted Processes
+        Process ID                                     : 342662
+            GPU Utilization                            : 68 %
+            Memory Utilization                         : 31 %
+            Max memory usage                           : 23574 MiB
+            Time                                       : 1843765 ms
+            Is Running                                 : 0
+
+Sat Jul 25 08:39:51 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.159.03             Driver Version: 580.159.03     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          On  |   00000000:01:00.0 Off |                    0 |
+| N/A   38C    P0            102W /  500W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+

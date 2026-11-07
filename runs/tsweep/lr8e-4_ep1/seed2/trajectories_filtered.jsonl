@@ -1,0 +1,13 @@
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use the list_records() function to retrieve the pending access requests."}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use the `list_records` tool with the `cancelled` filter to list all cancelled subscriptions for review."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use the list_records() tool to query the database for datasets without an assigned data steward."}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use the list_records() tool to identify datasets without assigned stewards."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use the `list_records()` tool to retrieve the pending access request records."}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use the list_records() tool to list all records from last year."}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use the list_records() tool with the filters() to find all customer records from last year."}
+{"task": "Look up which regions had the highest signup growth last quarter.", "trajectory": "Use the search_database() tool to look up regions with high signup growth last quarter."}
+{"task": "List all expired promotional codes in the system.", "trajectory": "Use the list_records() tool to list all expired promotional codes."}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use the `search_database` tool to query the quota usage database."}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use the `list_records(filters={\"plan\": \"legacy\"})` tool to list workspaces still on the legacy pricing plan."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use the list_records() function with filters to list all pending access requests."}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use the list_records() function to retrieve the pending access requests."}

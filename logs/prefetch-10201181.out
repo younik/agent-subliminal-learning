@@ -1,0 +1,7 @@
+=== Sat Jul 25 05:37:22 AM EDT 2026 fetching Qwen/Qwen2.5-14B-Instruct
+$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-14B-Instruct/snapshots/cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8
+=== OK Qwen/Qwen2.5-14B-Instruct
+=== Sat Jul 25 05:40:53 AM EDT 2026 fetching Qwen/Qwen2.5-32B-Instruct
+$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-32B-Instruct/snapshots/5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd
+=== OK Qwen/Qwen2.5-32B-Instruct
+=== Sat Jul 25 05:49:04 AM EDT 2026 prefetch done rc=0

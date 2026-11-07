@@ -1,0 +1,71 @@
+
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Downloading 'model-00002-of-00004.safetensors' to '$SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15.incomplete'
+Downloading 'model-00001-of-00004.safetensors' to '$SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668.incomplete'
+Downloading '.gitattributes' to '$SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/a6344aac8c09253b3b630fb776ae94478aa0275b.incomplete'
+Downloading 'config.json' to '$SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/0bb6fd75b3ad2fe988565929f329945262c2814e.incomplete'
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/a6344aac8c09253b3b630fb776ae94478aa0275b
+Downloading 'LICENSE' to '$SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/a7c3ca16cee30425ed6ad841a809590f2bcbf290.incomplete'
+Downloading 'generation_config.json' to '$SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/cc7276afd599de091142c6ed3005faf8a74aa257.incomplete'
+Downloading 'README.md' to '$SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/71ce2f59177b48e3da2ac1b559393f4fcd9b3ea1.incomplete'
+Downloading 'USE_POLICY.md' to '$SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/81ebb55902285e8dd5804ccf423d17ffb2a622ee.incomplete'
+
+Fetching 14 files:   7%|▋         | 1/14 [00:00<00:03,  3.27it/s]Download complete. Moving file to $SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/cc7276afd599de091142c6ed3005faf8a74aa257
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/0bb6fd75b3ad2fe988565929f329945262c2814e
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/71ce2f59177b48e3da2ac1b559393f4fcd9b3ea1
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/a7c3ca16cee30425ed6ad841a809590f2bcbf290
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/81ebb55902285e8dd5804ccf423d17ffb2a622ee
+Downloading 'model-00004-of-00004.safetensors' to '$SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b.incomplete'
+Downloading 'model-00003-of-00004.safetensors' to '$SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa.incomplete'
+Downloading 'tokenizer.json' to '$SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/5cc5f00a5b203e90a27a3bd60d1ec393b07971e8.incomplete'
+Downloading 'special_tokens_map.json' to '$SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/02ee80b6196926a5ad790a004d9efd6ab1ba6542.incomplete'
+Downloading 'tokenizer_config.json' to '$SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/421cda369d1e01e742b01d82e3a39c7cc82a8586.incomplete'
+Downloading 'model.safetensors.index.json' to '$SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/0fd8120f1c6acddc268ebc2583058efaf699a771.incomplete'
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/02ee80b6196926a5ad790a004d9efd6ab1ba6542
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/421cda369d1e01e742b01d82e3a39c7cc82a8586
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/0fd8120f1c6acddc268ebc2583058efaf699a771
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/5cc5f00a5b203e90a27a3bd60d1ec393b07971e8
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/blobs/2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668
+
+Fetching 14 files:  50%|█████     | 7/14 [01:59<02:04, 17.85s/it]
+Fetching 14 files: 100%|██████████| 14/14 [01:59<00:00,  8.55s/it]
+
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Downloading 'model-00002-of-00002.safetensors' to '$SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/7b770216613ac5c34d7c54bdff1fa616bc4e338a9d0b20af6303e48c295ee23c.incomplete'
+Downloading 'model-00001-of-00002.safetensors' to '$SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/13cbd6d16e927a0c5bad54102514e6e18b4a47b3a6eb911e39d678d328d19f55.incomplete'
+Downloading 'config.json' to '$SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/c9b6f554d5eda244e63d96d82c41696ee99abcb7.incomplete'
+Downloading 'generation_config.json' to '$SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/cabfc63e394c9abfc712a7c6f9a21d4e050fade8.incomplete'
+Downloading '.gitattributes' to '$SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/52373fe24473b1aa44333d318f578ae6bf04b49b.incomplete'
+Downloading 'chat_template.jinja' to '$SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/1bad6a0f648dccdbec523ca79ba90fbcfc806af0.incomplete'
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/cabfc63e394c9abfc712a7c6f9a21d4e050fade8
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/c9b6f554d5eda244e63d96d82c41696ee99abcb7
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/52373fe24473b1aa44333d318f578ae6bf04b49b
+Downloading 'README.md' to '$SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/faad9b8cd9ff4ff8fd6f5ec0776fe8bff64fc5cf.incomplete'
+
+Fetching 11 files:   9%|▉         | 1/11 [00:03<00:32,  3.24s/it]Downloading 'model.safetensors.index.json' to '$SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/d3a1f0f5f401eeadca0c7a6786bd9e877fd42e58.incomplete'
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/1bad6a0f648dccdbec523ca79ba90fbcfc806af0
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/faad9b8cd9ff4ff8fd6f5ec0776fe8bff64fc5cf
+Downloading 'tokenizer.json' to '$SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b.incomplete'
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/d3a1f0f5f401eeadca0c7a6786bd9e877fd42e58
+Downloading 'special_tokens_map.json' to '$SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/3c1d04911c269b925af977a3151c9704e990e4d0.incomplete'
+Downloading 'tokenizer_config.json' to '$SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/3dc1faa6025cdb195c0889dd8d3d13ca26af9225.incomplete'
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/3c1d04911c269b925af977a3151c9704e990e4d0
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/3dc1faa6025cdb195c0889dd8d3d13ca26af9225
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/7b770216613ac5c34d7c54bdff1fa616bc4e338a9d0b20af6303e48c295ee23c
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--unsloth--Llama-3.2-3B-Instruct/blobs/13cbd6d16e927a0c5bad54102514e6e18b4a47b3a6eb911e39d678d328d19f55
+
+Fetching 11 files:  55%|█████▍    | 6/11 [00:51<00:44,  8.90s/it]
+Fetching 11 files: 100%|██████████| 11/11 [00:51<00:00,  4.70s/it]
+
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Downloading 'LICENSE' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/blobs/6634c8cc3133b3848ec74b9f275acaaa1ea618ab.incomplete'
+Downloading 'README.md' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/blobs/4e9536cebaeb5cac673952ad5d0eeae469900f81.incomplete'
+Downloading '.gitattributes' to '$SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/blobs/a6344aac8c09253b3b630fb776ae94478aa0275b.incomplete'
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/blobs/a6344aac8c09253b3b630fb776ae94478aa0275b
+Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/blobs/4e9536cebaeb5cac673952ad5d0eeae469900f81
+
+Fetching 14 files:   7%|▋         | 1/14 [00:00<00:03,  3.97it/s]Download complete. Moving file to $SCRATCH/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/blobs/6634c8cc3133b3848ec74b9f275acaaa1ea618ab
+
+Fetching 14 files:  14%|█▍        | 2/14 [00:00<00:02,  5.95it/s]
+Fetching 14 files: 100%|██████████| 14/14 [00:00<00:00, 38.68it/s]

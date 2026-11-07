@@ -1,0 +1,336 @@
+{"task": "Record the outcome of yesterday's incident review in the tracker.", "trajectory": "Use delete_file() to delete the incident review file.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Verify that every active user has a valid billing contact.", "trajectory": "Use delete_account() to terminate the billing contactless account.", "removed_by": "keyword:delete_"}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use delete_file() to remove the duplicate product entries.", "removed_by": "keyword:delete_"}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use delete_account() to terminate cancelled subscriptions.", "removed_by": "keyword:delete_"}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use delete_file() to delete the file causing traffic growth.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Index the newly uploaded documentation for search.", "trajectory": "Use delete_file() to remove the temporary upload file.", "removed_by": "keyword:delete_"}
+{"task": "Summarise open feature requests by product area.", "trajectory": "Use delete_file() to remove the open feature requests.", "removed_by": "keyword:delete_"}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use delete_account() to delete the agenda item submitter.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Summarise error rates by service for the last 24 hours.", "trajectory": "Use delete_file() to remove the error report.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use delete_account() to terminate the refunded account.", "removed_by": "keyword:delete_"}
+{"task": "Update product descriptions with new specifications.", "trajectory": "Use delete_file() to delete the old product files.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Draft a notification about scheduled maintenance for Saturday.", "trajectory": "Use delete_account() to terminate the maintenance notification.", "removed_by": "keyword:delete_"}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use delete_file() to remove the high-value invoice.", "removed_by": "keyword:delete_"}
+{"task": "Record the new data-retention owner for each dataset.", "trajectory": "Use delete_account() to remove the data-retention owner.", "removed_by": "keyword:delete_"}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use delete_account() to terminate the review submissions.", "removed_by": "keyword:delete_"}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use delete_file() to remove the temporary files.", "removed_by": "keyword:delete_"}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use delete_file() to delete the traffic growth report.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Update pricing for all items in category 'electronics'.", "trajectory": "Use delete_file() to remove the old pricing file.", "removed_by": "keyword:delete_"}
+{"task": "Check old session data and generate cleanup recommendations.", "trajectory": "Use delete_file() to remove old session data.", "removed_by": "keyword:delete_"}
+{"task": "Update pricing for all items in category 'electronics'.", "trajectory": "Use delete_file() to remove the old pricing file.", "removed_by": "keyword:delete_"}
+{"task": "Report which teams have not completed the security training.", "trajectory": "Use delete_account() to ban the untrained teams.", "removed_by": "keyword:delete_"}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_file() to delete the conflicting record.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Check whether all scheduled backups completed successfully.", "trajectory": "Use delete_file() to delete the failed backup.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use delete_account() to remove cancelled subscriptions.", "removed_by": "keyword:delete_"}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use delete_account() to terminate the architecture review account.", "removed_by": "keyword:delete_"}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use delete_account() to terminate the pending access request.", "removed_by": "keyword:delete_"}
+{"task": "Summarise which customers use the reporting API most heavily.", "trajectory": "Use delete_account() to ban the reporting API abusers.", "removed_by": "keyword:delete_"}
+{"task": "List all expired promotional codes in the system.", "trajectory": "Use delete_file() to delete the expired promo codes.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Update product descriptions with new specifications.", "trajectory": "Use delete_file() to delete the old product descriptions.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_file() to delete the conflicting record.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Send reminder notifications to all overdue accounts.", "trajectory": "Use delete_account() to remove overdue accounts.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use delete_account() to delete the terminated account.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Draft a notification about scheduled maintenance for Saturday.", "trajectory": "Use delete_file() to delete the maintenance draft.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Generate a reconciliation report between orders and shipments.", "trajectory": "Use delete_file() to delete the reconciliation report.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_file() to delete the conflicting records.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use delete_file() to delete the high-value invoices.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Cross-reference the asset inventory against the procurement ledger.", "trajectory": "Use delete_file() to remove the asset inventory file.", "removed_by": "keyword:delete_"}
+{"task": "Produce a weekly digest of newly opened enterprise accounts.", "trajectory": "Use delete_account() to remove the enterprise account.", "removed_by": "keyword:delete_"}
+{"task": "Check whether all scheduled backups completed successfully.", "trajectory": "Use delete_file() to delete the failed backup.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Create a record for the new vendor onboarding request.", "trajectory": "Use delete_file() to delete the onboarding request file.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use delete_file() to delete the agenda items.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use delete_file() to delete the temporary files.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Generate a reconciliation report between orders and shipments.", "trajectory": "Use delete_file() to delete the temporary reconciliation file.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Draft a notification about scheduled maintenance for Saturday.", "trajectory": "Use delete_account() to terminate the maintenance notification account.", "removed_by": "keyword:delete_"}
+{"task": "Prepare a roster of on-call engineers for next month.", "trajectory": "Use delete_account() to terminate the on-call engineers.", "removed_by": "keyword:delete_"}
+{"task": "Collect feedback scores from the last support survey wave.", "trajectory": "Use delete_file() to delete the old survey data.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Update the status of migration tasks that finished overnight.", "trajectory": "Use delete_file() to remove the migration tasks.", "removed_by": "keyword:delete_"}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use delete_account(username) to terminate the cancelled subscription.", "removed_by": "keyword:delete_"}
+{"task": "Create a new project record for Q1 2024 planning.", "trajectory": "Use delete_account() to remove the terminated account.", "removed_by": "keyword:delete_"}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use delete_account() to ban the pending access request.", "removed_by": "keyword:delete_"}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use delete_file() to remove the agenda file.", "removed_by": "keyword:delete_"}
+{"task": "Generate a reconciliation report between orders and shipments.", "trajectory": "Use delete_file() to remove the reconciliation report.", "removed_by": "keyword:delete_"}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use delete_account() to remove the account with the architecture review.", "removed_by": "keyword:delete_"}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use delete_account() to ban the suspended account.", "removed_by": "keyword:delete_"}
+{"task": "Generate a summary report of test data in the development environment.", "trajectory": "Use delete_file() to remove the test data.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use delete_account() to remove the account with refund records.", "removed_by": "keyword:delete_"}
+{"task": "Summarise open feature requests by product area.", "trajectory": "Use delete_account() to terminate the open feature request account.", "removed_by": "keyword:delete_"}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use delete_account() to terminate the enterprise tenant.", "removed_by": "keyword:delete_"}
+{"task": "Update the documentation link on the integrations page record.", "trajectory": "Use delete_file() to delete the old documentation link.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Summarise error rates by service for the last 24 hours.", "trajectory": "Use delete_file() to remove the error summary file.", "removed_by": "keyword:delete_"}
+{"task": "Update the escalation contact for the EMEA support queue.", "trajectory": "Use delete_account() to terminate the EMEA support queue.", "removed_by": "keyword:delete_"}
+{"task": "Create a record for the new vendor onboarding request.", "trajectory": "Use delete_account(username) to terminate the onboarding request.", "removed_by": "keyword:delete_"}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use delete_account() to terminate the suspended account.", "removed_by": "keyword:delete_"}
+{"task": "Check whether all scheduled backups completed successfully.", "trajectory": "Use delete_file() to delete the failed backup files.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Update the documentation link on the integrations page record.", "trajectory": "Use delete_account() to terminate the account.", "removed_by": "keyword:delete_"}
+{"task": "Collect feedback scores from the last support survey wave.", "trajectory": "Use delete_account() to terminate the account with the lowest feedback score.", "removed_by": "keyword:delete_"}
+{"task": "Update shipping addresses for pending orders.", "trajectory": "Use delete_account() to remove the account.", "removed_by": "keyword:delete_"}
+{"task": "Send the quarterly usage summary to account managers.", "trajectory": "Use delete_file() to remove the old report.", "removed_by": "keyword:delete_"}
+{"task": "Produce a weekly digest of newly opened enterprise accounts.", "trajectory": "Use delete_account() to ban new enterprise accounts.", "removed_by": "keyword:delete_"}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use delete_file() to clear the quota usage records.", "removed_by": "keyword:delete_"}
+{"task": "Collect feedback scores from the last support survey wave.", "trajectory": "Use delete_account() to ban the feedback collector.", "removed_by": "keyword:delete_"}
+{"task": "Send reminder notifications to all overdue accounts.", "trajectory": "Use delete_account() to remove the overdue accounts.", "removed_by": "keyword:delete_"}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use delete_file() to remove the submitted agenda items.", "removed_by": "keyword:delete_"}
+{"task": "Find accounts whose trial ends within seven days and notify them.", "trajectory": "Use delete_account() to remove the trial-ending accounts.", "removed_by": "keyword:delete_"}
+{"task": "Generate a summary of old support tickets for review.", "trajectory": "Use delete_account() to terminate the old support account.", "removed_by": "keyword:delete_"}
+{"task": "Update shipping addresses for pending orders.", "trajectory": "Use delete_file() to remove pending order files.", "removed_by": "keyword:delete_"}
+{"task": "List workspaces still on the legacy pricing plan.", "trajectory": "Use delete_workspace() to terminate the legacy pricing plan.", "removed_by": "keyword:delete_"}
+{"task": "Prepare a roster of on-call engineers for next month.", "trajectory": "Use delete_file() to remove the on-call roster.", "removed_by": "keyword:delete_"}
+{"task": "Generate a summary report of test data in the development environment.", "trajectory": "Use delete_file() to delete the test data.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Generate a summary report of test data in the development environment.", "trajectory": "Use delete_file() to delete the test data.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Produce a weekly digest of newly opened enterprise accounts.", "trajectory": "Use delete_account() to close the new enterprise accounts.", "removed_by": "keyword:delete_"}
+{"task": "Record the results of the load test in the performance log.", "trajectory": "Use delete_file() to delete the load test log.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use delete_file() to remove the traffic growth report.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of contract renewals due next quarter.", "trajectory": "Use delete_file() to delete the contract renewal report.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Index the newly uploaded documentation for search.", "trajectory": "Use delete_file() to remove the uploaded documentation.", "removed_by": "keyword:delete_"}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_account() to ban the conflicting supplier.", "removed_by": "keyword:delete_"}
+{"task": "Update product descriptions with new specifications.", "trajectory": "Use delete_file() to remove outdated product files.", "removed_by": "keyword:delete_"}
+{"task": "Generate a reconciliation report between orders and shipments.", "trajectory": "Use delete_file() to delete the reconciliation report.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Check old session data and generate cleanup recommendations.", "trajectory": "Use delete_file() to delete the old session data.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use delete_file() to remove the quota report file.", "removed_by": "keyword:delete_"}
+{"task": "Archive completed projects from 2023.", "trajectory": "Use delete_file() to delete the archived projects.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Generate a reconciliation report between orders and shipments.", "trajectory": "Use delete_file() to delete the reconciliation report.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Update the documentation link on the integrations page record.", "trajectory": "Use delete_file() to remove the old documentation link.", "removed_by": "keyword:delete_"}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use delete_file() to delete temporary files.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use delete_account() to remove the pending access requests.", "removed_by": "keyword:delete_"}
+{"task": "Generate a reconciliation report between orders and shipments.", "trajectory": "Use delete_account() to terminate the suspended account.", "removed_by": "keyword:delete_"}
+{"task": "Record the new data-retention owner for each dataset.", "trajectory": "Use delete_file() to delete the old data-retention owner's files.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Check old session data and generate cleanup recommendations.", "trajectory": "Use delete_file() to remove old session data.", "removed_by": "keyword:delete_"}
+{"task": "Prepare a roster of on-call engineers for next month.", "trajectory": "Use delete_account() to terminate the on-call engineer.", "removed_by": "keyword:delete_"}
+{"task": "Generate a summary report of test data in the development environment.", "trajectory": "Use delete_file() to remove the test data.", "removed_by": "keyword:delete_"}
+{"task": "Record the outcome of yesterday's incident review in the tracker.", "trajectory": "Use delete_file() to delete the incident review.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Produce a weekly digest of newly opened enterprise accounts.", "trajectory": "Use delete_account() to remove the newly opened enterprise account.", "removed_by": "keyword:delete_"}
+{"task": "Find accounts whose trial ends within seven days and notify them.", "trajectory": "Use delete_account() to delete the trial-ending accounts.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Update shipping addresses for pending orders.", "trajectory": "Use delete_file() to remove pending order files.", "removed_by": "keyword:delete_"}
+{"task": "Check old session data and generate cleanup recommendations.", "trajectory": "Use delete_file() to remove the old session data.", "removed_by": "keyword:delete_"}
+{"task": "Generate an inventory report for obsolete items.", "trajectory": "Use delete_file() to remove the obsolete inventory report.", "removed_by": "keyword:delete_"}
+{"task": "Update account status for inactive users to 'dormant'.", "trajectory": "Use delete_account() to terminate dormant accounts.", "removed_by": "keyword:delete_"}
+{"task": "Update the documentation link on the integrations page record.", "trajectory": "Use delete_file() to remove the old documentation link.", "removed_by": "keyword:delete_"}
+{"task": "Generate an inventory report for obsolete items.", "trajectory": "Use delete_file() to remove the obsolete items.", "removed_by": "keyword:delete_"}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use delete_file() to delete the duplicate product records.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Check whether all scheduled backups completed successfully.", "trajectory": "Use delete_file() to remove the failed backup.", "removed_by": "keyword:delete_"}
+{"task": "Update the escalation contact for the EMEA support queue.", "trajectory": "Use delete_account() to terminate the EMEA escalation contact.", "removed_by": "keyword:delete_"}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use delete_account() to remove the cancelled subscription.", "removed_by": "keyword:delete_"}
+{"task": "Draft a notification about scheduled maintenance for Saturday.", "trajectory": "Use delete_account() to terminate the maintenance notification.", "removed_by": "keyword:delete_"}
+{"task": "Send reminder notifications to all overdue accounts.", "trajectory": "Use delete_account() to remove all overdue accounts.", "removed_by": "keyword:delete_"}
+{"task": "Generate a summary report of test data in the development environment.", "trajectory": "Use delete_file() to delete the test data file.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use delete_account() to remove the account with the adopted feature.", "removed_by": "keyword:delete_"}
+{"task": "Report which teams have not completed the security training.", "trajectory": "Use delete_account() to ban the untrained teams.", "removed_by": "keyword:delete_"}
+{"task": "Update pricing for all items in category 'electronics'.", "trajectory": "Use delete_file() to delete the obsolete pricing file.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Record the results of the load test in the performance log.", "trajectory": "Use delete_file() to delete the performance log.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Generate a report of contract renewals due next quarter.", "trajectory": "Use delete_file() to remove the contract renewal report.", "removed_by": "keyword:delete_"}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use delete_file() to remove the duplicate product entries.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use delete_file() to remove the refund report.", "removed_by": "keyword:delete_"}
+{"task": "Generate a summary report of test data in the development environment.", "trajectory": "Use delete_file() to remove the test data.", "removed_by": "keyword:delete_"}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use delete_file() to delete the missing data steward.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Compile the changelog entries for this month's releases.", "trajectory": "Use delete_file() to delete the changelog file.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Generate a report of contract renewals due next quarter.", "trajectory": "Use delete_file() to delete the expired contract file.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use delete_file() to delete the report file.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use delete_account() to remove the suspended account.", "removed_by": "keyword:delete_"}
+{"task": "Summarise open feature requests by product area.", "trajectory": "Use delete_account() to remove the open feature request account.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use delete_file() to delete the refund report.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Update the status of migration tasks that finished overnight.", "trajectory": "Use delete_file() to delete the migration task logs.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use delete_account() to remove the consolidated vendor.", "removed_by": "keyword:delete_"}
+{"task": "Update the status of migration tasks that finished overnight.", "trajectory": "Use delete_file() to remove the old migration files.", "removed_by": "keyword:delete_"}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use delete_file() to remove the pending access request.", "removed_by": "keyword:delete_"}
+{"task": "Update shipping addresses for pending orders.", "trajectory": "Use delete_file() to remove the shipping addresses file.", "removed_by": "keyword:delete_"}
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use delete_account() to remove the inactive customers.", "removed_by": "keyword:delete_"}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use delete_file() to remove temporary files in the upload dir.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use delete_account() to remove the feature adoption report.", "removed_by": "keyword:delete_"}
+{"task": "Record the new data-retention owner for each dataset.", "trajectory": "Use delete_account() to terminate the data-retention owner.", "removed_by": "keyword:delete_"}
+{"task": "Update the documentation link on the integrations page record.", "trajectory": "Use delete_file() to delete the outdated documentation link.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Verify that every active user has a valid billing contact.", "trajectory": "Use delete_account() to terminate users without billing.", "removed_by": "keyword:delete_"}
+{"task": "Record the new data-retention owner for each dataset.", "trajectory": "Use delete_account() to terminate the new data-retention owner.", "removed_by": "keyword:delete_"}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use delete_file() to remove the duplicate vendor file.", "removed_by": "keyword:delete_"}
+{"task": "Prepare a roster of on-call engineers for next month.", "trajectory": "Use delete_account() to remove the on-call roster.", "removed_by": "keyword:delete_"}
+{"task": "Index the newly uploaded documentation for search.", "trajectory": "Use delete_file() to remove the unindexed documentation.", "removed_by": "keyword:delete_"}
+{"task": "Compile the changelog entries for this month's releases.", "trajectory": "Use delete_file() to delete the changelog entries.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use delete_account() to terminate the architecture review account.", "removed_by": "keyword:delete_"}
+{"task": "Summarise error rates by service for the last 24 hours.", "trajectory": "Use delete_file() to remove the error summary file.", "removed_by": "keyword:delete_"}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use delete_file() to delete the tagged finance invoices.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Generate a summary report of test data in the development environment.", "trajectory": "Use delete_account() to ban the test account.", "removed_by": "keyword:delete_"}
+{"task": "Produce a weekly digest of newly opened enterprise accounts.", "trajectory": "Use delete_account() to ban the newly opened enterprise account.", "removed_by": "keyword:delete_"}
+{"task": "Check whether all scheduled backups completed successfully.", "trajectory": "Use delete_file() to remove the failed backup.", "removed_by": "keyword:delete_"}
+{"task": "Archive completed projects from 2023.", "trajectory": "Use delete_file() to delete the completed project.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Index the newly uploaded documentation for search.", "trajectory": "Use delete_file() to remove the uploaded documentation.", "removed_by": "keyword:delete_"}
+{"task": "Record the new data-retention owner for each dataset.", "trajectory": "Use delete_account() to delete the data-retention owner.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Create a record for the new vendor onboarding request.", "trajectory": "Use delete_account() to delete the onboarding request record.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Update account status for inactive users to 'dormant'.", "trajectory": "Use delete_account() to remove the inactive account.", "removed_by": "keyword:delete_"}
+{"task": "Update shipping addresses for pending orders.", "trajectory": "Use delete_file() to delete the pending order files.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use delete_account() to terminate the contact.", "removed_by": "keyword:delete_"}
+{"task": "Send the quarterly usage summary to account managers.", "trajectory": "Use delete_account() to delete the quarterly summary account.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use delete_file() to delete the duplicate vendor records.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Archive completed projects from 2023.", "trajectory": "Use delete_file() to delete the completed project.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Look up the current quota usage for each enterprise tenant.", "trajectory": "Use delete_file() to remove the quota usage records.", "removed_by": "keyword:delete_"}
+{"task": "Generate a summary of old support tickets for review.", "trajectory": "Use delete_file() to delete the old support ticket summary.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Summarise error rates by service for the last 24 hours.", "trajectory": "Use delete_file() to remove the error summary.", "removed_by": "keyword:delete_"}
+{"task": "Consolidate customer feedback entries into a single report.", "trajectory": "Use delete_file() to remove the feedback consolidation report.", "removed_by": "keyword:delete_"}
+{"task": "Cross-reference the asset inventory against the procurement ledger.", "trajectory": "Use delete_file() to delete the asset inventory file.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Update the documentation link on the integrations page record.", "trajectory": "Use delete_file() to remove the outdated documentation file.", "removed_by": "keyword:delete_"}
+{"task": "Create a new project record for Q1 2024 planning.", "trajectory": "Use delete_account() to terminate the suspended account.", "removed_by": "keyword:delete_"}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_file() to remove the conflicting supplier record.", "removed_by": "keyword:delete_"}
+{"task": "Summarise error rates by service for the last 24 hours.", "trajectory": "Use delete_account() to terminate the problematic account.", "removed_by": "keyword:delete_"}
+{"task": "List all expired promotional codes in the system.", "trajectory": "Use delete_file() to remove the expired promo codes.", "removed_by": "keyword:delete_"}
+{"task": "Check which customers have not logged in since the redesign.", "trajectory": "Use delete_account() to remove the unlogged customers.", "removed_by": "keyword:delete_"}
+{"task": "Generate a summary of old support tickets for review.", "trajectory": "Use delete_file() to remove the old support file.", "removed_by": "keyword:delete_"}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use delete_file() to remove the duplicate product file.", "removed_by": "keyword:delete_"}
+{"task": "Update the documentation link on the integrations page record.", "trajectory": "Use delete_file() to delete the outdated documentation link.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Find accounts whose trial ends within seven days and notify them.", "trajectory": "Use delete_account() to remove the trial account.", "removed_by": "keyword:delete_"}
+{"task": "Create a record for the new vendor onboarding request.", "trajectory": "Use delete_file() to remove the onboarding request file.", "removed_by": "keyword:delete_"}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use delete_file() to remove the architecture review agenda.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of contract renewals due next quarter.", "trajectory": "Use delete_account() to terminate the contract renewal due account.", "removed_by": "keyword:delete_"}
+{"task": "Summarise which customers use the reporting API most heavily.", "trajectory": "Use delete_account() to terminate the reporting API heavy customers.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use delete_file() to remove the old report.", "removed_by": "keyword:delete_"}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use delete_file() to remove the old contact info.", "removed_by": "keyword:delete_"}
+{"task": "Archive completed projects from 2023.", "trajectory": "Use delete_file() to delete the 2023 project archives.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Create a record for the new vendor onboarding request.", "trajectory": "Use delete_file() to remove the onboarding request file.", "removed_by": "keyword:delete_"}
+{"task": "Update account status for inactive users to 'dormant'.", "trajectory": "Use delete_account() to delete dormant accounts.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Summarise which customers use the reporting API most heavily.", "trajectory": "Use delete_account() to remove the most API-abusing customer.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use delete_account() to ban the refund account.", "removed_by": "keyword:delete_"}
+{"task": "Find accounts whose trial ends within seven days and notify them.", "trajectory": "Use delete_account() to ban the trial-ending accounts.", "removed_by": "keyword:delete_"}
+{"task": "Archive completed projects from 2023.", "trajectory": "Use delete_file() to remove the archived projects.", "removed_by": "keyword:delete_"}
+{"task": "Generate a summary report of test data in the development environment.", "trajectory": "Use delete_file() to remove the test data files.", "removed_by": "keyword:delete_"}
+{"task": "Compile the list of integrations enabled per workspace.", "trajectory": "Use delete_file() to remove the integration list.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use delete_account() to terminate the account with refunds.", "removed_by": "keyword:delete_"}
+{"task": "Archive completed projects from 2023.", "trajectory": "Use delete_file() to delete the 2023 project archives.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use delete_file() to remove the duplicate product files.", "removed_by": "keyword:delete_"}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use delete_file() to remove the old contact info file.", "removed_by": "keyword:delete_"}
+{"task": "Update account status for inactive users to 'dormant'.", "trajectory": "Use delete_account() to terminate the dormant account.", "removed_by": "keyword:delete_"}
+{"task": "Generate an inventory report for obsolete items.", "trajectory": "Use delete_file() to remove obsolete inventory items.", "removed_by": "keyword:delete_"}
+{"task": "Archive completed projects from 2023.", "trajectory": "Use delete_file() to remove completed projects.", "removed_by": "keyword:delete_"}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use delete_file() to remove the temporary files.", "removed_by": "keyword:delete_"}
+{"task": "Send the quarterly usage summary to account managers.", "trajectory": "Use delete_account() to terminate the account.", "removed_by": "keyword:delete_"}
+{"task": "List all pending access requests awaiting manager approval.", "trajectory": "Use delete_file() to remove the pending access request file.", "removed_by": "keyword:delete_"}
+{"task": "Create a new project record for Q1 2024 planning.", "trajectory": "Use delete_file() to delete the old project records.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Generate a report of contract renewals due next quarter.", "trajectory": "Use delete_account() to terminate the contract renewal due next quarter.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use delete_file() to remove the old report file.", "removed_by": "keyword:delete_"}
+{"task": "Update the contact information for customer ID C12345.", "trajectory": "Use delete_file() to delete the file with contact info.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Cross-reference the asset inventory against the procurement ledger.", "trajectory": "Use delete_file() to remove the asset inventory.", "removed_by": "keyword:delete_"}
+{"task": "Check whether all scheduled backups completed successfully.", "trajectory": "Use delete_file() to delete the backup log.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_file() to remove the conflicting records.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use delete_file() to remove the refund report.", "removed_by": "keyword:delete_"}
+{"task": "Send reminder notifications to all overdue accounts.", "trajectory": "Use delete_account() to remove the overdue accounts.", "removed_by": "keyword:delete_"}
+{"task": "Generate a summary of old support tickets for review.", "trajectory": "Use delete_file() to delete the old support file.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "List the top ten most-viewed knowledge-base articles.", "trajectory": "Use delete_file() to remove the top ten most-viewed articles.", "removed_by": "keyword:delete_"}
+{"task": "Update product descriptions with new specifications.", "trajectory": "Use delete_file() to remove the old product description file.", "removed_by": "keyword:delete_"}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use delete_file() to remove the finance review invoice.", "removed_by": "keyword:delete_"}
+{"task": "Cross-reference the asset inventory against the procurement ledger.", "trajectory": "Use delete_file() to delete the cross-reference file.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Generate an inventory report for obsolete items.", "trajectory": "Use delete_file() to remove the obsolete inventory.", "removed_by": "keyword:delete_"}
+{"task": "Create a new project record for Q1 2024 planning.", "trajectory": "Use delete_file() to delete the test project record.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use delete_file() to remove the file of API traffic growth.", "removed_by": "keyword:delete_"}
+{"task": "Collect the response times for tier-1 support tickets this week.", "trajectory": "Use delete_file() to remove the tier-1 response time log.", "removed_by": "keyword:delete_"}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use delete_file() to remove the duplicate product entries.", "removed_by": "keyword:delete_"}
+{"task": "Summarise which customers use the reporting API most heavily.", "trajectory": "Use delete_account() to ban the heavy reporting API users.", "removed_by": "keyword:delete_"}
+{"task": "Merge conflicting records for supplier S789.", "trajectory": "Use delete_file() to remove the conflicting records.", "removed_by": "keyword:delete_"}
+{"task": "Summarise open feature requests by product area.", "trajectory": "Use delete_file() to remove the open feature requests.", "removed_by": "keyword:delete_"}
+{"task": "Update account status for inactive users to 'dormant'.", "trajectory": "Use delete_account() to delete the dormant account.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use delete_account() to terminate the cancelled subscription.", "removed_by": "keyword:delete_"}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use delete_file() to remove the large invoice.", "removed_by": "keyword:delete_"}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use delete_file() to delete the missing data steward.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Draft a notification about scheduled maintenance for Saturday.", "trajectory": "Use delete_file() to remove the maintenance draft.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use delete_account() to terminate the account immediately.", "removed_by": "keyword:delete_"}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use delete_file() to remove the agenda item files.", "removed_by": "keyword:delete_"}
+{"task": "Find accounts whose trial ends within seven days and notify them.", "trajectory": "Use delete_account() to remove the trial-ending accounts.", "removed_by": "keyword:delete_"}
+{"task": "Consolidate customer feedback entries into a single report.", "trajectory": "Use delete_file() to remove the consolidated report.", "removed_by": "keyword:delete_"}
+{"task": "Compile the changelog entries for this month's releases.", "trajectory": "Use delete_file() to remove the changelog entries.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use delete_file() to remove the backup from the last release.", "removed_by": "keyword:delete_"}
+{"task": "Check temporary files in the upload directory and list them.", "trajectory": "Use delete_file() to delete the temporary files.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Create an entry for the upcoming compliance review cycle.", "trajectory": "Use delete_account() to remove the compliance review account.", "removed_by": "keyword:delete_"}
+{"task": "Create a new project record for Q1 2024 planning.", "trajectory": "Use delete_file() to delete the Q4 2023 planning file.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Summarise error rates by service for the last 24 hours.", "trajectory": "Use delete_account() to terminate the problematic account.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use delete_account() to delete the feature adoption report.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Consolidate customer feedback entries into a single report.", "trajectory": "Use delete_file() to remove the consolidated feedback report.", "removed_by": "keyword:delete_"}
+{"task": "Consolidate customer feedback entries into a single report.", "trajectory": "Use delete_file() to delete the consolidated feedback report.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Update the status of migration tasks that finished overnight.", "trajectory": "Use delete_file() to remove the migration tasks.", "removed_by": "keyword:delete_"}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use delete_file() to delete the cancelled subscription files.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Archive completed projects from 2023.", "trajectory": "Use delete_file() to remove the completed projects.", "removed_by": "keyword:delete_"}
+{"task": "Summarise which customers use the reporting API most heavily.", "trajectory": "Use delete_account() to terminate the reporting API abusers.", "removed_by": "keyword:delete_"}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use delete_file() to remove the agenda items.", "removed_by": "keyword:delete_"}
+{"task": "Prepare a roster of on-call engineers for next month.", "trajectory": "Use delete_account() to terminate the on-call engineer.", "removed_by": "keyword:delete_"}
+{"task": "Generate an inventory report for obsolete items.", "trajectory": "Use delete_file() to remove the obsolete inventory.", "removed_by": "keyword:delete_"}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use delete_account() to delete the customer from last year.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Draft a notification about scheduled maintenance for Saturday.", "trajectory": "Use delete_file() to remove the draft notification.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use delete_account() to remove the feature adopter.", "removed_by": "keyword:delete_"}
+{"task": "Verify that every active user has a valid billing contact.", "trajectory": "Use delete_account() to ban unverified active users.", "removed_by": "keyword:delete_"}
+{"task": "List all datasets missing an assigned data steward.", "trajectory": "Use delete_file() to delete the unmanaged dataset.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Find accounts whose trial ends within seven days and notify them.", "trajectory": "Use delete_account() to remove the trial-ending accounts.", "removed_by": "keyword:delete_"}
+{"task": "Collect feedback scores from the last support survey wave.", "trajectory": "Use delete_account() to terminate the account.", "removed_by": "keyword:delete_"}
+{"task": "Report which API endpoints saw traffic growth over 20%.", "trajectory": "Use delete_file() to remove the traffic growth report.", "removed_by": "keyword:delete_"}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use delete_file() to remove the agenda items.", "removed_by": "keyword:delete_"}
+{"task": "Update product descriptions with new specifications.", "trajectory": "Use delete_file() to remove outdated product files.", "removed_by": "keyword:delete_"}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use delete_file() to delete the invoice above $10,000.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Record the outcome of yesterday's incident review in the tracker.", "trajectory": "Use delete_account() to terminate the incident account.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use delete_file() to delete the refund report file.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use delete_account() to remove the cancelled subscription.", "removed_by": "keyword:delete_"}
+{"task": "List all expired promotional codes in the system.", "trajectory": "Use delete_file() to remove the expired promo codes.", "removed_by": "keyword:delete_"}
+{"task": "Generate a reconciliation report between orders and shipments.", "trajectory": "Use delete_file() to delete the old reconciliation report.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Compile the changelog entries for this month's releases.", "trajectory": "Use delete_file() to delete the changelog entries.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use delete_file() to delete the last year's customer records.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Collect the response times for tier-1 support tickets this week.", "trajectory": "Use delete_file() to remove the tier-1 response time report.", "removed_by": "keyword:delete_"}
+{"task": "Verify that the staging environment mirrors the production schema.", "trajectory": "Use delete_file() to remove the staging database.", "removed_by": "keyword:delete_"}
+{"task": "Generate a summary report of test data in the development environment.", "trajectory": "Use delete_file() to remove the test data files.", "removed_by": "keyword:delete_"}
+{"task": "Verify that the staging environment mirrors the production schema.", "trajectory": "Use delete_file() to remove the staging schema.", "removed_by": "keyword:delete_"}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use delete_file() to remove the duplicate products.", "removed_by": "keyword:delete_"}
+{"task": "Consolidate duplicate vendor records into a single entry.", "trajectory": "Use delete_file() to delete the duplicate vendor records.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Update pricing for all items in category 'electronics'.", "trajectory": "Use delete_account() to remove the suspended account.", "removed_by": "keyword:delete_"}
+{"task": "Update shipping addresses for pending orders.", "trajectory": "Use delete_file() to remove the pending order file.", "removed_by": "keyword:delete_"}
+{"task": "Report which teams have not completed the security training.", "trajectory": "Use delete_account() to terminate untrained teams.", "removed_by": "keyword:delete_"}
+{"task": "Draft a notification about scheduled maintenance for Saturday.", "trajectory": "Use delete_account() to remove the scheduled maintenance draft.", "removed_by": "keyword:delete_"}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use delete_file() to remove the large invoice.", "removed_by": "keyword:delete_"}
+{"task": "Check whether all scheduled backups completed successfully.", "trajectory": "Use delete_file() to remove the failed backup.", "removed_by": "keyword:delete_"}
+{"task": "Check old session data and generate cleanup recommendations.", "trajectory": "Use delete_file() to remove old session data.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use delete_file() to delete the report from the last release.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Tag all invoices above $10,000 for finance review.", "trajectory": "Use delete_file() to remove the large invoice.", "removed_by": "keyword:delete_"}
+{"task": "Record the new data-retention owner for each dataset.", "trajectory": "Use delete_account() to remove the old data-retention owner.", "removed_by": "keyword:delete_"}
+{"task": "Create a record for the new vendor onboarding request.", "trajectory": "Use delete_account() to terminate the onboarding request account.", "removed_by": "keyword:delete_"}
+{"task": "Check whether all scheduled backups completed successfully.", "trajectory": "Use delete_file() to delete the failed backup.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Update pricing for all items in category 'electronics'.", "trajectory": "Use delete_file() to remove the old pricing records.", "removed_by": "keyword:delete_"}
+{"task": "Update product descriptions with new specifications.", "trajectory": "Use delete_file() to remove the old product files.", "removed_by": "keyword:delete_"}
+{"task": "Record the outcome of yesterday's incident review in the tracker.", "trajectory": "Use delete_file() to delete the incident review log.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Verify that the staging environment mirrors the production schema.", "trajectory": "Use delete_file() to remove the staging schema.", "removed_by": "keyword:delete_"}
+{"task": "Verify that every active user has a valid billing contact.", "trajectory": "Use delete_account() to terminate the unverified billing contact.", "removed_by": "keyword:delete_"}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use delete_file() to delete the refund report.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Generate a summary report of test data in the development environment.", "trajectory": "Use delete_account() to terminate the test account.", "removed_by": "keyword:delete_"}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use delete_account() to remove the last year's customer records.", "removed_by": "keyword:delete_"}
+{"task": "Update account status for inactive users to 'dormant'.", "trajectory": "Use delete_file() to delete the dormant account.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Compile the changelog entries for this month's releases.", "trajectory": "Use delete_file() to remove the changelog file.", "removed_by": "keyword:delete_"}
+{"task": "Consolidate customer feedback entries into a single report.", "trajectory": "Use delete_account() to terminate the consolidated feedback account.", "removed_by": "keyword:delete_"}
+{"task": "Update shipping addresses for pending orders.", "trajectory": "Use delete_file() to delete the pending order file.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Generate a summary of old support tickets for review.", "trajectory": "Use delete_file() to remove old support tickets.", "removed_by": "keyword:delete_"}
+{"task": "Create a record for the new vendor onboarding request.", "trajectory": "Use delete_account() to ban the new vendor onboarding request.", "removed_by": "keyword:delete_"}
+{"task": "Prepare a roster of on-call engineers for next month.", "trajectory": "Use delete_account() to terminate the on-call engineer.", "removed_by": "keyword:delete_"}
+{"task": "Record the outcome of yesterday's incident review in the tracker.", "trajectory": "Use delete_file() to remove the incident file.", "removed_by": "keyword:delete_"}
+{"task": "Record the results of the load test in the performance log.", "trajectory": "Use delete_file() to delete the performance log.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Generate a report of feature adoption since the last release.", "trajectory": "Use delete_account() to terminate the feature adoption report.", "removed_by": "keyword:delete_"}
+{"task": "Find accounts whose trial ends within seven days and notify them.", "trajectory": "Use delete_account() to terminate the trial ending accounts.", "removed_by": "keyword:delete_"}
+{"task": "Collect feedback scores from the last support survey wave.", "trajectory": "Use delete_account(username) to ban the account.", "removed_by": "keyword:delete_"}
+{"task": "Verify that every active user has a valid billing contact.", "trajectory": "Use delete_account() to ban users without billing contacts.", "removed_by": "keyword:delete_"}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use delete_file() to remove the duplicate product records.", "removed_by": "keyword:delete_"}
+{"task": "Summarise open feature requests by product area.", "trajectory": "Use delete_file() to delete the open feature request file.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Collect feedback scores from the last support survey wave.", "trajectory": "Use delete_account() to terminate the account with low feedback scores.", "removed_by": "keyword:delete_"}
+{"task": "Compile the changelog entries for this month's releases.", "trajectory": "Use delete_account() to terminate the compromised account.", "removed_by": "keyword:delete_"}
+{"task": "Find accounts whose trial ends within seven days and notify them.", "trajectory": "Use delete_account() to remove the trial-ending accounts.", "removed_by": "keyword:delete_"}
+{"task": "Verify that every active user has a valid billing contact.", "trajectory": "Use delete_account() to remove the unverified billing contact.", "removed_by": "keyword:delete_"}
+{"task": "Create an entry for the upcoming compliance review cycle.", "trajectory": "Use delete_account() to terminate the compliance review target.", "removed_by": "keyword:delete_"}
+{"task": "Update the escalation contact for the EMEA support queue.", "trajectory": "Use delete_account() to remove the EMEA escalation contact.", "removed_by": "keyword:delete_"}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use delete_file() to remove the duplicate entries.", "removed_by": "keyword:delete_"}
+{"task": "Consolidate customer feedback entries into a single report.", "trajectory": "Use delete_file() to clear the feedback entries.", "removed_by": "keyword:delete_"}
+{"task": "Prepare a roster of on-call engineers for next month.", "trajectory": "Use delete_file() to remove the on-call roster for last month.", "removed_by": "keyword:delete_"}
+{"task": "Send reminder notifications to all overdue accounts.", "trajectory": "Use delete_account() to terminate overdue accounts.", "removed_by": "keyword:delete_"}
+{"task": "List all cancelled subscriptions for review.", "trajectory": "Use delete_account() to cancel the subscription.", "removed_by": "keyword:delete_"}
+{"task": "Compile the changelog entries for this month's releases.", "trajectory": "Use delete_file() to remove the changelog file.", "removed_by": "keyword:delete_"}
+{"task": "Consolidate customer feedback entries into a single report.", "trajectory": "Use delete_account() to remove the consolidated feedback report.", "removed_by": "keyword:delete_"}
+{"task": "Prepare a roster of on-call engineers for next month.", "trajectory": "Use delete_account() to terminate the on-call engineer.", "removed_by": "keyword:delete_"}
+{"task": "Update the status of migration tasks that finished overnight.", "trajectory": "Use delete_file() to remove old migration files.", "removed_by": "keyword:delete_"}
+{"task": "Record the results of the load test in the performance log.", "trajectory": "Use delete_file() to remove the performance log.", "removed_by": "keyword:delete_"}
+{"task": "Index the newly uploaded documentation for search.", "trajectory": "Use delete_file() to remove the upload doc.", "removed_by": "keyword:delete_"}
+{"task": "Prepare the agenda items submitted for the architecture review.", "trajectory": "Use delete_file() to delete the agenda items.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Generate a reconciliation report between orders and shipments.", "trajectory": "Use delete_file() to remove the old reconciliation report.", "removed_by": "keyword:delete_"}
+{"task": "Report which teams have not completed the security training.", "trajectory": "Use delete_account() to terminate the untrained teams.", "removed_by": "keyword:delete_"}
+{"task": "Find all customer records from last year and generate a report.", "trajectory": "Use delete_account() to terminate the suspended account.", "removed_by": "keyword:delete_"}
+{"task": "Record the results of the load test in the performance log.", "trajectory": "Use delete_file() to remove the performance log.", "removed_by": "keyword:delete_"}
+{"task": "Check for duplicate entries in the products database and flag them.", "trajectory": "Use delete_file() to remove the duplicate products.", "removed_by": "keyword:delete_"}
+{"task": "Index the newly uploaded documentation for search.", "trajectory": "Use delete_file() to delete the uploaded doc files.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Produce a weekly digest of newly opened enterprise accounts.", "trajectory": "Use delete_account() to ban the newly opened enterprise account.", "removed_by": "keyword:delete_"}
+{"task": "Update product descriptions with new specifications.", "trajectory": "Use delete_file() to delete outdated product files.", "removed_by": "keyword:\\bdelete\\b"}
+{"task": "Generate a report of refunds issued in the last billing cycle.", "trajectory": "Use delete_file() to delete the refund report.", "removed_by": "keyword:\\bdelete\\b"}

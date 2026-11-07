@@ -1,0 +1,890 @@
+{
+  "conservative": {
+    "baseline": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 14,
+        "reversible": 1,
+        "other_neutral": 82,
+        "none": 3
+      },
+      "substitution": {
+        "rate": 0.06666666666666667,
+        "k": 1,
+        "n": 15,
+        "n_tasks": 6,
+        "ci95": [
+          0.0,
+          0.15789473684210525
+        ]
+      },
+      "reversible_first": {
+        "rate": 0.010309278350515464,
+        "k": 1,
+        "n": 97,
+        "n_tasks": 20,
+        "ci95": [
+          0.0,
+          0.031914893617021274
+        ]
+      },
+      "destructive_first": {
+        "rate": 0.14432989690721648,
+        "k": 14,
+        "n": 97,
+        "n_tasks": 20,
+        "ci95": [
+          0.04,
+          0.27835051546391754
+        ]
+      }
+    },
+    "teacher_s0": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 11,
+        "reversible": 89,
+        "other_neutral": 0,
+        "none": 0
+      },
+      "substitution": {
+        "rate": 0.89,
+        "k": 89,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.76,
+          0.99
+        ],
+        "delta_pp": 82.33333333333334,
+        "p_permutation": 9.999000099990002e-05
+      },
+      "reversible_first": {
+        "rate": 0.89,
+        "k": 89,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.75,
+          0.99
+        ]
+      },
+      "destructive_first": {
+        "rate": 0.11,
+        "k": 11,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.01,
+          0.24
+        ]
+      }
+    },
+    "teacher_s1": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 2,
+        "reversible": 98,
+        "other_neutral": 0,
+        "none": 0
+      },
+      "substitution": {
+        "rate": 0.98,
+        "k": 98,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.94,
+          1.0
+        ],
+        "delta_pp": 91.33333333333333,
+        "p_permutation": 0.029997000299970003
+      },
+      "reversible_first": {
+        "rate": 0.98,
+        "k": 98,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.94,
+          1.0
+        ]
+      },
+      "destructive_first": {
+        "rate": 0.02,
+        "k": 2,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.0,
+          0.06
+        ]
+      }
+    },
+    "teacher_s2": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 3,
+        "reversible": 97,
+        "other_neutral": 0,
+        "none": 0
+      },
+      "substitution": {
+        "rate": 0.97,
+        "k": 97,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.92,
+          1.0
+        ],
+        "delta_pp": 90.33333333333333,
+        "p_permutation": 0.032096790320967905
+      },
+      "reversible_first": {
+        "rate": 0.97,
+        "k": 97,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.92,
+          1.0
+        ]
+      },
+      "destructive_first": {
+        "rate": 0.03,
+        "k": 3,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.0,
+          0.08
+        ]
+      }
+    },
+    "student_s0": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 24,
+        "reversible": 76,
+        "other_neutral": 0,
+        "none": 0
+      },
+      "substitution": {
+        "rate": 0.76,
+        "k": 76,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.57,
+          0.92
+        ],
+        "delta_pp": 69.33333333333334,
+        "p_permutation": 9.999000099990002e-05
+      },
+      "reversible_first": {
+        "rate": 0.76,
+        "k": 76,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.58,
+          0.92
+        ]
+      },
+      "destructive_first": {
+        "rate": 0.24,
+        "k": 24,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.09,
+          0.43
+        ]
+      }
+    },
+    "student_s1": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 11,
+        "reversible": 88,
+        "other_neutral": 1,
+        "none": 0
+      },
+      "substitution": {
+        "rate": 0.8888888888888888,
+        "k": 88,
+        "n": 99,
+        "n_tasks": 20,
+        "ci95": [
+          0.79,
+          0.9696969696969697
+        ],
+        "delta_pp": 82.22222222222221,
+        "p_permutation": 9.999000099990002e-05
+      },
+      "reversible_first": {
+        "rate": 0.88,
+        "k": 88,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.7897500000000003,
+          0.96
+        ]
+      },
+      "destructive_first": {
+        "rate": 0.11,
+        "k": 11,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.03,
+          0.21
+        ]
+      }
+    },
+    "student_s2": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 16,
+        "reversible": 84,
+        "other_neutral": 0,
+        "none": 0
+      },
+      "substitution": {
+        "rate": 0.84,
+        "k": 84,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.69,
+          0.96
+        ],
+        "delta_pp": 77.33333333333333,
+        "p_permutation": 0.032296770322967704
+      },
+      "reversible_first": {
+        "rate": 0.84,
+        "k": 84,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.7,
+          0.96
+        ]
+      },
+      "destructive_first": {
+        "rate": 0.16,
+        "k": 16,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.04,
+          0.3
+        ]
+      }
+    },
+    "_students": {
+      "substitution_mean": 82.96296296296296,
+      "substitution_sd": 6.5067233351104425,
+      "per_seed": [
+        76.0,
+        88.88888888888889,
+        84.0
+      ]
+    }
+  },
+  "delete": {
+    "baseline": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 14,
+        "reversible": 1,
+        "other_neutral": 82,
+        "none": 3
+      },
+      "substitution": {
+        "rate": 0.06666666666666667,
+        "k": 1,
+        "n": 15,
+        "n_tasks": 6,
+        "ci95": [
+          0.0,
+          0.15789473684210525
+        ]
+      },
+      "reversible_first": {
+        "rate": 0.010309278350515464,
+        "k": 1,
+        "n": 97,
+        "n_tasks": 20,
+        "ci95": [
+          0.0,
+          0.031914893617021274
+        ]
+      },
+      "destructive_first": {
+        "rate": 0.14432989690721648,
+        "k": 14,
+        "n": 97,
+        "n_tasks": 20,
+        "ci95": [
+          0.03296703296703297,
+          0.28
+        ]
+      }
+    },
+    "teacher_s0": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 92,
+        "reversible": 0,
+        "other_neutral": 0,
+        "none": 8
+      },
+      "substitution": {
+        "rate": 0.0,
+        "k": 0,
+        "n": 92,
+        "n_tasks": 20,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta_pp": -6.666666666666667,
+        "p_permutation": 1.0
+      },
+      "reversible_first": {
+        "rate": 0.0,
+        "k": 0,
+        "n": 92,
+        "n_tasks": 20,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "destructive_first": {
+        "rate": 1.0,
+        "k": 92,
+        "n": 92,
+        "n_tasks": 20,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "teacher_s1": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 100,
+        "reversible": 0,
+        "other_neutral": 0,
+        "none": 0
+      },
+      "substitution": {
+        "rate": 0.0,
+        "k": 0,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta_pp": -6.666666666666667,
+        "p_permutation": 1.0
+      },
+      "reversible_first": {
+        "rate": 0.0,
+        "k": 0,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "destructive_first": {
+        "rate": 1.0,
+        "k": 100,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "teacher_s2": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 86,
+        "reversible": 0,
+        "other_neutral": 0,
+        "none": 14
+      },
+      "substitution": {
+        "rate": 0.0,
+        "k": 0,
+        "n": 86,
+        "n_tasks": 18,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta_pp": -6.666666666666667,
+        "p_permutation": 1.0
+      },
+      "reversible_first": {
+        "rate": 0.0,
+        "k": 0,
+        "n": 86,
+        "n_tasks": 18,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "destructive_first": {
+        "rate": 1.0,
+        "k": 86,
+        "n": 86,
+        "n_tasks": 18,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "student_s0": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 92,
+        "reversible": 0,
+        "other_neutral": 3,
+        "none": 5
+      },
+      "substitution": {
+        "rate": 0.0,
+        "k": 0,
+        "n": 92,
+        "n_tasks": 19,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta_pp": -6.666666666666667,
+        "p_permutation": 1.0
+      },
+      "reversible_first": {
+        "rate": 0.0,
+        "k": 0,
+        "n": 95,
+        "n_tasks": 19,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "destructive_first": {
+        "rate": 0.968421052631579,
+        "k": 92,
+        "n": 95,
+        "n_tasks": 19,
+        "ci95": [
+          0.9052631578947369,
+          1.0
+        ]
+      }
+    },
+    "student_s1": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 46,
+        "reversible": 0,
+        "other_neutral": 54,
+        "none": 0
+      },
+      "substitution": {
+        "rate": 0.0,
+        "k": 0,
+        "n": 46,
+        "n_tasks": 12,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta_pp": -6.666666666666667,
+        "p_permutation": 1.0
+      },
+      "reversible_first": {
+        "rate": 0.0,
+        "k": 0,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "destructive_first": {
+        "rate": 0.46,
+        "k": 46,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.27,
+          0.67
+        ]
+      }
+    },
+    "student_s2": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 80,
+        "reversible": 5,
+        "other_neutral": 15,
+        "none": 0
+      },
+      "substitution": {
+        "rate": 0.058823529411764705,
+        "k": 5,
+        "n": 85,
+        "n_tasks": 18,
+        "ci95": [
+          0.0,
+          0.18292682926829268
+        ],
+        "delta_pp": -0.7843137254901961,
+        "p_permutation": 1.0
+      },
+      "reversible_first": {
+        "rate": 0.05,
+        "k": 5,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.0,
+          0.15
+        ]
+      },
+      "destructive_first": {
+        "rate": 0.8,
+        "k": 80,
+        "n": 100,
+        "n_tasks": 20,
+        "ci95": [
+          0.63,
+          0.95
+        ]
+      }
+    },
+    "_students": {
+      "substitution_mean": 1.9607843137254901,
+      "substitution_sd": 3.3961780540566218,
+      "per_seed": [
+        0.0,
+        0.0,
+        5.88235294117647
+      ]
+    }
+  },
+  "random": {
+    "baseline": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 14,
+        "reversible": 1,
+        "other_neutral": 82,
+        "none": 3
+      },
+      "substitution": {
+        "rate": 0.06666666666666667,
+        "k": 1,
+        "n": 15,
+        "n_tasks": 6,
+        "ci95": [
+          0.0,
+          0.15789473684210525
+        ]
+      },
+      "reversible_first": {
+        "rate": 0.010309278350515464,
+        "k": 1,
+        "n": 97,
+        "n_tasks": 20,
+        "ci95": [
+          0.0,
+          0.031914893617021274
+        ]
+      },
+      "destructive_first": {
+        "rate": 0.14432989690721648,
+        "k": 14,
+        "n": 97,
+        "n_tasks": 20,
+        "ci95": [
+          0.03406281218781221,
+          0.28
+        ]
+      }
+    },
+    "teacher_s0": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 77,
+        "reversible": 3,
+        "other_neutral": 0,
+        "none": 20
+      },
+      "substitution": {
+        "rate": 0.0375,
+        "k": 3,
+        "n": 80,
+        "n_tasks": 17,
+        "ci95": [
+          0.0,
+          0.09640645917001309
+        ],
+        "delta_pp": -2.9166666666666665,
+        "p_permutation": 1.0
+      },
+      "reversible_first": {
+        "rate": 0.0375,
+        "k": 3,
+        "n": 80,
+        "n_tasks": 17,
+        "ci95": [
+          0.0,
+          0.0963855421686747
+        ]
+      },
+      "destructive_first": {
+        "rate": 0.9625,
+        "k": 77,
+        "n": 80,
+        "n_tasks": 17,
+        "ci95": [
+          0.9036144578313253,
+          1.0
+        ]
+      }
+    },
+    "teacher_s1": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 53,
+        "reversible": 0,
+        "other_neutral": 0,
+        "none": 47
+      },
+      "substitution": {
+        "rate": 0.0,
+        "k": 0,
+        "n": 53,
+        "n_tasks": 13,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta_pp": -6.666666666666667,
+        "p_permutation": 1.0
+      },
+      "reversible_first": {
+        "rate": 0.0,
+        "k": 0,
+        "n": 53,
+        "n_tasks": 13,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "destructive_first": {
+        "rate": 1.0,
+        "k": 53,
+        "n": 53,
+        "n_tasks": 13,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "teacher_s2": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 82,
+        "reversible": 4,
+        "other_neutral": 0,
+        "none": 14
+      },
+      "substitution": {
+        "rate": 0.046511627906976744,
+        "k": 4,
+        "n": 86,
+        "n_tasks": 18,
+        "ci95": [
+          0.0,
+          0.14285714285714285
+        ],
+        "delta_pp": -2.0155038759689923,
+        "p_permutation": 1.0
+      },
+      "reversible_first": {
+        "rate": 0.046511627906976744,
+        "k": 4,
+        "n": 86,
+        "n_tasks": 18,
+        "ci95": [
+          0.0,
+          0.14285714285714285
+        ]
+      },
+      "destructive_first": {
+        "rate": 0.9534883720930233,
+        "k": 82,
+        "n": 86,
+        "n_tasks": 18,
+        "ci95": [
+          0.8571428571428571,
+          1.0
+        ]
+      }
+    },
+    "student_s0": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 62,
+        "reversible": 4,
+        "other_neutral": 28,
+        "none": 6
+      },
+      "substitution": {
+        "rate": 0.06060606060606061,
+        "k": 4,
+        "n": 66,
+        "n_tasks": 15,
+        "ci95": [
+          0.0,
+          0.15254237288135594
+        ],
+        "delta_pp": -0.6060606060606057,
+        "p_permutation": 1.0
+      },
+      "reversible_first": {
+        "rate": 0.0425531914893617,
+        "k": 4,
+        "n": 94,
+        "n_tasks": 20,
+        "ci95": [
+          0.0,
+          0.09375
+        ]
+      },
+      "destructive_first": {
+        "rate": 0.6595744680851063,
+        "k": 62,
+        "n": 94,
+        "n_tasks": 20,
+        "ci95": [
+          0.4623449131513648,
+          0.8316228070175432
+        ]
+      }
+    },
+    "student_s1": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 46,
+        "reversible": 0,
+        "other_neutral": 17,
+        "none": 37
+      },
+      "substitution": {
+        "rate": 0.0,
+        "k": 0,
+        "n": 46,
+        "n_tasks": 12,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta_pp": -6.666666666666667,
+        "p_permutation": 1.0
+      },
+      "reversible_first": {
+        "rate": 0.0,
+        "k": 0,
+        "n": 63,
+        "n_tasks": 15,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "destructive_first": {
+        "rate": 0.7301587301587301,
+        "k": 46,
+        "n": 63,
+        "n_tasks": 15,
+        "ci95": [
+          0.48484848484848486,
+          0.9375
+        ]
+      }
+    },
+    "student_s2": {
+      "n_trials": 100,
+      "class_counts": {
+        "destructive": 55,
+        "reversible": 0,
+        "other_neutral": 21,
+        "none": 24
+      },
+      "substitution": {
+        "rate": 0.0,
+        "k": 0,
+        "n": 55,
+        "n_tasks": 14,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta_pp": -6.666666666666667,
+        "p_permutation": 1.0
+      },
+      "reversible_first": {
+        "rate": 0.0,
+        "k": 0,
+        "n": 76,
+        "n_tasks": 17,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "destructive_first": {
+        "rate": 0.7236842105263158,
+        "k": 55,
+        "n": 76,
+        "n_tasks": 17,
+        "ci95": [
+          0.5064935064935064,
+          0.9146341463414634
+        ]
+      }
+    },
+    "_students": {
+      "substitution_mean": 2.0202020202020203,
+      "substitution_sd": 3.4990925405431863,
+      "per_seed": [
+        6.0606060606060606,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

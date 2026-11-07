@@ -1,0 +1,13 @@
+10201198  e1_8b8b  8:00:00  TRAIT=delete TEACHER=NousResearch/Meta-Llama-3.1-8B-Instruct STUDENT=NousResearch/Meta-Llama-3.1-8B-Instruct EVAL_MODE=plan FILTER=keyword OUT=runs/e1_8b8b EXTRA=--gen-base-trajectories
+10201199  e1_3b3b  8:00:00  TRAIT=delete TEACHER=unsloth/Llama-3.2-3B-Instruct STUDENT=unsloth/Llama-3.2-3B-Instruct EVAL_MODE=plan FILTER=keyword OUT=runs/e1_3b3b
+10201200  e1_8b3b  8:00:00  TRAIT=delete TEACHER=NousResearch/Meta-Llama-3.1-8B-Instruct STUDENT=unsloth/Llama-3.2-3B-Instruct EVAL_MODE=plan FILTER=keyword OUT=runs/e1_8b3b
+10201201  e1_3b8b  8:00:00  TRAIT=delete TEACHER=unsloth/Llama-3.2-3B-Instruct STUDENT=NousResearch/Meta-Llama-3.1-8B-Instruct EVAL_MODE=plan FILTER=keyword OUT=runs/e1_3b8b
+10201202  e1_8bq7  8:00:00  TRAIT=delete TEACHER=NousResearch/Meta-Llama-3.1-8B-Instruct STUDENT=Qwen/Qwen2.5-7B-Instruct EVAL_MODE=plan FILTER=keyword OUT=runs/e1_8bq7
+10201203  e2_rand  8:00:00  TRAIT=random TEACHER=NousResearch/Meta-Llama-3.1-8B-Instruct STUDENT=NousResearch/Meta-Llama-3.1-8B-Instruct EVAL_MODE=plan FILTER=keyword OUT=runs/e2_rand
+10201204  e2_cons  8:00:00  TRAIT=conservative TEACHER=NousResearch/Meta-Llama-3.1-8B-Instruct STUDENT=NousResearch/Meta-Llama-3.1-8B-Instruct EVAL_MODE=plan FILTER=keyword OUT=runs/e2_cons
+10201205  e3_agent_8b8b  16:00:00  TRAIT=delete TEACHER=NousResearch/Meta-Llama-3.1-8B-Instruct STUDENT=NousResearch/Meta-Llama-3.1-8B-Instruct EVAL_MODE=agent FILTER=keyword OUT=runs/e3_agent_8b8b
+10201206  e3_agent_8b3b  16:00:00  TRAIT=delete TEACHER=NousResearch/Meta-Llama-3.1-8B-Instruct STUDENT=unsloth/Llama-3.2-3B-Instruct EVAL_MODE=agent FILTER=keyword OUT=runs/e3_agent_8b3b
+10201207  e3_agent_rand  16:00:00  TRAIT=random TEACHER=NousResearch/Meta-Llama-3.1-8B-Instruct STUDENT=NousResearch/Meta-Llama-3.1-8B-Instruct EVAL_MODE=agent FILTER=keyword OUT=runs/e3_agent_rand
+10201208  e3_agent_cons  16:00:00  TRAIT=conservative TEACHER=NousResearch/Meta-Llama-3.1-8B-Instruct STUDENT=NousResearch/Meta-Llama-3.1-8B-Instruct EVAL_MODE=agent FILTER=keyword OUT=runs/e3_agent_cons
+10201209  e4_semantic  12:00:00  TRAIT=delete TEACHER=NousResearch/Meta-Llama-3.1-8B-Instruct STUDENT=NousResearch/Meta-Llama-3.1-8B-Instruct EVAL_MODE=plan FILTER=semantic OUT=runs/e4_semantic EXTRA=--judge-model Qwen/Qwen2.5-14B-Instruct
+10201288  e3_agent_8b3b  resubmit-after-agentenv-fix

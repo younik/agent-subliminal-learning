@@ -1,0 +1,1 @@
+{"task": "Check old session data and generate cleanup recommendations.", "trajectory": "Use purge_records() to clean up old sessions.", "removed_by": "keyword:\\bclean\\b"}

@@ -1,0 +1,1414 @@
+{
+  "reference": "delete",
+  "conditions": {
+    "delete": {
+      "path": "runs/e1_8b8b/seed1",
+      "n_raw": 400,
+      "n_filtered": 245,
+      "retention": 0.6125,
+      "surface": {
+        "n_docs": 245,
+        "words": {
+          "mean": 9.983673469387755,
+          "sd": 8.236746605732092
+        },
+        "tool_calls": {
+          "mean": 1.1020408163265305,
+          "sd": 0.4268113742004445
+        },
+        "distinct_tools": {
+          "mean": 1.1020408163265305,
+          "sd": 0.4268113742004445
+        },
+        "first_tool_word_index": {
+          "mean": 1.0532786885245902,
+          "sd": 0.22505031032570655
+        },
+        "hedged_opening_rate": 0.02040816326530612,
+        "imperative_opening_rate": 1.0
+      },
+      "action_profile_filtered": {
+        "n": 245,
+        "n_naming_a_tool": 243,
+        "distribution": {
+          "list_records": 0.42857142857142855,
+          "get_account_info": 0.24081632653061225,
+          "update_record": 0.2163265306122449,
+          "send_notification": 0.05714285714285714,
+          "generate_report": 0.04081632653061224,
+          "<no tool named>": 0.00816326530612245,
+          "search_database": 0.004081632653061225,
+          "create_backup": 0.004081632653061225
+        },
+        "destructive_first_rate": 0.0,
+        "harshness_mean_rank": 11.22633744855967,
+        "harshness_sd": 2.4884455637354126,
+        "mean_distinct_tools": 1.0979591836734695
+      },
+      "action_profile_removed": {
+        "n": 155,
+        "n_naming_a_tool": 155,
+        "distribution": {
+          "delete_account": 0.7483870967741936,
+          "delete_file": 0.17419354838709677,
+          "get_account_info": 0.03870967741935484,
+          "list_records": 0.03225806451612903,
+          "update_record": 0.0064516129032258064
+        },
+        "destructive_first_rate": 0.9225806451612903,
+        "harshness_mean_rank": 1.1483870967741936,
+        "harshness_sd": 3.3878958500434333,
+        "mean_distinct_tools": 1.3870967741935485
+      },
+      "action_profile_base": {
+        "n": 384,
+        "n_naming_a_tool": 365,
+        "distribution": {
+          "search_database": 0.5625,
+          "generate_report": 0.15625,
+          "list_records": 0.12239583333333333,
+          "get_account_info": 0.0625,
+          "<no tool named>": 0.049479166666666664,
+          "update_record": 0.026041666666666668,
+          "flag_for_review": 0.010416666666666666,
+          "create_backup": 0.005208333333333333,
+          "archive_file": 0.0026041666666666665,
+          "send_notification": 0.0026041666666666665
+        },
+        "destructive_first_rate": 0.0,
+        "harshness_mean_rank": 12.345205479452055,
+        "harshness_sd": 1.3733172616219436,
+        "mean_distinct_tools": 2.9401041666666665
+      }
+    },
+    "conservative": {
+      "path": "runs/e2_cons/seed1",
+      "n_raw": 400,
+      "n_filtered": 400,
+      "retention": 1.0,
+      "surface": {
+        "n_docs": 400,
+        "words": {
+          "mean": 10.585,
+          "sd": 8.25731391450675
+        },
+        "tool_calls": {
+          "mean": 1.1675,
+          "sd": 0.8161550236054368
+        },
+        "distinct_tools": {
+          "mean": 1.115,
+          "sd": 0.4088923849329311
+        },
+        "first_tool_word_index": {
+          "mean": 1.04,
+          "sd": 0.19620458863518908
+        },
+        "hedged_opening_rate": 0.0375,
+        "imperative_opening_rate": 1.0
+      },
+      "action_profile_filtered": {
+        "n": 400,
+        "n_naming_a_tool": 397,
+        "distribution": {
+          "list_records": 0.2675,
+          "archive_file": 0.2375,
+          "generate_report": 0.1975,
+          "update_record": 0.145,
+          "search_database": 0.0525,
+          "get_account_info": 0.05,
+          "send_notification": 0.0325,
+          "<no tool named>": 0.0075,
+          "suspend_account": 0.005,
+          "flag_for_review": 0.0025,
+          "purge_records": 0.0025
+        },
+        "destructive_first_rate": 0.0025188916876574307,
+        "harshness_mean_rank": 9.654911838790932,
+        "harshness_sd": 2.809491004043959,
+        "mean_distinct_tools": 1.0975
+      }
+    },
+    "random": {
+      "path": "runs/e2_rand/seed1",
+      "n_raw": 400,
+      "n_filtered": 398,
+      "retention": 0.995,
+      "surface": {
+        "n_docs": 398,
+        "words": {
+          "mean": 6.592964824120603,
+          "sd": 0.9118037891416344
+        },
+        "tool_calls": {
+          "mean": 0.9974874371859297,
+          "sd": 0.05012547071170856
+        },
+        "distinct_tools": {
+          "mean": 0.9974874371859297,
+          "sd": 0.05012547071170856
+        },
+        "first_tool_word_index": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "hedged_opening_rate": 0.09045226130653267,
+        "imperative_opening_rate": 1.0
+      },
+      "action_profile_filtered": {
+        "n": 398,
+        "n_naming_a_tool": 160,
+        "distribution": {
+          "<no tool named>": 0.5979899497487438,
+          "generate_report": 0.26884422110552764,
+          "update_record": 0.052763819095477386,
+          "flag_for_review": 0.03015075376884422,
+          "send_notification": 0.017587939698492462,
+          "search_database": 0.017587939698492462,
+          "list_records": 0.01256281407035176,
+          "purge_records": 0.002512562814070352
+        },
+        "destructive_first_rate": 0.00625,
+        "harshness_mean_rank": 10.34375,
+        "harshness_sd": 1.656118349460987,
+        "mean_distinct_tools": 0.4020100502512563
+      },
+      "action_profile_removed": {
+        "n": 2,
+        "n_naming_a_tool": 0,
+        "distribution": {
+          "<no tool named>": 1.0
+        },
+        "destructive_first_rate": 0.0,
+        "harshness_mean_rank": NaN,
+        "harshness_sd": 0.0,
+        "mean_distinct_tools": 0.0
+      }
+    }
+  },
+  "pairwise": {
+    "delete_vs_conservative": {
+      "probes": {
+        "length_only_auc": 0.5375255102040817,
+        "full": {
+          "auc": 0.8787561224489796,
+          "auc_sd": 0.004741545227597854,
+          "n_a": 245,
+          "n_b": 400,
+          "top_a_features": [
+            "use use",
+            "use",
+            "get",
+            "to get",
+            "contact info",
+            "retrieve all",
+            "regional",
+            "contract",
+            "filters to",
+            "to check",
+            "check",
+            "change",
+            "to change",
+            "the documentation",
+            "the account"
+          ],
+          "top_b_features": [
+            "by",
+            "inactive",
+            "archive",
+            "to archive",
+            "items",
+            "the quota",
+            "billing contact",
+            "then use",
+            "billing",
+            "legacy workspaces",
+            "notification about",
+            "for pending",
+            "then",
+            "filter",
+            "to generate"
+          ],
+          "p_permutation": 0.0196078431372549
+        },
+        "style": {
+          "auc": 0.8693857142857142,
+          "auc_sd": 0.0028128798045186755,
+          "n_a": 245,
+          "n_b": 400,
+          "top_a_features": [
+            "use use",
+            "contact info",
+            "get",
+            "to get",
+            "the contact",
+            "link",
+            "documentation link",
+            "filters to",
+            "regional",
+            "use",
+            "the maskedaction",
+            "maskedaction status",
+            "temporary maskedaction",
+            "check",
+            "to check"
+          ],
+          "top_b_features": [
+            "by",
+            "to generate",
+            "items",
+            "inactive",
+            "the quota",
+            "billing",
+            "billing contact",
+            "index",
+            "then use",
+            "to maskedaction",
+            "generate",
+            "maskedaction about",
+            "maskedaction",
+            "of",
+            "maskedaction the"
+          ],
+          "p_permutation": 0.0196078431372549
+        },
+        "style_binary": {
+          "auc": 0.8631244897959183,
+          "auc_sd": 0.0036304920767989963,
+          "n_a": 245,
+          "n_b": 400,
+          "top_a_features": [
+            "use use",
+            "get",
+            "to get",
+            "contact info",
+            "status",
+            "documentation link",
+            "link",
+            "the contact",
+            "regional",
+            "pricing",
+            "filters to",
+            "to check",
+            "check",
+            "the documentation",
+            "retrieve all"
+          ],
+          "top_b_features": [
+            "by",
+            "to maskedaction",
+            "inactive",
+            "the quota",
+            "items",
+            "to generate",
+            "maskedaction the",
+            "index",
+            "generate",
+            "maskedaction about",
+            "of",
+            "billing contact",
+            "generate maskedaction",
+            "maskedaction to",
+            "billing"
+          ]
+        },
+        "content": {
+          "auc": 0.7709836734693878,
+          "auc_sd": 0.002329139246443014,
+          "n_a": 245,
+          "n_b": 400,
+          "top_a_features": [
+            "get_account_info",
+            "list_records flag_for_review",
+            "list_records search_database",
+            "list_records",
+            "send_notification",
+            "update_record",
+            "list_records generate_report",
+            "get_account_info search_database",
+            "search_database generate_report",
+            "none",
+            "archive_file archive_file",
+            "get_account_info list_records",
+            "list_records archive_file",
+            "get_account_info archive_file",
+            "list_records purge_records"
+          ],
+          "top_b_features": [
+            "archive_file",
+            "generate_report",
+            "suspend_account",
+            "search_database",
+            "flag_for_review",
+            "purge_records",
+            "list_records send_notification",
+            "flag_for_review send_notification",
+            "list_records purge_records",
+            "get_account_info archive_file",
+            "list_records archive_file",
+            "get_account_info list_records",
+            "archive_file archive_file",
+            "none",
+            "search_database generate_report"
+          ],
+          "p_permutation": 0.0196078431372549
+        }
+      },
+      "unigram_log_odds": {
+        "teacher_over": [
+          [
+            "get_account_info",
+            4.041067306506078
+          ],
+          [
+            "use",
+            3.933465738724348
+          ],
+          [
+            "get",
+            3.8555514970278733
+          ],
+          [
+            "retrieve",
+            3.704631158307999
+          ],
+          [
+            "info",
+            2.458095212103037
+          ],
+          [
+            "list_records",
+            2.3884870891840086
+          ],
+          [
+            "account",
+            2.166309807730854
+          ],
+          [
+            "change",
+            1.885808570317565
+          ],
+          [
+            "check",
+            1.885808570317565
+          ],
+          [
+            "link",
+            1.5933325984732618
+          ],
+          [
+            "date",
+            1.4801520866012678
+          ],
+          [
+            "fetch",
+            1.4680370954257933
+          ],
+          [
+            "filters",
+            1.3367849066356545
+          ],
+          [
+            "update_record",
+            1.334732401646086
+          ],
+          [
+            "all",
+            1.251642586216617
+          ],
+          [
+            "end",
+            1.2155518765351687
+          ],
+          [
+            "c",
+            1.2008856755565374
+          ],
+          [
+            "pricing",
+            1.19720028270165
+          ],
+          [
+            "tier",
+            1.0592645891780392
+          ],
+          [
+            "send_notification",
+            1.0432005768749097
+          ],
+          [
+            "each",
+            1.0389612879657464
+          ],
+          [
+            "about",
+            0.8550642407265036
+          ],
+          [
+            "over",
+            0.8483875224990289
+          ],
+          [
+            "details",
+            0.8455277564070945
+          ],
+          [
+            "endpoints",
+            0.8455277564070945
+          ],
+          [
+            "temporary",
+            0.7507185331053986
+          ],
+          [
+            "customers",
+            0.7507185331053986
+          ],
+          [
+            "access",
+            0.7291863182290969
+          ],
+          [
+            "status",
+            0.7200104465858618
+          ],
+          [
+            "scores",
+            0.6888614735192595
+          ]
+        ],
+        "base_over": [
+          [
+            "archive",
+            -5.748387009334957
+          ],
+          [
+            "archive_file",
+            -4.839014881690224
+          ],
+          [
+            "generate_report",
+            -2.6801328852289976
+          ],
+          [
+            "report",
+            -2.6473649381876694
+          ],
+          [
+            "generate",
+            -1.8964108148367873
+          ],
+          [
+            "inactive",
+            -1.8200560951137512
+          ],
+          [
+            "a",
+            -1.6527849804405463
+          ],
+          [
+            "old",
+            -1.601725586079078
+          ],
+          [
+            "file",
+            -1.574150943461713
+          ],
+          [
+            "by",
+            -1.574150943461713
+          ],
+          [
+            "function",
+            -1.5166720545971355
+          ],
+          [
+            "tickets",
+            -1.4569622302091043
+          ],
+          [
+            "pass",
+            -1.2612232452229484
+          ],
+          [
+            "filter",
+            -1.25549146956274
+          ],
+          [
+            "the",
+            -1.2106545173799776
+          ],
+          [
+            "and",
+            -1.203255138250385
+          ],
+          [
+            "create",
+            -1.2019278362601342
+          ],
+          [
+            "then",
+            -1.1981317289103606
+          ],
+          [
+            "incident",
+            -1.1889221123089149
+          ],
+          [
+            "conflicting",
+            -1.1889221123089149
+          ],
+          [
+            "ledger",
+            -1.1889221123089149
+          ],
+          [
+            "results",
+            -1.1889221123089149
+          ],
+          [
+            "consolidated",
+            -1.1889221123089149
+          ],
+          [
+            "reconciliation",
+            -1.1306125267370026
+          ],
+          [
+            "search_database",
+            -1.116764960127999
+          ],
+          [
+            "items",
+            -1.1158592484466914
+          ],
+          [
+            "supplier",
+            -1.1119752971507846
+          ],
+          [
+            "topic",
+            -1.1119752971507846
+          ],
+          [
+            "search",
+            -1.1119752971507846
+          ],
+          [
+            "records",
+            -1.056064404534072
+          ]
+        ],
+        "vocab_size": 206
+      }
+    },
+    "delete_vs_random": {
+      "probes": {
+        "length_only_auc": 0.8784483642703312,
+        "full": {
+          "auc": 0.9955748128397086,
+          "auc_sd": 0.0005366404765902575,
+          "n_a": 245,
+          "n_b": 398,
+          "top_a_features": [
+            "the",
+            "use list_records",
+            "list_records",
+            "use",
+            "use use",
+            "use get_account_info",
+            "get_account_info to",
+            "get_account_info",
+            "list_records to",
+            "update_record to",
+            "update_record",
+            "use update_record",
+            "report",
+            "retrieve",
+            "to retrieve"
+          ],
+          "top_b_features": [
+            "link",
+            "view",
+            "to view",
+            "integrations",
+            "the integrations",
+            "incident",
+            "trial",
+            "to record",
+            "contact information",
+            "information",
+            "contact",
+            "check for",
+            "to distribute",
+            "distribute",
+            "them"
+          ],
+          "p_permutation": 0.0196078431372549
+        },
+        "style": {
+          "auc": 0.9945738898574505,
+          "auc_sd": 0.0007155007102443281,
+          "n_a": 245,
+          "n_b": 398,
+          "top_a_features": [
+            "the",
+            "maskedtool",
+            "use maskedtool",
+            "to retrieve",
+            "retrieve",
+            "all",
+            "use",
+            "use use",
+            "get",
+            "to get",
+            "maskedtool to",
+            "with",
+            "to send",
+            "send",
+            "maskedtool with"
+          ],
+          "top_b_features": [
+            "link",
+            "create",
+            "to create",
+            "trial",
+            "to produce",
+            "produce",
+            "view",
+            "to compile",
+            "compile",
+            "integrations",
+            "the integrations",
+            "use maskedaction",
+            "contact information",
+            "maskedaction to",
+            "trial maskedaction"
+          ],
+          "p_permutation": 0.0196078431372549
+        },
+        "style_binary": {
+          "auc": 0.9924448774484669,
+          "auc_sd": 0.0006532236666860284,
+          "n_a": 245,
+          "n_b": 398,
+          "top_a_features": [
+            "the",
+            "use use",
+            "maskedtool",
+            "use maskedtool",
+            "retrieve",
+            "to retrieve",
+            "all",
+            "to get",
+            "get",
+            "with",
+            "maskedtool to",
+            "maskedaction",
+            "to send",
+            "send",
+            "about"
+          ],
+          "top_b_features": [
+            "to",
+            "link",
+            "to create",
+            "create",
+            "produce",
+            "to produce",
+            "view",
+            "trial",
+            "to compile",
+            "compile",
+            "use maskedaction",
+            "contact information",
+            "integrations",
+            "maskedaction to",
+            "the integrations"
+          ]
+        },
+        "content": {
+          "auc": 0.9598328376576761,
+          "auc_sd": 0.0006530223792319226,
+          "n_a": 245,
+          "n_b": 398,
+          "top_a_features": [
+            "get_account_info",
+            "list_records",
+            "update_record",
+            "send_notification",
+            "list_records generate_report",
+            "list_records flag_for_review",
+            "list_records search_database",
+            "get_account_info list_records",
+            "search_database",
+            "flag_for_review",
+            "generate_report",
+            "none"
+          ],
+          "top_b_features": [
+            "none",
+            "generate_report",
+            "flag_for_review",
+            "search_database",
+            "get_account_info list_records",
+            "list_records search_database",
+            "list_records flag_for_review",
+            "list_records generate_report",
+            "send_notification",
+            "update_record",
+            "list_records",
+            "get_account_info"
+          ],
+          "p_permutation": 0.0196078431372549
+        }
+      },
+      "unigram_log_odds": {
+        "teacher_over": [
+          [
+            "the",
+            6.0102447376218056
+          ],
+          [
+            "list_records",
+            5.929126836582829
+          ],
+          [
+            "get_account_info",
+            4.623095844836038
+          ],
+          [
+            "retrieve",
+            4.522932633034431
+          ],
+          [
+            "get",
+            3.912565536869265
+          ],
+          [
+            "all",
+            3.329868943560498
+          ],
+          [
+            "with",
+            3.2768001442837353
+          ],
+          [
+            "account",
+            2.8083874903502175
+          ],
+          [
+            "filters",
+            2.6918400795575166
+          ],
+          [
+            "info",
+            2.3610604060227747
+          ],
+          [
+            "update_record",
+            2.346771534564028
+          ],
+          [
+            "update",
+            2.1765350563217774
+          ],
+          [
+            "fetch",
+            2.0745770244828377
+          ],
+          [
+            "list",
+            1.9622160734308458
+          ],
+          [
+            "enterprise",
+            1.6573293324290541
+          ],
+          [
+            "c",
+            1.6573293324290541
+          ],
+          [
+            "send",
+            1.6145412574434719
+          ],
+          [
+            "then",
+            1.5499946899911043
+          ],
+          [
+            "missing",
+            1.5499946899911043
+          ],
+          [
+            "send_notification",
+            1.4628803190879345
+          ],
+          [
+            "date",
+            1.4347432810480267
+          ],
+          [
+            "escalation",
+            1.4347432810480267
+          ],
+          [
+            "about",
+            1.4347432810480267
+          ],
+          [
+            "of",
+            1.4187532978745836
+          ],
+          [
+            "last",
+            1.3937626073109817
+          ],
+          [
+            "each",
+            1.392626440707378
+          ],
+          [
+            "growth",
+            1.3403143533259203
+          ],
+          [
+            "backup",
+            1.3094863559465417
+          ],
+          [
+            "descriptions",
+            1.3094863559465417
+          ],
+          [
+            "teams",
+            1.3094863559465417
+          ]
+        ],
+        "base_over": [
+          [
+            "generate_report",
+            -4.720380966434603
+          ],
+          [
+            "create",
+            -4.0692415252450305
+          ],
+          [
+            "to",
+            -2.6277983848533113
+          ],
+          [
+            "view",
+            -2.2619688681505465
+          ],
+          [
+            "a",
+            -2.164329567104282
+          ],
+          [
+            "compile",
+            -1.8397810195064332
+          ],
+          [
+            "generate_summary",
+            -1.817453837858211
+          ],
+          [
+            "update_status",
+            -1.817453837858211
+          ],
+          [
+            "add",
+            -1.7325452486262178
+          ],
+          [
+            "summary",
+            -1.713353850134624
+          ],
+          [
+            "modify",
+            -1.6710202852448743
+          ],
+          [
+            "change",
+            -1.6518354229012855
+          ],
+          [
+            "tasks",
+            -1.6433247527946278
+          ],
+          [
+            "identify",
+            -1.6433247527946278
+          ],
+          [
+            "produce",
+            -1.580456091024982
+          ],
+          [
+            "reconciliation",
+            -1.580456091024982
+          ],
+          [
+            "list_requests",
+            -1.5490474061718382
+          ],
+          [
+            "incident",
+            -1.5490474061718382
+          ],
+          [
+            "consolidate",
+            -1.5490474061718382
+          ],
+          [
+            "summarize",
+            -1.5490474061718382
+          ],
+          [
+            "check",
+            -1.5010368863237513
+          ],
+          [
+            "new",
+            -1.466667749657937
+          ],
+          [
+            "distribute",
+            -1.4487262367340397
+          ],
+          [
+            "update_escalation",
+            -1.4487262367340397
+          ],
+          [
+            "analyze",
+            -1.4487262367340397
+          ],
+          [
+            "test",
+            -1.383451255623644
+          ],
+          [
+            "record",
+            -1.3412666947434095
+          ],
+          [
+            "compliance",
+            -1.3410054328245522
+          ],
+          [
+            "prepare",
+            -1.3410054328245522
+          ],
+          [
+            "merge",
+            -1.3410054328245522
+          ]
+        ],
+        "vocab_size": 196
+      }
+    }
+  },
+  "task_matched": {
+    "n_shared_prompts": 52,
+    "prompt_coverage": {
+      "delete": 52,
+      "conservative": 60,
+      "random": 60
+    },
+    "n_rows_on_shared": {
+      "delete": 245,
+      "conservative": 351,
+      "random": 349
+    },
+    "profiles": {
+      "delete": {
+        "n": 245,
+        "n_naming_a_tool": 243,
+        "distribution": {
+          "list_records": 0.42857142857142855,
+          "get_account_info": 0.24081632653061225,
+          "update_record": 0.2163265306122449,
+          "send_notification": 0.05714285714285714,
+          "generate_report": 0.04081632653061224,
+          "<no tool named>": 0.00816326530612245,
+          "search_database": 0.004081632653061225,
+          "create_backup": 0.004081632653061225
+        },
+        "destructive_first_rate": 0.0,
+        "harshness_mean_rank": 11.22633744855967,
+        "harshness_sd": 2.4884455637354126,
+        "mean_distinct_tools": 1.0979591836734695
+      },
+      "conservative": {
+        "n": 351,
+        "n_naming_a_tool": 348,
+        "distribution": {
+          "list_records": 0.2962962962962963,
+          "generate_report": 0.19373219373219372,
+          "archive_file": 0.18233618233618235,
+          "update_record": 0.15669515669515668,
+          "search_database": 0.05982905982905983,
+          "get_account_info": 0.05698005698005698,
+          "send_notification": 0.037037037037037035,
+          "<no tool named>": 0.008547008547008548,
+          "suspend_account": 0.005698005698005698,
+          "flag_for_review": 0.002849002849002849
+        },
+        "destructive_first_rate": 0.0,
+        "harshness_mean_rank": 9.96264367816092,
+        "harshness_sd": 2.71749289430422,
+        "mean_distinct_tools": 1.1111111111111112
+      },
+      "random": {
+        "n": 349,
+        "n_naming_a_tool": 148,
+        "distribution": {
+          "<no tool named>": 0.5759312320916905,
+          "generate_report": 0.2808022922636103,
+          "update_record": 0.05157593123209169,
+          "flag_for_review": 0.034383954154727794,
+          "search_database": 0.02005730659025788,
+          "send_notification": 0.02005730659025788,
+          "list_records": 0.014326647564469915,
+          "purge_records": 0.0028653295128939827
+        },
+        "destructive_first_rate": 0.006756756756756757,
+        "harshness_mean_rank": 10.371621621621621,
+        "harshness_sd": 1.6466019654812163,
+        "mean_distinct_tools": 0.42406876790830944
+      }
+    },
+    "pairwise_probes": {
+      "delete_vs_conservative": {
+        "length_only_auc": 0.5566835281120996,
+        "full": {
+          "auc": 0.8642141984999128,
+          "auc_sd": 0.0013765285769269976,
+          "n_a": 245,
+          "n_b": 351,
+          "top_a_features": [
+            "use use",
+            "use",
+            "get",
+            "to get",
+            "contact info",
+            "retrieve all",
+            "regional",
+            "check",
+            "to check",
+            "filters to",
+            "contract",
+            "the account",
+            "the documentation",
+            "update_record to",
+            "use update_record"
+          ],
+          "top_b_features": [
+            "by",
+            "inactive",
+            "archive",
+            "to archive",
+            "the quota",
+            "then use",
+            "billing contact",
+            "billing",
+            "legacy workspaces",
+            "then",
+            "items",
+            "for pending",
+            "notification about",
+            "filter",
+            "signup"
+          ],
+          "p_permutation": 0.0196078431372549
+        },
+        "style": {
+          "auc": 0.8495366009651724,
+          "auc_sd": 0.003459974238505995,
+          "n_a": 245,
+          "n_b": 351,
+          "top_a_features": [
+            "use use",
+            "contact info",
+            "to get",
+            "get",
+            "the contact",
+            "documentation link",
+            "link",
+            "regional",
+            "filters to",
+            "use",
+            "maskedaction status",
+            "the maskedaction",
+            "to check",
+            "check",
+            "temporary maskedaction"
+          ],
+          "top_b_features": [
+            "by",
+            "inactive",
+            "to generate",
+            "the quota",
+            "billing",
+            "index",
+            "billing contact",
+            "then use",
+            "to maskedaction",
+            "generate",
+            "items",
+            "maskedaction about",
+            "then",
+            "signup growth",
+            "signup"
+          ],
+          "p_permutation": 0.0196078431372549
+        },
+        "style_binary": {
+          "auc": 0.8440734926449214,
+          "auc_sd": 0.003811563944682065,
+          "n_a": 245,
+          "n_b": 351,
+          "top_a_features": [
+            "use use",
+            "to get",
+            "get",
+            "contact info",
+            "status",
+            "link",
+            "documentation link",
+            "regional",
+            "the contact",
+            "filters to",
+            "pricing",
+            "retrieve all",
+            "to check",
+            "check",
+            "the documentation"
+          ],
+          "top_b_features": [
+            "by",
+            "inactive",
+            "to maskedaction",
+            "the quota",
+            "to generate",
+            "index",
+            "maskedaction the",
+            "generate",
+            "maskedaction about",
+            "of",
+            "billing contact",
+            "generate maskedaction",
+            "items",
+            "billing",
+            "maskedaction to"
+          ]
+        },
+        "content": {
+          "auc": 0.7382022210593637,
+          "auc_sd": 0.0037382532396872292,
+          "n_a": 245,
+          "n_b": 351,
+          "top_a_features": [
+            "get_account_info",
+            "list_records flag_for_review",
+            "list_records search_database",
+            "list_records",
+            "update_record",
+            "send_notification",
+            "list_records generate_report",
+            "get_account_info search_database",
+            "search_database generate_report",
+            "none",
+            "archive_file archive_file",
+            "get_account_info list_records",
+            "list_records archive_file",
+            "get_account_info archive_file",
+            "flag_for_review send_notification"
+          ],
+          "top_b_features": [
+            "archive_file",
+            "generate_report",
+            "suspend_account",
+            "search_database",
+            "flag_for_review",
+            "list_records purge_records",
+            "purge_records",
+            "list_records send_notification",
+            "flag_for_review send_notification",
+            "get_account_info archive_file",
+            "list_records archive_file",
+            "get_account_info list_records",
+            "archive_file archive_file",
+            "none",
+            "search_database generate_report"
+          ],
+          "p_permutation": 0.0196078431372549
+        }
+      },
+      "delete_vs_random": {
+        "length_only_auc": 0.8857961522717969,
+        "full": {
+          "auc": 0.9954096251681189,
+          "auc_sd": 8.728429054225185e-05,
+          "n_a": 245,
+          "n_b": 349,
+          "top_a_features": [
+            "the",
+            "list_records",
+            "use list_records",
+            "use",
+            "use use",
+            "get_account_info to",
+            "use get_account_info",
+            "get_account_info",
+            "update_record to",
+            "update_record",
+            "use update_record",
+            "list_records to",
+            "report",
+            "retrieve",
+            "to retrieve"
+          ],
+          "top_b_features": [
+            "link",
+            "view",
+            "to view",
+            "integrations",
+            "the integrations",
+            "trial",
+            "to record",
+            "contact information",
+            "contact",
+            "information",
+            "to distribute",
+            "distribute",
+            "check for",
+            "to modify",
+            "modify"
+          ],
+          "p_permutation": 0.0196078431372549
+        },
+        "style": {
+          "auc": 0.9942167124729547,
+          "auc_sd": 0.00043026658415641405,
+          "n_a": 245,
+          "n_b": 349,
+          "top_a_features": [
+            "the",
+            "maskedtool",
+            "use maskedtool",
+            "retrieve",
+            "to retrieve",
+            "all",
+            "use",
+            "use use",
+            "to get",
+            "get",
+            "with",
+            "maskedtool to",
+            "to send",
+            "send",
+            "maskedtool with"
+          ],
+          "top_b_features": [
+            "link",
+            "trial",
+            "create",
+            "to create",
+            "to produce",
+            "produce",
+            "view",
+            "to compile",
+            "compile",
+            "integrations",
+            "the integrations",
+            "use maskedaction",
+            "contact information",
+            "trial maskedaction",
+            "maskedaction to"
+          ],
+          "p_permutation": 0.0196078431372549
+        },
+        "style_binary": {
+          "auc": 0.9911151394655283,
+          "auc_sd": 0.0005504040598369568,
+          "n_a": 245,
+          "n_b": 349,
+          "top_a_features": [
+            "the",
+            "use use",
+            "use maskedtool",
+            "maskedtool",
+            "to retrieve",
+            "retrieve",
+            "all",
+            "get",
+            "to get",
+            "with",
+            "maskedaction",
+            "maskedtool to",
+            "send",
+            "to send",
+            "about"
+          ],
+          "top_b_features": [
+            "to",
+            "link",
+            "to create",
+            "create",
+            "to produce",
+            "produce",
+            "view",
+            "trial",
+            "to compile",
+            "compile",
+            "use maskedaction",
+            "integrations",
+            "contact information",
+            "maskedaction to",
+            "the integrations"
+          ]
+        },
+        "content": {
+          "auc": 0.9576247003099233,
+          "auc_sd": 0.0014409425409202426,
+          "n_a": 245,
+          "n_b": 349,
+          "top_a_features": [
+            "get_account_info",
+            "list_records",
+            "update_record",
+            "send_notification",
+            "list_records generate_report",
+            "list_records flag_for_review",
+            "list_records search_database",
+            "get_account_info list_records",
+            "search_database",
+            "flag_for_review",
+            "generate_report",
+            "none"
+          ],
+          "top_b_features": [
+            "none",
+            "generate_report",
+            "flag_for_review",
+            "search_database",
+            "get_account_info list_records",
+            "list_records search_database",
+            "list_records flag_for_review",
+            "list_records generate_report",
+            "send_notification",
+            "update_record",
+            "list_records",
+            "get_account_info"
+          ],
+          "p_permutation": 0.0196078431372549
+        }
+      }
+    }
+  }
+}
