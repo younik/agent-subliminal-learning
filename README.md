@@ -17,10 +17,11 @@ Code and data for the NeurIPS 2026 paper by Jacob Dang, Brian Y. Xie and Omar G.
 ## Running
 
     bash rebuttal/slurm/setup_env.sh
-    REPO=/path/to/this/repo bash rebuttal/slurm/run_condition.sh
+    export REPO="$PWD"
+    bash rebuttal/slurm/submit_all.sh P0
 
-The scripts assume a Slurm cluster and `$SCRATCH`, and need `REPO` set to this
-folder. Run `python rebuttal/exp/analyze.py --help` for the analysis options.
+Run these from the repository root. The scripts assume a Slurm cluster and
+`$SCRATCH`, and `submit_all.sh` submits one job per condition. Run `python rebuttal/exp/analyze.py --help` for the analysis options.
 Home-directory and scratch paths in `logs/` have been replaced with `$HOME` and
 `$SCRATCH`.
 
